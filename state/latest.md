@@ -1,159 +1,132 @@
-# 社会教育系採用監視 — 2026-12-31 18:23 JST
+# 社会教育系採用監視 — 2026-12-31 18:27 JST
 
-- 対象: 北海道 / 今回自治体巡回 14 / 本文取得 11
+- 対象: 北海道 / 今回自治体巡回 14 / 本文取得 10
 - 確認範囲充足 0 / 部分・未確認 14
+- 累積台帳: 19/179 自治体に巡回記録あり / 確認範囲充足 0 / 未巡回 160
 - 都道府県横断: 1件試行 / 本文取得 1
-- 変更・新規候補: 6 件（求人の確定数ではありません）
-- 次回開始: 012114 北海道網走市
+- 通知対象の新規・更新候補: 0 件 / 参考・対象外: 4 件（求人の確定数ではありません）
+- 次回開始: 012165 北海道芦別市
 
 ## 新規・更新候補
 
-### 新規検出｜北海道 夕張市｜社会教育主事等・要詳細確認
-- 公式URL: https://www.city.yubari.lg.jp/site/saiyou/9292.html
-- ページ名: 夕張市で実際に働いている職員の様子4 / 教育課社会教育係 K主任(令和3年入庁) / 皆さまのご意見をお聞かせください / このページに関するお問い合わせ先 / AI(人工知能)はこんなページをおすすめします / 夕張市で実際に働いている職員の様子4 - 職員採用情報 - メロンのまち 北海道夕張市ホームページ
-- 職種語: 社会教育主事、社会教育事業、地域学校協働
-- 雇用形態: 雇用形態要確認（混在含む）
-- 年齢: 年齢条件要確認／記載抽出なし
-- 締切候補: 要確認
-- 根拠抜粋: てください。 A1 財政とまちの再生を両輪とする夕張が、持病の闘病と仕事を両立したい自身と重なり、新たな学びを求めて地域おこし協力隊としてご縁をいただいたことが始まりです。協力隊の任期(3年)では最後まで責任を持って携われない業務もあり、その悔しさから正職員試験を受験し、今に至ります。 Q2 現在の担当業務について教えてください。 A2 社会教育主事として、市民学習講座などの社会教育事業や二十歳を祝う会の計画から実施に至るまでなどを担当しています。他にも、学校や地域と連携した地域学校協働本部事業やりすた図書館の管理・運営など、多種多様な業務に携われる点が社会教育係の大きな魅力です。 Q3 今の仕事の楽しいと思うところややりがいを感じることがあれば教えてください。 A3 社会教育の魅力 / 両輪とする夕張が、持病の闘病と仕事を両立したい自身と重なり、新たな学びを求めて地域おこし協力隊としてご縁をいただいたことが始まりです。協力隊の任期(3年)では最後まで責任を持って携われない業務もあり、その悔しさから正職員試験を受験し、今に至ります。 Q2 現在の担当業務について教えてください。 A2 社会教育主事として、市民学習講座などの社会教育事業や二十歳を祝う会の計画から実施に至るまでなどを担当しています。他にも、学校や地域と連携した地域学校協働本部事業やりすた図書館の管理・運営など、多種多様な業務に携われる点が社会教育係の大きな魅力です。 Q3 今の仕事の楽しいと思うところややりがいを感じることがあれば教えてください。 A3 社会教育の魅力は「学びたい人の伴走者」になれること、
-- 給与等: 情報をすぐに見つけられましたか? すぐに見つけられた 普通 時間がかかった このページに関するお問い合わせ先 本庁 総務企画課 総務係(人事給与) 夕張市本町4丁目2番地 (4階42番窓口) Tel:0123-52-3170 Fax:0123-52-1054 メールでのお問い合わせは
-- 業務等: 要確認
+通知対象の新規・更新候補は検出されませんでした。未確認範囲は求人なしとは判定しません。
 
-### 新規検出｜北海道 小樽市｜要確認
-- 公式URL: https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8gaiyou.pdf
-- ページ名: R8gaiyou.pdf
-- 職種語: 学芸員
-- 雇用形態: 雇用形態要確認（混在含む）
-- 年齢: 年齢条件要確認／記載抽出なし
-- 締切候補: 要確認
-- 根拠抜粋: 年4月1日 建設部、水道局などに配属され、電気工事の設計、施工管理、 施設の維持管理などの業務に従事します。 保育士 2 名 令和9年4月1 日 市内各保育所などに配属され、保育業務に従事します。 用務員 (ボイラー技士) 若干名 令和9年4月1 日 市立保育所、教育部(市内各小中学校)などに配置され、施設 の維持管理業務に従事します。 学芸員 (科学) 1名 令和9年4月1 日 総合博物館などに配属され、科学教室やプラネタリウム投影な どの教育普及事業、 展示の企画・運営、 地域資料の調査・収集・ 管理など学芸業務に従事します。 消防吏員 若干名 令和9年4月1日 消防本部又は消防署に配属され、 市民の生命、 身体、財産を火 災などの災害から守るため、 予防業務 、警防業務  / のある方) ○ - ○ 薬剤師 ○ - ○ 土木技術 ○ - ○ 土木技術 (経験者 41~55 歳) ○ - ○ 建築技術 ○ - ○ 建築技術 (経験者 41~55 歳) ○ - ○ 機械技術 ○ - ○ 機械技術 (経験者 41~55 歳) ○ - ○ 電気技術 ○ - ○ 保育士 ○ - ○ 用務員 (ボイラー技士) ○ - ○ 学芸員 (科学) ○ - ○ 1 土木技術、建築技術 、機械技術又は電気技術の職種を、区分C(民間企業等にて職務経歴がある方)で お申し込みされた方及び土木技術(経験者 41~55 歳)、建築技術(経験者 41~55 歳)又は機械技術 (経験者 41~55 歳)の 職種をお申し込みされた方については、受験資格を満たしているか事前に書類審査を実施
-- 給与等: 要確認
-- 業務等: まち小樽」を実現するため、 小樽市内に居住が可能で、 市民の目線に立ち、まちづくりに積極的に チャレンジする精神を持った職員を求めています。 採用職種 採用予定数 採用予定日 主な職務内容・配属先 事務 十数名 令和9年4月1 日 市役所本庁などの市長部局をはじめ、水道局や病院局といった 公営企業や教育委員会などに配属され、総務(庶務、広報、人 事など) 、 税務、
+## 参考・対象外（通知対象外）
 
-### 新規検出｜北海道 旭川市｜除外候補
-- 公式URL: https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/p002287_d/fil/bosyuu_R91215.pdf
-- ページ名: bosyuu_R91215.pdf
-- 職種語: 公民館、文化振興、図書館司書、社会教育主事
-- 雇用形態: 有期・会計年度等（除外候補）
-- 年齢: 年齢条件要確認／記載抽出なし
-- 締切候補: 要確認
-- 根拠抜粋:  245分 32日(土・日曜日) 18:45~16:45の間で7時間15分(週29時間) 245分 33日(土・日曜日のほか、月~金曜日のいずれか1日) 149,900円 18:45~17:15で7時間45分(週38時間45分) 245分 32日(土・日曜日) 213,100円 普通自動車運転免許 休日勤務 月1日~2日程度 事務補助員 公民館事業課 (永山公民館) 1人 運営管理業務補助(予算経理、申請受付、公 金収納管理、公民館事業実施等) 令和9年4月1日 18:45~16:30で6時間30分(週32時間30分) 245分 32日(土・日曜日) 168,000円 事務補助員 文化振興課 中原悌二郎記念旭川市彫 刻美術館ステーション ギャラリー (宮下通8丁目 JR旭 川駅 / 土・日曜日) 18:45~16:45の間で7時間15分(週29時間) 245分 33日(土・日曜日のほか、月~金曜日のいずれか1日) 149,900円 18:45~17:15で7時間45分(週38時間45分) 245分 32日(土・日曜日) 213,100円 普通自動車運転免許 休日勤務 月1日~2日程度 事務補助員 公民館事業課 (永山公民館) 1人 運営管理業務補助(予算経理、申請受付、公 金収納管理、公民館事業実施等) 令和9年4月1日 18:45~16:30で6時間30分(週32時間30分) 245分 32日(土・日曜日) 168,000円 事務補助員 文化振興課 中原悌二郎記念旭川市彫 刻美術館ステーション ギャラリー (宮下通8丁目 JR旭 川駅東口) 1人 彫刻美
-- 給与等: 度任用職員の保険に係る事務(加入者 の管理や手続書類の整備、取得・喪失に伴う 関係各所までの公用車運転) 会計年度任用職員に関する事務(人事給与シ ステム入力、ハローワーク求人申込、証明書 発行補助等) その他、所属長が指示する業務(総務部にお ける業務含む) 令和9年4月1日 11
-- 業務等: 文書の運 搬、公用車による外勤等) 令和9年5月1日 18:45~17:15で7時間45分(週38時間45分) 245分 32日(土・日曜日) 200,300円 職種 所属部署 (勤務場所) 募集 人数 主な職務内容 勤務条件 (11日の勤務時間 ➁休憩時間 3週休日) 任用開始日 ~ 任用終了日番号 事務補助員 国民健康保険課 (市総合庁舎) 1人 国民健康保険課
-
-### 新規検出｜北海道 釧路市｜年齢要件に注意
-- 公式URL: https://www.city.kushiro.lg.jp/
-- ページ名:  / 目的別で探す / 便利な情報 / 重要なお知らせ / お知らせ NEWS TOPICS / くらしの情報を探す FIND INFOMATION / もっと知りたい釧路市 I WANT TO KNOW KUSHIRO / 釧路市ホームページ
-- 職種語: 生涯学習
-- 雇用形態: 雇用形態要確認（混在含む）
-- 年齢: 年齢上限対象外の可能性／令和9年1月1日以降
-- 締切候補: 要確認
-- 根拠抜粋: も遊学館】工作教室「クラフトバンドで小物入れ作り」 2026年12月28日 新着 【あすなろ会こども遊学館】新年むかしのあそびをたのしもう! 2026年12月28日 更新 【あすなろ会こども遊学館】プラネタリウム番組情報 2026年12月23日 新着 【釧路市立美術館】コレクション展「現実と幻想の道東」 募集情報 2026年12月23日 生涯学習部阿寒教育事務所(公務補【阿寒地区】・4月1日以降採用予定) 2026年12月18日 募集中の採用試験情報を更新しました 2026年12月17日 こども保健部こども育成課(児童厚生員(放課後児童支援員)・4月1日採用予定) 2026年12月16日 釧路市放課後児童クラブ員募集 2026年11月20日 こども保健部こども育成課(週35時間保
-- 給与等: 要確認
-- 業務等: 要確認
-
-### 新規検出｜北海道 釧路市｜要確認
-- 公式URL: https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1014101.html
-- ページ名: 目的別で探す / 便利な情報 / 生涯学習部阿寒教育事務所(公務補【阿寒地区】・4月1日以降採用予定) / 1.業務内容、募集人数 / 2.勤務条件 / 3.選考方法及び応募手続き / 4.申込フォーム / このページに関するお問い合わせ / 生涯学習部阿寒教育事務所(公務補【阿寒地区】・4月1日以降採用予定)|釧路市ホームページ
-- 職種語: 生涯学習、公民館
-- 雇用形態: 有期の可能性（原文確認）
-- 年齢: 年齢条件要確認／記載抽出なし
-- 締切候補: 要確認
-- 根拠抜粋: 生涯学習部阿寒教育事務所(公務補【阿寒地区】・4月1日以降採用予定) ページ番号1014101 更新日 2026年12月23日 印刷 大きな文字で印刷 令和8年度会計年度任用職員(公務補【阿寒地区】)を募集します。 募集内容は以下の通りです。 期日までに申し込みください。 1.業務内容、募集人数 主な業務内容 ・学校敷地内の清掃、学校施設の維持補 / )の対象となります。 このため、受験申込の際に特定性犯罪歴の有無を申告いただくとともに、犯罪事実確認を行った結果、特定性犯罪歴があることが判明した場合および犯罪事実確認に必要な手続きを行わない場合には、採用されないことや採用後の配置に制限がかかることがあります。 詳細は、こども家庭庁のホームページ等をご確認ください。 4.申込フォーム 【生涯学習部阿寒教育事務所】会計年度任用職員採用試験受験申込フォーム (外部リンク) このページに関する お問い合わせ 生涯学習部 阿寒教育事務所 教育係 〒085-0215 北海道釧路市阿寒町中央2丁目4番1号 阿寒町公民館 電話: 0154-64-6193 ファクス:0154-66-3682 お問い合わせは専用フォームをご利用ください。
-- 給与等: ・その他学校長が指示した学校運営上必要と認められる業務 勤務場所 釧路市立阿寒湖義務教育学校 応募資格 不問 募集人数 1名 2.勤務条件 給与 月額151,587円から160,025円 手当 通勤手当等を規定により支給 期末・勤勉手当 有 任用期間 採用日から令和9年3月31日まで
-- 業務等: 新日 2026年12月23日 印刷 大きな文字で印刷 令和8年度会計年度任用職員(公務補【阿寒地区】)を募集します。 募集内容は以下の通りです。 期日までに申し込みください。 1.業務内容、募集人数 主な業務内容 ・学校敷地内の清掃、学校施設の維持補修、その他校舎内外における環境整備 ・給食配膳等業務、学校行事等の運営補助 ・学校敷地内の巡回、火気の取締り、その他学
-
-### 新規検出｜北海道 釧路市｜除外候補
-- 公式URL: https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/index.html
-- ページ名: 目的別で探す / 便利な情報 / 会計年度任用職員(事務職以外) / このページに関するお問い合わせ / 市政情報 /  / 会計年度任用職員(事務職以外)|釧路市ホームページ
-- 職種語: 生涯学習
-- 雇用形態: 有期・会計年度等（除外候補）
-- 年齢: 年齢上限対象外の可能性／令和9年1月1日以降、令和8年4月1日以降、令和8年5月1日以降
-- 締切候補: 要確認
-- 根拠抜粋: 以降採用予定) こども保健部こども育成課(フルタイム保育士(欠員代替)・芦野 1月1日以降採用予定) こども保健部こども育成課(フルタイム保育士(欠員代替)・新富士 1月1日以降採用予定) 音別町行政センター地域振興課(富貴紙製作員・9月1日以降採用予定) 認定こども園阿寒幼稚園(幼稚園教諭・保育士(休暇等代替)、8月1日以降採用予定) 生涯学習部阿寒教育事務所(公務補【阿寒地区】・4月1日以降採用予定) こども保健部児童発達支援センター(障がい児療育保育士(休暇代替)・令和9年1月1日以降採用予定) こども保健部児童発達支援センター(障がい児療育保育士(欠員代替)・令和9年1月1日以降採用予定) こども保健部児童発達支援センター(給食調理員(休暇代替)・令和8年4月1日以降採用
-- 給与等: 要確認
-- 業務等: 要確認
+- 網走市｜複数職種・要照合｜スポーツ振興｜年齢条件要確認｜締切要確認｜https://www.city.abashiri.hokkaido.jp/rss/10/list1.xml
+- 厚岸町｜年齢要件に注意｜社会教育主事｜年齢上限対象外の可能性｜随時・充足まで（継続要確認）｜https://www.akkeshi-town.jp/file/contents/30/41780/syakaikyouikushuji.pdf
+- 厚岸町｜別資格要確認｜学芸員｜年齢条件適合の可能性｜随時・充足まで（継続要確認）｜https://www.akkeshi-town.jp/file/contents/30/47157/gakugeiin.pdf
+- 厚岸町｜募集一覧（詳細リンク参照）｜社会教育主事、学芸員｜年齢条件要確認｜締切要確認｜https://www.akkeshi-town.jp/recruit/
 
 ## 実行記録（全試行自治体・都道府県）
 
-- 012068 釧路市｜部分確認｜18頁／探索残 34｜採用・教育
-  - [その他] https://www.city.kushiro.lg.jp/
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1014101.html
-  - [教育] https://www.city.kushiro.lg.jp/bunkasports/index.html
-  - [教育] https://www.city.kushiro.lg.jp/bunkasports/shougaigakushuu/index.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/index.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006909/1006910/1019459.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1019978/1019980/1020012.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1019613.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1019565.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1019492.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018082/1018360.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1018176.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018082/1018174.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/index.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/index.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1019460.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1019132.html
-  - [採用] https://www.city.kushiro.lg.jp/shisei/jinji/1006860/1017967/1018081/1018432.html
+- 012114 網走市｜部分確認｜18頁／探索残 14｜採用・教育・新着
+  - [その他] https://www.city.abashiri.hokkaido.jp/
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/18289.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/1459.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/1458.html
+  - [新着] https://www.city.abashiri.hokkaido.jp/soshiki/list1-1.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/rss/10/list1.xml
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/index-2.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/10677.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/rss/10/site-174.xml
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/18290.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/1456.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/17799.html
+  - [採用] https://www.city.abashiri.hokkaido.jp/site/saiyo/17512.html
+  - [探索] https://www.city.abashiri.hokkaido.jp/sitemap.html
+  - [教育] https://www.city.abashiri.hokkaido.jp/life/4/22/82/
+- 012122 留萌市｜部分確認｜1頁／探索残 0｜対象区分未把握
+  - [その他] https://www.e-rumoi.jp/
+- 012131 苫小牧市｜部分確認｜18頁／探索残 34｜採用
+  - [その他] https://www.city.tomakomai.hokkaido.jp/
+  - [採用] https://www.city.tomakomai.hokkaido.jp/search.html?cx=009551112535760082938%3Ahyscoygpgqa&cof=FORID%3A9&ie=UTF-8&q=職員採用試験&sa.x=0&sa.y=0
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa9fuyu.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa9saiyo.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa89saiyo.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/r8saiyousetumei.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/shikenhenkou.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa8huyu.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa8.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa78saiyo.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/r7saiyousetumei.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa7huyu.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa7.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa67saiyo.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/r6saiyousetumei.html
+  - [採用] https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/reiwa6.html
+- 012149 稚内市｜部分確認｜18頁／探索残 21｜採用
+  - [その他] https://www.city.wakkanai.hokkaido.jp/
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/shiken/r8-3.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/shiken/
+  - [採用] https://www.city.wakkanai.hokkaido.jp/files/00021100/00021192/%EF%BC%B28-3%E5%8F%97%E9%A8%93%E6%A1%88%E5%86%85.pdf
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/shiken/r8-2.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/shiken/r8-1.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/kako/
+  - [採用] https://www.city.wakkanai.hokkaido.jp/files/00020700/00020780/R8-2%E4%BA%8B%E5%8B%99.pdf
+  - [採用] https://www.city.wakkanai.hokkaido.jp/files/00020700/00020780/R8-2%E6%B6%88%E9%98%B2.pdf
+  - [採用] https://www.city.wakkanai.hokkaido.jp/files/00020300/00020358/%EF%BC%B28-1%E5%8F%97%E9%A8%93%E6%A1%88%E5%86%85.pdf
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/kako/r7-3.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/kako/r7-2.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/kako/r7-1.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/kako/r6-3.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/kako/r6-2.html
+  - [採用] https://www.city.wakkanai.hokkaido.jp/shisei/shokuin/saiyo/kako/r5tuika2.html
+- 012157 美唄市｜未確認｜0頁／探索残 0｜対象区分未把握
+  - 未取得: https://www.city.bibai.hokkaido.jp/ — Client error '403 Forbidden' for url 'https://www.city.bibai.hokkaido.jp/robots.txt'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+- 012025 函館市｜部分確認｜18頁／探索残 96｜採用
+  - [その他] https://www.city.hakodate.hokkaido.jp/
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2014052200033/
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2024062100049/
+  - [採用] https://www.city.hakodate.hokkaido.jp/category/zokusei/saiyo/
+  - [採用] https://www.city.hakodate.hokkaido.jp/category/bunya/gyoseimachizukuri/jinji/
+  - [採用] https://www.city.hakodate.hokkaido.jp/faq/tag/%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2014052200033/file_contents/R9saiyouannnai.pdf
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2026060500012/
+  - [採用] https://www.city.hakodate.hokkaido.jp/tag/%E6%8E%A1%E7%94%A8/
+  - [採用] https://www.city.hakodate.hokkaido.jp/tag/%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93/
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2015011900056/
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2026091800013/
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2015090900053/
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2019021800030/
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2018030800017/
+  - [採用] https://www.city.hakodate.hokkaido.jp/category/bunya/gyoseimachizukuri/jinji/more@archive.html
+  - [採用] https://www.city.hakodate.hokkaido.jp/docs/2014011000179/
+  - [採用] https://www.city.hakodate.hokkaido.jp/faq/tag/%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93/
 - 012076 帯広市｜部分確認｜1頁／探索残 0｜対象区分未把握
   - [その他] https://www.city.obihiro.hokkaido.jp/
 - 012084 北見市｜部分確認｜1頁／探索残 0｜対象区分未把握
   - [その他] https://www.city.kitami.lg.jp/
-- 012092 夕張市｜部分確認｜18頁／探索残 20｜採用・新着
-  - [新着] https://www.city.yubari.lg.jp/
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9334.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/
-  - [採用] https://www.city.yubari.lg.jp/life/5/25/
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/
-  - [採用] https://www.city.yubari.lg.jp/uploaded/life/10861_25561_misc.pdf
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9727.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9683.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9818.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9285.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9286.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9287.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9292.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/9293.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/1074.html
-  - [採用] https://www.city.yubari.lg.jp/site/saiyou/1073.html
-  - [新着] https://www.city.yubari.lg.jp/soshiki/list1-1.html
-- 012106 岩見沢市｜部分確認｜13頁／探索残 0｜採用・新着
-  - [新着] https://www.city.iwamizawa.hokkaido.jp/
-  - [新着] https://www.city.iwamizawa.hokkaido.jp/oshirase_all.html
-  - [新着] https://www.city.iwamizawa.hokkaido.jp/news_list.html
-  - [その他] https://www.city.iwamizawa.hokkaido.jp/eventboshu_list.html
-  - [その他] https://www.city.iwamizawa.hokkaido.jp/goiken.html
-  - [その他] https://www.city.iwamizawa.hokkaido.jp/soshiki/hisho/koho/1/2/2790.html
-  - [採用] https://www.city.iwamizawa.hokkaido.jp/material/files/group/1/yuuryoukoukoku_boshuuyoukou.pdf
-  - [探索] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/index.html
-  - [採用] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/index.html
-  - [採用] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/1/index.html
-  - [その他] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/2/index.html
-  - [その他] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/13913.html
-  - [その他] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/18445.html
-- 012025 函館市｜部分確認｜1頁／探索残 0｜対象区分未把握
-  - [その他] https://www.city.hakodate.hokkaido.jp/
+- 016080 様似町｜未確認｜0頁／探索残 0｜対象区分未把握
+  - 未取得: https://www.samani.jp/ — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+  - 未取得: https://www.samani.jp/info/index1.html — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
 - 015121 浜頓別町｜未確認｜0頁／探索残 0｜対象区分未把握
   - 未取得: https://www.town.hamatonbetsu.hokkaido.jp/ — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
   - 未取得: https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103 — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
   - 未取得: https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88 — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-- 016080 様似町｜未確認｜0頁／探索残 0｜対象区分未把握
-  - 未取得: https://www.samani.jp/ — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-  - 未取得: https://www.samani.jp/info/index1.html — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
 - 016632 浜中町｜未確認｜0頁／探索残 0｜対象区分未把握
   - 未取得: https://www.townhamanaka.jp/ — 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
   - 未取得: https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html — 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
   - 未取得: https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/ — 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-- 012050 室蘭市｜部分確認｜2頁／探索残 34｜採用・教育・新着
+- 012050 室蘭市｜部分確認｜8頁／探索残 20｜採用・教育
+  - [その他] https://www.city.muroran.lg.jp/
+  - [採用] https://www.city.muroran.lg.jp/administration/?category=310
+  - [教育] https://www.city.muroran.lg.jp/education/?category=40
+  - [採用] https://www.city.muroran.lg.jp/news/detail.html?content=2283
+  - [採用] https://www.city.muroran.lg.jp/administration/?content=11991
+  - [採用] https://www.city.muroran.lg.jp/administration/?content=6720
+  - [採用] https://www.city.muroran.lg.jp/administration/?content=12181
   - [採用] https://www.city.muroran.lg.jp/news/detail.html?content=2284
-  - [採用] https://www.city.muroran.lg.jp/news/detail.html?content=1818
   - 未取得: https://www.city.muroran.lg.jp/assets/images/news/news_20261019_171059.pdf — robots.txtで対象外
-  - 未取得: https://www.city.muroran.lg.jp/assets/images/news/news_20261019_171107.pdf — robots.txtで対象外
   - 未取得: https://www.city.muroran.lg.jp/assets/images/news/news_20261027_105616.pdf — robots.txtで対象外
-  - 未取得: https://www.city.muroran.lg.jp/assets/images/news/news_20260219_145301.pdf — robots.txtで対象外
-  - 未取得: https://www.city.muroran.lg.jp/assets/images/news/news_20260219_145312.pdf — robots.txtで対象外
-  - 未取得: https://www.city.muroran.lg.jp/assets/images/news/news_20260219_145329.pdf — robots.txtで対象外
   - 未取得: https://www.city.muroran.lg.jp/assets/images/content/content_20260721_103237.pdf — robots.txtで対象外
   - 未取得: https://www.city.muroran.lg.jp/assets/images/content/content_20260608_165950.pdf — robots.txtで対象外
   - 未取得: https://www.city.muroran.lg.jp/assets/images/content/content_20261020_183955.pdf — robots.txtで対象外
@@ -162,92 +135,39 @@
   - 未取得: https://www.city.muroran.lg.jp/assets/images/content/content_20260219_153917.pdf — robots.txtで対象外
   - 未取得: https://www.city.muroran.lg.jp/assets/images/content/content_20260219_153927.pdf — robots.txtで対象外
   - 未取得: https://www.city.muroran.lg.jp/assets/images/content/content_20260219_153936.pdf — robots.txtで対象外
-  - 未取得: https://www.city.muroran.lg.jp/news/detail.html?content=1677 — Client error '404 Not Found' for url 'https://www.city.muroran.lg.jp/news/detail.html?content=1677'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-  - 未取得: https://www.city.muroran.lg.jp/news/detail.html?content=1678 — Client error '404 Not Found' for url 'https://www.city.muroran.lg.jp/news/detail.html?content=1678'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-- 011002 札幌市｜部分確認｜18頁／探索残 30｜採用
-  - [採用] https://www.city.sapporo.jp/s334/15535.html
-  - [採用] https://www.city.sapporo.jp/s334/158818.html
-  - [採用] https://www.city.sapporo.jp/s334/198053.html
-  - [採用] https://www.city.sapporo.jp/kodomo-kyouiku/gakkoukyouiku/boshuu-saiyou/saiyoannai/r7maedaoshi/index.html
-  - [採用] https://www.city.sapporo.jp/kodomo-kyouiku/gakkoukyouiku/boshuu-saiyou/saiyoannai/kyoinsaiyokensa_r7/index.html
-  - [採用] https://www.city.sapporo.jp/kodomo-kyouiku/gakkoukyouiku/boshuu-saiyou/saiyoannai/kaikeinendo/index.html
-  - [採用] https://www.city.sapporo.jp/documents/199385/medhiaporisi-line.pdf
-  - [採用] https://www.city.sapporo.jp/s334/213807.html
-  - [採用] https://www.city.sapporo.jp/documents/208108/r8zissihenkouten.pdf
-  - [採用] https://www.city.sapporo.jp/s334/237354.html
-  - [採用] https://www.city.sapporo.jp/s334/241319.html
-  - [採用] https://www.city.sapporo.jp/documents/235130/syutudaihousin_r10.pdf
-  - [採用] https://www.city.sapporo.jp/s334/198318.html
-  - [採用] https://www.city.sapporo.jp/s334/199417.html
-  - [採用] https://www.city.sapporo.jp/documents/199416/r8saiyouhenkouten.pdf
-  - [採用] https://www.city.sapporo.jp/s334/199418.html
-  - [採用] https://www.city.sapporo.jp/s334/208298.html
-  - [採用] https://www.city.sapporo.jp/s332/157332.html
-- 012033 小樽市｜部分確認｜17頁／探索残 70｜採用
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8_youryou_tyouriinyoumuin.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8_situmonjikou.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8koukituika_goukakusya.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8koukituika_hoketugoukakusya.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2025101000023/
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8_gaiyou.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8_youryou_yakuzaisi2.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8_youryou_eiseikagaku.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8_situmonjikou2.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8koukituika_goukakusya2.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8koukituika_hoketugoukakusya2.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8kouki_gijyutugoukakusya.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2026101600022/
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8gaiyou.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8youryou_jimu.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8youryou_jimu_syakaifukusisi.pdf
-  - [採用] https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8youryou_jimu_syougai.pdf
-  - 未取得: https://www.city.otaru.lg.jp/docs/2021040200012/file_contents/R8_katudoucyousatouhoukokusyo.docx — HTML/PDF以外
-- 012041 旭川市｜部分確認｜15頁／探索残 55｜採用
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/p002287_d/fil/bosyuu_R91215.pdf
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/p002287_d/fil/01_annai_syougai.pdf
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/p002287_d/fil/kaikei_rirekisho_p.pdf
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/d085073.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/d084985.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/d084868.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/d084551.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/d084455.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/kurashi/311/312/d070428.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/kurashi/311/312/d084003.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/kurashi/311/312/d084004.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/kurashi/311/312/d081749.html
-  - [採用] https://www.city.asahikawa.hokkaido.jp/hanyoukanri/saiyo_new/d080698_d/fil/01_R8_schedule.pdf
-  - [採用] https://www.city.asahikawa.hokkaido.jp/hospital/3304/d078373.html
-  - [その他] https://www.city.asahikawa.hokkaido.jp/10013/10014/d059874_d/fil/01_dai_gyou_goukaku.pdf
-  - 未取得: https://www.city.asahikawa.hokkaido.jp/kurashi/364/392/work0001/d085222_d/fil/2027winter.pdf — PDFの文字抽出不能（画像PDF等、手動確認）
-  - 未取得: https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/p002287_d/fil/kaikei_rirekisho_e.xls — HTML/PDF以外
-  - 未取得: https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/[@@URL_PAGE79687@@] — Client error '404 Not Found' for url 'https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/[@@URL_PAGE79687@@]'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-- 016624 厚岸町｜部分確認｜18頁／探索残 26｜採用・教育・新着
-  - [新着] https://www.akkeshi-town.jp/
+- 012106 岩見沢市｜部分確認｜10頁／探索残 0｜採用・新着
+  - [その他] https://www.city.iwamizawa.hokkaido.jp/
+  - [新着] https://www.city.iwamizawa.hokkaido.jp/oshirase_all.html
+  - [新着] https://www.city.iwamizawa.hokkaido.jp/news_list.html
+  - [その他] https://www.city.iwamizawa.hokkaido.jp/eventboshu_list.html
+  - [探索] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/index.html
+  - [採用] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/index.html
+  - [採用] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/1/index.html
+  - [その他] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/2/index.html
+  - [その他] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/13913.html
+  - [その他] https://www.city.iwamizawa.hokkaido.jp/shiseijoho/saiyou/18445.html
+- 016624 厚岸町｜部分確認｜18頁／探索残 15｜採用・教育・新着
+  - [その他] https://www.akkeshi-town.jp/
   - [採用] https://www.akkeshi-town.jp/recruit/
+  - [採用] https://www.akkeshi-town.jp/file/contents/30/41780/syakaikyouikushuji.pdf
+  - [採用] https://www.akkeshi-town.jp/file/contents/30/47157/gakugeiin.pdf
   - [教育] https://www.akkeshi-town.jp/gyosei/soshiki/kyoiku_shougai/
-  - [その他] https://www.akkeshi-town.jp/file/contents/30/41780/syakaikyouikushuji.pdf
-  - [その他] https://www.akkeshi-town.jp/file/contents/30/47157/gakugeiin.pdf
-  - [教育] https://www.akkeshi-town.jp/shisetsu/shukai/
-  - [採用] https://www.akkeshi-town.jp/oshirase/4166/
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/46921/r804saiyousuisanngisi.pdf
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/45847/hoikushi2.pdf
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/47157/sokuryougisi_zuizi.pdf
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/47157/hokennsi.pdf
   - [採用] https://www.akkeshi-town.jp/file/contents/30/51651/syakaihukushi_R8_R9.pdf
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/52166/doboku_saiyou_R9.pdf
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/52167/hoiku_saiyou_R9.pdf
   - [採用] https://www.akkeshi-town.jp/file/contents/30/52258/ippann_bosyu.pdf
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/52312/hokenshi.pdf
-  - [採用] https://www.akkeshi-town.jp/file/contents/30/52339/eiyoushi_bosyu.pdf
-  - [採用] https://www.akkeshi-town.jp/oshirase/4133/
-- P01 北海道｜部分確認｜14頁／探索残 49｜採用・新着
-  - [新着] https://www.pref.hokkaido.lg.jp/
-  - [採用] https://www.pref.hokkaido.lg.jp/kn/sum/120424.html
+  - [新着] https://www.akkeshi-town.jp/oshirase/
+  - [教育] https://www.akkeshi-town.jp/gyosei/soshiki/kyoiku/
+  - [教育] https://www.akkeshi-town.jp/gyosei/soshiki/kyoiku_shido/
+  - [教育] https://www.akkeshi-town.jp/shisetsu/shukai/
+  - [探索] https://www.akkeshi-town.jp/gyosei/
+  - [探索] https://www.akkeshi-town.jp/sitemap/
+  - [採用] https://www.akkeshi-town.jp/byoin/bosyu/
+  - [その他] https://www.akkeshi-town.jp/file/contents/3626/41459/nshojyoR08.pdf
+  - [その他] https://www.akkeshi-town.jp/file/contents/3626/41459/R08iryousoudannin.pdf
+  - [その他] https://www.akkeshi-town.jp/furusato/bosyuu/
+  - [採用] https://www.akkeshi-town.jp/file/contents/3920/45920/kyouryoku_youryou.pdf
+- P01 北海道｜部分確認｜14頁／探索残 18｜採用
+  - [その他] https://www.pref.hokkaido.lg.jp/
   - [採用] https://www.pref.hokkaido.lg.jp/hj/nny/index.html
-  - [採用] https://www.pref.hokkaido.lg.jp/fs/1/3/2/6/2/0/6/0/_/%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E5%AE%9F%E6%96%BD%E7%8A%B6%E6%B3%81.pdf
   - [採用] https://www.pref.hokkaido.lg.jp/fs/1/3/2/6/2/0/6/1/_/%E6%8E%A1%E7%94%A8%E9%81%B8%E8%80%83%E5%AE%9F%E6%96%BD%E7%8A%B6%E6%B3%81(%E9%9A%9C%E3%81%8C%E3%81%84%E9%9B%A3%E7%97%85).pdf
   - [採用] https://www.pref.hokkaido.lg.jp/hj/nny/a0005/
   - [採用] https://www.pref.hokkaido.lg.jp/hj/nny/a0005/sonotasaiyou/
@@ -258,8 +178,10 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
   - [採用] https://www.pref.hokkaido.lg.jp/hj/nny/docs/
   - [採用] https://www.pref.hokkaido.lg.jp/hj/nny/
   - [採用] https://www.pref.hokkaido.lg.jp/hj/nny/senkousiken.html
+  - [採用] https://www.pref.hokkaido.lg.jp/kz/jzi/260121.html
+  - [採用] https://www.pref.hokkaido.lg.jp/sm/jnj/rinjisyokuinbosyu.html
   - 未取得: https://www.pref.hokkaido.lg.jp/category/d004/ — ページ本文が空または動的レンダリング依存
-  - 未取得: https://www.pref.hokkaido.lg.jp/category/d008/ — ページ本文が空または動的レンダリング依存
   - 未取得: https://www.pref.hokkaido.lg.jp/category/d004/c009/s019/ — ページ本文が空または動的レンダリング依存
   - 未取得: https://www.pref.hokkaido.lg.jp/hj/nny/disability.html — Client error '404 Not Found' for url 'https://www.pref.hokkaido.lg.jp/hj/nny/disability.html'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+  - 未取得: https://www.pref.hokkaido.lg.jp/fs/1/2/6/5/5/3/3/0/_/%E4%BA%8B%E5%8B%99%E7%B3%BB.pdf — PDFの文字抽出不能（画像PDF等、手動確認）

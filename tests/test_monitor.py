@@ -252,7 +252,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.7",report)
+            self.assertIn("v0.8",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))
@@ -540,5 +540,102 @@ class MonitorTests(unittest.TestCase):
             self.assertEqual(1,len(rows))
             self.assertEqual(u+"active",rows[0]["url"])
             self.assertIn("要確認",rows[0]["status"])
+
+    def test_v8_direct_and_fallback(self):
+        u="https://city.example/"
+        calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u: return Page(url,"公式ホーム","町の情報",[("職員採用",u+"jobs"),("教育委員会",u+"edu")])
+                if url==u+"jobs": return Page(url,"職員採用","採用案内",[("社会教育主事募集",u+"job.pdf"),("採用試験案内",u+"new.pdf")])
+                if url==u+"edu": return Page(url,"教育委員会","教育情報",[])
+                if url==u+"news": return Page(url,"新着情報","新着情報",[])
+                return Page(url,"募集要領","社会教育主事 正職員 募集 応募資格 年齢不問",[],True)
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=18,monitor_pages=10,basic_pages=10,depth=3,birth_year=1982,target_age=45,birth_date=None,mode="monitor")
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        entries={"採用":[u+"jobs"],"教育":[u+"edu"],"新着":[u+"news"]}
+        r=crawl(row,[],[],a,Fake,entries=entries,verified_recruit=True,fingerprints={u+"job.pdf":"old"})
+        self.assertEqual("direct",r["strategy"])
+        self.assertNotIn(u,calls)
+        self.assertIn(u+"job.pdf",calls)
+        self.assertIn(u+"new.pdf",calls)
+        self.assertLessEqual(r["fetch_count"],10)
+        self.assertNotEqual("確認範囲充足",r["status"])
+        calls.clear()
+        r=crawl(row,[],[],a,Fake,entries=entries)
+        self.assertEqual("bootstrap",r["strategy"])
+        self.assertIn(u,calls)
+        class Failed(Fake):
+            def get(self,url):
+                if url==u+"jobs": raise ValueError("403 Forbidden")
+                return super().get(url)
+        calls.clear()
+        r=crawl(row,[],[],a,Failed,entries=entries,verified_recruit=True)
+        self.assertIn(u,calls)
+        self.assertNotIn("採用",r["current_coverage"])
+
+    def test_v8_mode_state_and_cursor(self):
+        db=sqlite3.connect(":memory:");setup(db)
+        r={"code":"001","name":"試験町","prefecture":"北海道","at":"2026-12-31T09:00:00+09:00","status":"部分確認","pages":[],"hits":[],"errors":[],"pending":[{"url":"https://city.example/job.pdf","lane":"detail"}]}
+        record(db,r)
+        record(db,{**r,"mode":"monitor","pending":[]})
+        self.assertIn("job.pdf",db.execute("SELECT result FROM checks").fetchone()[0])
+        self.assertNotIn("job.pdf",db.execute("SELECT result FROM monitor_checks").fetchone()[0])
+        db.execute("INSERT INTO cursor VALUES (?,?)",("all","002"))
+        db.execute("INSERT INTO cursor VALUES (?,?)",("monitor:all","001"))
+        rows=[{"code":x} for x in ("001","002","003")]
+        self.assertEqual("003",select_batch(db,rows,"all",1,0,[])[0][0]["code"])
+        self.assertEqual("002",select_batch(db,rows,"all",1,0,[],mode="monitor")[0][0]["code"])
+
+    def test_v8_manual_queue_both_modes(self):
+        db=sqlite3.connect(":memory:");setup(db)
+        u="https://city.example/job.pdf"
+        r={"code":"011002","name":"札幌市","prefecture":"北海道","at":"2026-12-30T09:00:00+09:00","status":"部分確認","pages":[],"hits":[],"coverage":[],"queue_remaining":0,"errors":[{"url":u,"reason":"PDFの文字抽出不能","manual":True}]}
+        record(db,r)
+        m={**r,"mode":"monitor","at":"2026-12-31T09:00:00+09:00","errors":[]}
+        record(db,m)
+        with tempfile.TemporaryDirectory() as t:
+            out=Path(t)
+            write_report([],[],"","北海道",out,db,mode="monitor")
+            self.assertIn(u,(out/"manual_review.csv").read_text(encoding="utf-8-sig"))
+            self.assertIn(r["at"],(out/"manual_review.csv").read_text(encoding="utf-8-sig"))
+            record(db,{**m,"pages":[{"url":u,"title":"募集要領"}]})
+            write_report([],[],"","北海道",out,db,mode="monitor")
+            self.assertNotIn(u,(out/"manual_review.csv").read_text(encoding="utf-8-sig"))
+
+    def test_v8_support_role_reference(self):
+        u="https://city.example/support"
+        h=candidate(Page(u,"集落支援員（地域学校協働コーディネーター）募集","集落支援員 地域学校協働コーディネーター 募集 応募資格 年齢不問",[]),"",1982,45)
+        self.assertIsNotNone(h)
+        self.assertNotIn(h["tag"],ACTION_TAGS)
+        self.assertEqual("雇用形態要確認（参考）",h["tag"])
+        h=candidate(Page(u,"正職員 集落支援員（地域学校協働コーディネーター）募集","正職員 集落支援員 地域学校協働コーディネーター 募集 応募資格 年齢不問",[]),"",1982,45)
+        self.assertIn(h["tag"],ACTION_TAGS)
+
+    def test_v8_entry_path_and_robots(self):
+        self.assertEqual("",exclusion_reason("教育委員会 会議録 点検評価", "https://city.example/kosodate/kyoikuiinkai"))
+        f=Fetcher({"city.example"},0,False)
+        try:
+            with patch.object(f,"raw",side_effect=ValueError("403 Forbidden")) as raw:
+                for path in ("a","b"):
+                    with self.assertRaisesRegex(ValueError,"robots.txt取得不能"):
+                        f.check_robots("https://city.example/"+path)
+                self.assertEqual(1,raw.call_count)
+        finally: f.close()
+
+    def test_v8_recheck_no_false_closure(self):
+        db=sqlite3.connect(":memory:");setup(db)
+        u="https://city.example/job"
+        h=candidate(Page(u,"社会教育主事募集","正職員 社会教育主事募集 応募資格 年齢不問",[]),"",1982,45)
+        r={"code":"011002","name":"札幌市","prefecture":"北海道","at":"2026-12-31T09:00:00+09:00","status":"部分確認","pages":[],"hits":[h],"errors":[]}
+        record(db,r)
+        retry={**r,"mode":"monitor","hits":[],"errors":[{"url":u,"reason":"403 Forbidden"}]}
+        self.assertEqual([],record(db,retry))
+        changes=record(db,{**retry,"errors":[],"pages":[{"url":u}]})
+        self.assertEqual(1,len(changes))
+        self.assertEqual("再確認時に候補根拠なし（要手動確認）",changes[0]["tag"])
 
 if __name__=="__main__": unittest.main()

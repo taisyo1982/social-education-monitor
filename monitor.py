@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from datetime import date, datetime
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
@@ -43,7 +43,7 @@ AGE += r"|(?:19|20)\d{2}\s*年\s*(?:\d{1,2}\s*月\s*\d{1,2}\s*日\s*)?(?:以降|
 DEADLINE = r"応募締切日?|募集締切日?|申込締切日?|申込期限|応募期限|受付期間|募集期間|申込期間|応募期間|申込受付期間|受付締切日?|受付期限|締切日|申込み期間"
 DATE = r"(?:(?:令和|平成|昭和)\s*(?:元|\d{1,2})\s*年|20\d{2}\s*年)\s*\d{1,2}\s*月\s*\d{1,2}\s*日|20\d{2}[-/.]\d{1,2}[-/.]\d{1,2}"
 DATE_RE = re.compile(DATE)
-VERSION = 2
+VERSION = 3
 RESULT_PAGE = r"(?:最終|第[12一二]次|補欠)?合格者|合格発表|採用試験実施状況|選考結果|試験結果"
 TEACHER = r"教員採用|教職員採用|教諭採用|教員選考|教員候補|教職員募集"
 OTHER_JOB = r"土木技師|土木技術|建築技術|機械技術|電気技術|保育士|看護師|薬剤師|医師|保健師|栄養士|消防吏員|測量技師|水産技師|給食調理員"
@@ -51,6 +51,14 @@ FORM = r"履歴書|申込書|申請書|職務経歴書|記載例|受験票|面�
 CLOSED = r"受付(?:は|を)?終了|募集(?:は|を)?終了|受付を締め切|募集を締め切|受付終了いたしました|募集終了いたしました"
 DETAIL = r"受験資格|応募資格|応募要件|受験要件|募集要領|募集要項|実施要領|募集締切|採用予定日|採用予定人数|採用予定者数|職務内容|業務内容"
 SPECIAL = r"学芸員|図書館司書"
+CATEGORIES = ("採用","教育","新着")
+INTERVIEW = r"職員インタビュー|先輩職員|働いている職員の様子|職員の声|職員に聞いて|仕事紹介|職員紹介"
+ARCHIVE = r"過去の採用|過年度|採用試験の実施状況|過去の試験|アーカイブ|バックナンバー"
+ENTRY = {
+    "採用": r"(?:市|町|村|道|県|区)?職員採用(?:試験)?(?:情報|案内)?|採用情報|職員募集(?:情報)?|正規職員(?:採用)?|人事・採用",
+    "教育": r"教育委員会(?:事務局)?(?:社会教育部|教育部)?(?:社会教育課|生涯学習課)?|(?:教育部)?(?:社会教育|生涯学習)(?:課|文化課|推進課|係|部)?",
+    "新着": r"新着(?:情報|一覧|記事)?|最新情報|お知らせ(?:一覧|情報)?|更新情報|市からのお知らせ|町からのお知らせ|村からのお知らせ",
+}
 ACTION_TAGS = {"優先確認", "社会教育主事等・要詳細確認", "要確認"}
 
 
@@ -80,7 +88,12 @@ def canonical(url):
         raise ValueError("HTTP(S) 公開URLのみ")
     if p.port not in (None, 80, 443):
         raise ValueError("非標準ポート")
-    return urlunsplit((p.scheme, p.netloc.lower(), p.path or "/", p.query, ""))
+    # 追跡用パラメータのみ除去。自治体CMSのcontent/id等は保持。
+    q = p.query
+    if re.search(r"(?:^|&)(?:utm_[^=]+|fbclid|gclid)=", q, re.I):
+        q = urlencode([(k,v) for k,v in parse_qsl(q,keep_blank_values=True)
+                       if not re.match(r"utm_|fbclid$|gclid$",k,re.I)])
+    return urlunsplit((p.scheme, p.netloc.lower(), p.path or "/", q, ""))
 
 
 def hostkey(url):
@@ -97,11 +110,52 @@ def kind(label):
     return ""
 
 
+def entry_kind(label):
+    label=norm(label)
+    # 見出し・リンク文字列の厳格な判定。本文に職種語があるだけでは入口扱いしない。
+    label=re.split(r"\s*[|｜]\s*|\s*/\s*|\s+[-－]\s+",label,maxsplit=1)[0].strip()
+    for k,pattern in ENTRY.items():
+        if re.fullmatch(pattern,label):
+            return k
+    return ""
+
+
+def entry_label(page, label):
+    if page.pdf:
+        return ""
+    result=entry_kind(page.title)
+    if result: return result
+    linked=entry_kind(label)
+    return linked if linked and kind(page.title)==linked else ""
+
+
+def ignored_url(url):
+    path=urlsplit(url).path.lower()
+    return bool(path.endswith((".xml",".rss",".atom",".doc",".docx",".xls",".xlsx",".zip",".pptx"))
+                or "/rss/" in path or "@@" in path or "%40%40" in path)
+
+
+def old_link(label,url):
+    if re.search(ARCHIVE,label) or re.search(r"/(?:kako|archive)/|@archive",url,re.I):
+        return True
+    today=datetime.now(JST).date()
+    year=today.year-(today.month<4)
+    for m in re.finditer(r"令和\s*(\d+)\s*年(?:度)?|(?<!\d)(20\d{2})\s*年(?:度)?",label):
+        y=2018+int(m[1]) if m[1] else int(m[2])
+        if y<year:
+            return True
+    return False
+
+
 def priority(label, url, parent):
     label = norm(label)
     path = urlsplit(url).path.lower()
     pdf = path.endswith(".pdf")
-    if path.endswith((".doc", ".docx", ".xls", ".xlsx", ".zip", ".pptx")): return 0
+    if ignored_url(url): return 0
+    if re.search(INTERVIEW,label) and not re.search(r"募集要項|募集要領",label): return 0
+    if (re.search(ARCHIVE,label) or re.search(r"/(?:kako|archive)/|@archive",url,re.I)) and not re.search(CORE,label): return 0
+    if old_link(label,url) and not re.search(CORE,label): return 20
+    if (k:=entry_kind(label)): return {"採用":133,"教育":132,"新着":131}[k]
     if re.search(r"ログイン|お問い合わせ|メール|申込フォーム|申請フォーム|SNS|動画", label): return 0
     if re.search(RESULT_PAGE, label) or re.search(FORM, label): return 0
     field = bool(re.search(FIELD, label))
@@ -130,6 +184,7 @@ class Page:
     text: str
     links: list
     pdf: bool = False
+    sections: tuple = ()
 
 
 def decode_page(url, content, content_type=""):
@@ -141,6 +196,8 @@ def decode_page(url, content, content_type=""):
         if len(norm(text)) < 30:
             raise ValueError("PDFの文字抽出不能（画像PDF等、手動確認）")
         return Page(url, Path(urlsplit(url).path).name, text, [], True)
+    if ignored_url(url) or "xml" in content_type.lower():
+        raise ValueError("RSS/XML・対象外文書（募集本文ではない）")
     if "html" not in content_type and not content.lstrip().startswith(b"<"):
         raise ValueError("HTML/PDF以外")
     charset = re.search(r"charset\s*=\s*([\w-]+)", content_type, re.I)
@@ -153,6 +210,7 @@ def decode_page(url, content, content_type=""):
         headings = [norm(t.text_content()) for t in root.xpath("//h1")]
     if headings and headings[0] and headings[0] not in title:
         title = " / ".join(dict.fromkeys([headings[0], title]))[:500]
+    sections=tuple(norm(h.text_content()) for h in root.xpath("//main//h2|//main//h3|//article//h2|//*[@role='main']//h2"))
     links = []
     for a in root.xpath("//a[@href]"):
         label = norm(a.text_content() or a.get("title") or " ".join(a.xpath(".//img/@alt")))
@@ -172,7 +230,7 @@ def decode_page(url, content, content_type=""):
     text = "\n".join(norm(t) for t in body.itertext() if norm(t))
     if len(text) < 25:
         raise ValueError("ページ本文が空または動的レンダリング依存")
-    return Page(url, title, text, list(dict.fromkeys(links)))
+    return Page(url, title, text, list(dict.fromkeys(links)), sections=sections)
 
 
 class Fetcher:
@@ -348,6 +406,8 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
     title = norm(page.title + " " + origin)
     # PDFのファイル名は職種を示さないため、冒頭の募集表題も評価する。
     head = title + (" " + s[:420] if page.pdf else "")
+    if ignored_url(page.url) or re.search(INTERVIEW,title):
+        return None
     if re.search(RESULT_PAGE, title) or (re.search(TEACHER, title) and not re.search(FIELD, title)):
         return None
     if re.search(FORM, title) and not re.search(r"募集要領|募集要項|実施要領", title):
@@ -383,7 +443,19 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
         employment = "有期の可能性（原文確認）"
     else:
         employment = "雇用形態要確認（混在含む）"
-    age = list(dict.fromkeys(m.group() for m in re.finditer(AGE, s)))[:12] if not mixed else []
+    age = []
+    if not mixed:
+        for m in re.finditer(AGE,s):
+            a=m.group()
+            if re.search(r"(?:昭和|平成|令和|19\d{2}|20\d{2})",a):
+                before=s[max(0,m.start()-35):m.start()]
+                after=s[m.end():m.end()+20]
+                if re.match(r"\s*(?:採用|任用|入庁|勤務|受付|募集)",after) or re.search(r"(?:採用日|任用開始日|採用予定日)\s*[:：]?\s*$",before):
+                    continue
+                if not (re.search(r"生まれ|出生",a+after) or re.search(r"生年月日|年齢|生年",before)):
+                    continue
+            if a not in age: age.append(a)
+        age=age[:12]
     deadline_evidence = evidence(s, DEADLINE, 50, 8)
     deadline = parse_deadline(s) if not mixed else ""
     ended = bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}",deadline) and date.fromisoformat(deadline) < datetime.now(JST).date())
@@ -411,73 +483,111 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
     return content
 
 
-def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None):
-    homes = [row["homepage"], *seeds]
+def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entries=None):
+    entries=entries or {}
+    entry_urls={canonical(u):k for k,urls in entries.items() if k in CATEGORIES for u in urls}
+    homes = [row["homepage"], *seeds, *entry_urls]
     allowed = {hostkey(u) for u in homes}
     f = fetcher_factory(allowed, args.delay, args.allow_http)
     queue, seen, pages, errors, hits = [], set(), [], [], {}
     if resume and resume.get("version") != VERSION:
-        resume = None  # 旧版で低優先度ページに偏った探索を一度だけやり直す
+        resume = None
     if resume and not resume.get("pending") and not resume.get("errors"):
         resume = None
     done = set((resume or {}).get("done_urls", []))
-    queued = {}
-    coverage = set((resume or {}).get("coverage", []))
-    seq = 0
+    aliases=dict((resume or {}).get("aliases",{}))
+    prior_coverage=set((resume or {}).get("coverage", []))
+    coverage=set(prior_coverage)
+    current=set()
+    discovered={}
+    queued={}
+    seq=0
+    fetch_count=0
+    duplicates=0
+    failures={}
 
-    def put(url, label, score, depth):
+    def put(url,label,score,depth,refresh=False):
         nonlocal seq
-        try: url = canonical(url)
+        try: url=canonical(url)
         except ValueError: return
-        if hostkey(url) not in allowed or url in seen or url in done or queued.get(url, -1) >= score: return
-        queued[url] = score
-        seq += 1
-        heapq.heappush(queue, (-score, seq, url, label, depth))
+        if ignored_url(url) or hostkey(url) not in allowed: return
+        if url in aliases: url=aliases[url]
+        if url in seen or (url in done and not refresh) or queued.get(url,-1)>=score: return
+        queued[url]=score
+        seq+=1
+        heapq.heappush(queue,(-score,seq,url,label,depth))
 
     if resume:
-        for item in resume.get("pending", []):
+        for item in resume.get("pending",[]):
             put(item["url"],item["label"],item["score"],item["depth"])
         for e in resume.get("errors",[]):
-            if not re.search(r"HTML/PDF以外",e["reason"]):
-                put(e["url"],"再確認",100,0)
-    else:
-        put(row["homepage"], "公式トップ", 150, 0)
-        for old in previous: put(old, "前回検出した募集", 125, 0)
-    for u in seeds: put(u, "既知の公式ページ", 135, 0)
+            put(e["url"],"再確認",80,0)
+    # 各回、入口は再取得する。探索残を消化している間の新着を取りこぼさない。
+    put(row["homepage"],"公式トップ",170,0,True)
+    for u,k in entry_urls.items(): put(u,k,165,0,True)
+    for u in seeds: put(u,"既知の公式ページ",150,0,not resume)
+    for old in previous: put(old,"前回検出した募集",145,0,True)
     try:
-        while queue and len(seen) < args.max_pages:
-            neg_score, _, url, label, depth = heapq.heappop(queue)
-            if url in seen or url in done or queued.get(url)!=-neg_score: continue
+        while queue and fetch_count<args.max_pages:
+            neg_score,_,url,label,depth=heapq.heappop(queue)
+            if url in seen or queued.get(url)!=-neg_score: continue
             seen.add(url)
+            fetch_count+=1
             try:
-                page = f.get(url)
-                done.add(url)
-                p_kind = kind(page.title) or kind(label)
-                if p_kind in ("採用","教育","新着"):
-                    coverage.add(p_kind)
-                pages.append({"url":page.url,"title":page.title,"kind":p_kind or "その他"})
-                hit = candidate(page, label, args.birth_year, args.target_age, args.birth_date)
-                if hit:
-                    hits[hit["url"]] = hit
-                if depth < args.depth:
-                    for link_label, link_url in page.links:
-                        score = priority(link_label, link_url, p_kind)
-                        if score:
-                            put(link_url, link_label, score, depth+1)
+                page=f.get(url)
+                final=canonical(page.url)
+                if hostkey(final) not in allowed:
+                    raise ValueError("未登録ドメインへの遷移（要確認）: "+final)
+                if final!=url:
+                    aliases[url]=final
+                done.update((url,final))
+                if final in seen and final!=url:
+                    duplicates+=1
+                    continue
+                seen.add(final)
+                p_kind=kind(page.title) or kind(label)
+                expected=entry_urls.get(url) or entry_urls.get(final)
+                ek=entry_label(page,label)
+                if expected and not page.pdf and (final!=canonical(row["homepage"]) or url==final):
+                    # 人手登録・実際に取得した入口。異なる種別のページへ遷移した場合は信用しない。
+                    if expected==kind(page.title) or expected==ek:
+                        ek=expected
+                if url==canonical(row["homepage"]) and any(re.match(r"^(?:新着情報|お知らせ|更新情報)(?:\s*[A-Z ]+)?$",h) for h in page.sections):
+                    current.add("新着"); coverage.add("新着")
+                if ek in CATEGORIES:
+                    coverage.add(ek); current.add(ek)
+                    discovered.setdefault(ek,[])
+                    if final not in discovered[ek]: discovered[ek].append(final)
+                # 旧版テスト・一般ページでは見出し分類を表示のみ使用する。
+                pages.append({"url":final,"title":page.title,"kind":ek or p_kind or "その他","entry":ek or ""})
+                if url!=canonical(row["homepage"]):
+                    hit=candidate(page,label,args.birth_year,args.target_age,args.birth_date)
+                    if hit: hits[hit["url"]]=hit
+                if depth<args.depth:
+                    for link_label,link_url in page.links:
+                        score=priority(link_label,link_url,p_kind)
+                        lk=entry_kind(link_label)
+                        if lk and lk not in current: score=max(score,155)
+                        if score: put(link_url,link_label,score,depth+1)
             except Exception as exc:
-                errors.append({"url":url,"reason":str(exc)[:350]})
+                failures[url]={"url":url,"reason":str(exc)[:350]}
     finally:
         f.close()
-    pending = [{"url":u,"label":label,"score":-score,"depth":depth} for score,_,u,label,depth in sorted(queue) if u not in seen and u not in done and queued.get(u)==-score]
-    remaining = len(pending)
-    status = "確認範囲充足" if {"採用","教育","新着"} <= coverage and not errors and not remaining else "部分確認" if pages else "未確認"
+    errors=list(failures.values())
+    pending=[{"url":u,"label":label,"score":-score,"depth":depth}
+             for score,_,u,label,depth in sorted(queue) if u not in seen and queued.get(u)==-score]
+    remaining=len(pending)
+    status="確認範囲充足" if set(CATEGORIES)<=coverage and not errors and not remaining else "部分確認" if pages or coverage else "未確認"
     return {"version":VERSION,"code":row["code"],"name":row["name"],"prefecture":row["prefecture"],"status":status,
-            "coverage":sorted(coverage),"pages":pages,"errors":errors,"queue_remaining":remaining,"pending":pending,"done_urls":sorted(done),"hits":list(hits.values()),"at":now()}
+            "coverage":sorted(coverage),"current_coverage":sorted(current),"entrypoints":discovered,"aliases":aliases,
+            "pages":pages,"errors":errors,"queue_remaining":remaining,"pending":pending,"done_urls":sorted(done),
+            "fetch_count":fetch_count,"duplicates":duplicates,"hits":list(hits.values()),"at":now()}
 
 
 def setup(db):
     db.executescript("""
       PRAGMA journal_mode=DELETE;
+      CREATE TABLE IF NOT EXISTS entrypoints(code TEXT, kind TEXT, url TEXT, at TEXT, PRIMARY KEY(code,kind,url));
       CREATE TABLE IF NOT EXISTS cursor(scope TEXT PRIMARY KEY, code TEXT);
       CREATE TABLE IF NOT EXISTS checks(code TEXT PRIMARY KEY, at TEXT, status TEXT, result TEXT);
       CREATE TABLE IF NOT EXISTS findings(code TEXT,url TEXT,digest TEXT,first_seen TEXT,last_seen TEXT,data TEXT,PRIMARY KEY(code,url));
@@ -504,6 +614,9 @@ def select_batch(db, rows, scope, count, retry_count, priorities):
 
 
 def record(db, result):
+    for k, urls in result.get("entrypoints",{}).items():
+        for url in urls:
+            db.execute("INSERT OR REPLACE INTO entrypoints VALUES (?,?,?,?)",(result["code"],k,url,result["at"]))
     result_no_hits = {k:v for k,v in result.items() if k != "hits"}
     db.execute("INSERT OR REPLACE INTO checks VALUES (?,?,?,?)",
                (result["code"],result["at"],result["status"],json.dumps(result_no_hits,ensure_ascii=False)))
@@ -558,12 +671,14 @@ def write_report(results, changes, next_code, scope, out, db):
     report_total = sum(historical[c]=="確認範囲充足" for c in recorded)
     attempted = [r for r in results if not r["code"].startswith("P")]
     # 集計上の「閲覧済み」は少なくとも本文を取得した自治体。完全網羅とは別。
-    lines = [f"# 社会教育系採用監視 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
+    lines = [f"# 社会教育系採用監視 v0.3 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
         f"- 対象: {scope} / 今回自治体巡回 {len(attempted)} / 本文取得 {sum(bool(r['pages']) for r in attempted)}",
         f"- 確認範囲充足 {sum(r['status']=='確認範囲充足' for r in attempted)} / 部分・未確認 {sum(r['status']!='確認範囲充足' for r in attempted)}",
         f"- 累積台帳: {len(recorded)}/{len(codes)} 自治体に巡回記録あり / 確認範囲充足 {report_total} / 未巡回 {len(codes)-len(recorded)}",
         f"- 都道府県横断: {len(prefs)}件試行 / 本文取得 {sum(bool(r['pages']) for r in prefs)}",
         f"- 通知対象の新規・更新候補: {len(primary)} 件 / 参考・対象外: {len(review)} 件（求人の確定数ではありません）",
+        f"- リダイレクト重複: {sum(r.get('duplicates',0) for r in results)} 件（本文・候補の二重計上を抑制）",
+        f"- 今回の入口確認: 採用 {sum('採用' in r.get('current_coverage',[]) for r in attempted)} / 教育 {sum('教育' in r.get('current_coverage',[]) for r in attempted)} / 新着 {sum('新着' in r.get('current_coverage',[]) for r in attempted)}",
         f"- 次回開始: {next_code}", "", "## 新規・更新候補", ""]
     for c in sorted(primary,key=lambda x: (x["tag"] not in ("優先確認","社会教育主事等・要詳細確認"),x["prefecture"],x["name"])):
         lines += [f"### {c['type']}｜{c['prefecture']} {c['name']}｜{c['tag']}",
@@ -581,6 +696,7 @@ def write_report(results, changes, next_code, scope, out, db):
     lines += ["", "## 実行記録（全試行自治体・都道府県）",""]
     for r in results:
         lines.append(f"- {r['code']} {r['name']}｜{r['status']}｜{len(r['pages'])}頁／探索残 {r['queue_remaining']}｜{'・'.join(r['coverage']) or '対象区分未把握'}")
+        lines.append("  - 今回入口: "+ "・".join(r.get("current_coverage",[])) + " / 未確認入口: "+"・".join(k for k in CATEGORIES if k not in r["coverage"]))
         lines += [f"  - [{p['kind']}] {p['url']}" for p in r["pages"]]
         lines += [f"  - 未取得: {e['url']} — {e['reason']}" for e in r["errors"]]
     out.mkdir(parents=True,exist_ok=True)
@@ -588,9 +704,12 @@ def write_report(results, changes, next_code, scope, out, db):
     (out/"latest.md").write_text(report,encoding="utf-8")
     (out/"latest.json").write_text(json.dumps({"at":now(),"scope":scope,"next":next_code,"results":results,"changes":changes},ensure_ascii=False,indent=2),encoding="utf-8")
     with (out/"coverage.csv").open("w",encoding="utf-8-sig",newline="") as fh:
-        w = csv.writer(fh); w.writerow(["code","last_checked","status","pages","errors","remaining"])
+        w = csv.writer(fh); w.writerow(["code","last_checked","status","pages","errors","remaining","recruit","education","news"])
         for code, at, status, result in db.execute("SELECT code,at,status,result FROM checks ORDER BY code"):
-            r=json.loads(result); w.writerow([code,at,status,len(r["pages"]),len(r["errors"]),r["queue_remaining"]])
+            r=json.loads(result); w.writerow([code,at,status,len(r["pages"]),len(r["errors"]),r["queue_remaining"],*(int(k in r.get("coverage",[])) for k in CATEGORIES)])
+    with (out/"entrypoints.csv").open("w",encoding="utf-8-sig",newline="") as fh:
+        w=csv.writer(fh); w.writerow(["code","kind","url","last_checked"])
+        w.writerows(db.execute("SELECT code,kind,url,at FROM entrypoints ORDER BY code,kind,url"))
     return report, totals
 
 
@@ -614,6 +733,7 @@ def run(args):
     all_rows = read_registry(BASE/"data"/"municipalities.csv",1741)
     pref_rows = read_registry(BASE/"data"/"prefectures.csv",47)
     seeds = json.loads((BASE/"data"/"seeds.json").read_text(encoding="utf-8"))
+    registered=json.loads((BASE/"data"/"entrypoints.json").read_text(encoding="utf-8"))
     rows = all_rows if args.scope=="all" else [r for r in all_rows if r["prefecture"]==args.scope]
     if not rows: raise ValueError("対象都道府県が見つかりません")
     args.state.mkdir(parents=True,exist_ok=True)
@@ -637,10 +757,14 @@ def run(args):
                 prior=json.loads(rec[0])
                 if prior.get("pending") or prior.get("errors"):
                     resume=prior
-            tasks[row["code"]]=(row,seeds.get(row["code"],[]),old,resume)
+            entries={k:list(v) for k,v in registered.get(row["code"],{}).items()}
+            for k,url in db.execute("SELECT kind,url FROM entrypoints WHERE code=? ORDER BY at DESC,url",(row["code"],)):
+                urls=entries.setdefault(k,[])
+                if len(urls)<3 and url not in urls: urls.append(url)
+            tasks[row["code"]]=(row,seeds.get(row["code"],[]),old,resume,entries)
         results_by={}
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
-            future={pool.submit(crawl,task[0],task[1],task[2],args,resume=task[3]):code for code,task in tasks.items()}
+            future={pool.submit(crawl,task[0],task[1],task[2],args,resume=task[3],entries=task[4]):code for code,task in tasks.items()}
             for fut in as_completed(future):
                 code=future[fut]
                 try: result=fut.result()

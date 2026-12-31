@@ -1,8 +1,32 @@
-# 全国自治体 社会教育系正規職員 採用監視 v0.2
+# 全国自治体 社会教育系正規職員 採用監視 v0.3
 
 2026年12月31日作成。個人用の求人調査支援システムです。応募可否は必ず自治体の最新の公式募集要項で確認します。
 
-## v0.2 更新内容と既存環境への導入
+## v0.3 更新内容（既存v0.2への上書き）
+
+更新用ZIPは5ファイル（monitor.py, data/seeds.json, data/entrypoints.json, tests/test_monitor.py, README.md）です。自治体台帳、state/、ワークフロー、LINE Secretsは変更しません。
+
+- 公式採用・社会教育などの入口候補を15自治体・28 URL、その他既知の公式ページを含め23道内自治体に設定。全179自治体の手動登録完了ではありません。
+- `data/entrypoints.json` は分類付き手動登録台帳。実際に取得して分類を確認できた入口だけをSQLiteに蓄積し、次回の巡回で優先する。
+- `state/entrypoints.csv` は自動記録した入口URLの一覧。採用・教育・新着を個別に集計し、今回・探索累積の確認範囲を区別する。
+- 入口と公式トップは再調査時も再取得し、探索残消化中の新着確認を継続する。登録入口は分類ごとに最大3件を自動追加する。
+- 求人と無関係のRSS/XML、職員紹介、過年度アーカイブを抑制。追跡パラメータを除去し、リダイレクト先URLの二重計上を防ぐ。初回の未知の別名URLへの接続自体は発生しうる。
+- 採用予定日を生年月日条件として抽出しないよう改善。条件の文脈が判別できない場合は要確認。
+- 初回のv0.3再調査で旧探索キューを作り直す。巡回カーソル、過去の候補履歴、報告は残す。新しい判定の影響で再検出が起こる可能性あり。
+- 確認範囲充足は設定された探索範囲内での入口確認と探索残・取得失敗の有無による。全サイトの全ページを保証するものではない。取得不可、画像PDF、動的ページは未確認とする。
+- 14件の自動テスト合格。GitHubでの実動作は未検証。公式ページの到達性は実行時に確認する。
+
+**既存環境への導入:** Actionsが停止中で、作業ツリーがクリーンなことを確認して `git pull --ff-only`。更新ZIPを現在のリポジトリ直下に展開し、次を実行。
+
+```powershell
+git add monitor.py data/seeds.json data/entrypoints.json tests/test_monitor.py README.md
+git commit -m "Upgrade monitor to v0.3"
+git push
+```
+
+pushがfetch firstで拒否された場合はActionsの終了を確認し、`git pull --rebase origin main`、成功後に`git push origin main`。強制pushしないでください。手動実行はscope=北海道、batch=10を推奨。
+
+## v0.2 更新内容（過去の記録）
 
 この更新用ZIPは、既存のv0.1に上書きするためのものです。含まれるファイルは本体、公式ページのシード、テスト、READMEのみです。台帳、state/、GitHub Actionsの設定、LINEのSecretsは変更しません。
 
@@ -47,9 +71,10 @@
 | data/municipalities.csv | 全国自治体コード、名称、公式ホームページ候補URL、出典 |
 | data/prefectures.csv | 47都道府県のホームページ候補URL |
 | data/seeds.json | 既知の採用・社会教育等の公式ページ（手動追加可） |
+| data/entrypoints.json | 分類付き公式入口候補（採用・教育・新着） |
 | .github/workflows/monitor.yml | 定時実行、手動実行、記録保存、失敗通知 |
 | requirements.txt | 必要ライブラリ |
-| tests/test_monitor.py | 12件の自動テスト（台帳、年齢、雇用区分、HTML、巡回再開、差分、誤検出対策） |
+| tests/test_monitor.py | 14件の自動テスト（台帳、年齢、雇用区分、HTML、巡回再開、差分、誤検出対策） |
 | state/ | 実行後にSQLite・報告書等が作成される |
 
 ## 導入手順（GitHub Actions、Windows利用想定）

@@ -64,7 +64,7 @@ class MonitorTests(unittest.TestCase):
         a.max_pages=10
         continued=crawl({"code":"011002","prefecture":"北海道","name":"札幌市","homepage":home},[],[],a,Fake,resume=first)
         self.assertEqual("確認範囲充足",continued["status"])
-        self.assertNotIn(home,[p["url"] for p in continued["pages"]])
+        self.assertIn(home,[p["url"] for p in continued["pages"]])
         self.assertEqual(1,len(continued["hits"]))
 
     def test_cursor_wrap_and_retry(self):
@@ -154,5 +154,44 @@ class MonitorTests(unittest.TestCase):
         self.assertIn(u+"recruit",visited)
         self.assertNotIn(u+"old",visited)
         self.assertEqual(VERSION,r["version"])
+
+    def test_v3_redirect_and_entrypoints(self):
+        u="https://city.example/"
+        calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u:
+                    return Page(u,"公式ホーム","本文情報",[
+                        ("職員採用",u+"jobs"),("職員採用",u+"alias"),("教育委員会",u+"education"),
+                        ("新着情報",u+"news"),("職員採用情報",u+"rss/10.xml")])
+                if url.endswith(("jobs","alias")):
+                    return Page(u+"jobs","職員採用","採用情報の本文",[])
+                if url.endswith("education"): return Page(url,"教育委員会","教育情報の本文",[])
+                return Page(url,"新着情報","新着情報の本文",[])
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=10,depth=2,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        r=crawl(row,[],[],a,Fake,entries={"採用":[u+"jobs"]})
+        self.assertEqual(len({p["url"] for p in r["pages"]}),len(r["pages"]))
+        self.assertEqual(1,r["duplicates"])
+        self.assertEqual({"採用","教育","新着"},set(r["current_coverage"]))
+        self.assertNotIn(u+"rss/10.xml",calls)
+        self.assertEqual("確認範囲充足",r["status"])
+        db=sqlite3.connect(":memory:");setup(db);record(db,r)
+        self.assertEqual(3,db.execute("SELECT count(*) FROM entrypoints").fetchone()[0])
+
+    def test_v3_interview_and_hiring_date(self):
+        u="https://city.example/"
+        p=Page(u+"interview","夕張市で実際に働いている職員の様子4","社会教育主事として学習講座を実施。正職員採用試験を受験。",[])
+        self.assertIsNone(candidate(p,"職員採用情報",1982,45))
+        p=Page(u+"job","社会教育主事募集","正職員 社会教育主事募集 令和9年1月1日以降採用予定 募集要領",[])
+        h=candidate(p,"",1982,45)
+        self.assertEqual([],h["age"])
+        p.text="正職員 社会教育主事募集 応募資格 生年月日 昭和58年4月2日以降に生まれた人"
+        self.assertEqual("年齢上限対象外の可能性",candidate(p,"",1982,45)["age_status"])
+        self.assertEqual(0,priority("採用試験情報",u+"rss/list.xml","採用"))
+        self.assertEqual(0,priority("過去の採用試験",u+"kako/","採用"))
 
 if __name__=="__main__": unittest.main()

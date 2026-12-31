@@ -10,7 +10,7 @@ import httpx
 from datetime import date, datetime
 from pathlib import Path
 from monitor import (BASE, Page, age_label, candidate, crawl, decode_page,
-                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind, notify_outbox, line_test, pdf_text, exclusion_reason, canonical, entry_label, reclassify_findings, NONJOB_TAG, archive_variant, fiscal_priority, entry_path_kind)
+                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind, notify_outbox, line_test, pdf_text, exclusion_reason, canonical, entry_label, reclassify_findings, NONJOB_TAG, archive_variant, fiscal_priority, entry_path_kind, ocr_candidate)
 
 class MonitorTests(unittest.TestCase):
     def test_registry(self):
@@ -253,7 +253,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.11",report)
+            self.assertIn("v0.12",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))
@@ -868,5 +868,53 @@ class MonitorTests(unittest.TestCase):
         p=decode_page(u+"saiyo/index.html",("<html><head><title>市公式サイト</title></head><body><main>補助</main><div id='contents'><h1>採用について</h1><p>採用に関する案内はこちらです。</p><a href='job.pdf'>職員募集要項</a></div></body></html>").encode(),"text/html; charset=utf-8")
         self.assertIn("職員募集要項",p.text)
         self.assertEqual("採用",entry_label(p,"採用","採用"))
+
+    def test_v12_reviewed_registry_complete_and_scoped(self):
+        from monitor import entry_scope_ok
+        review=json.loads((BASE/"data"/"official_review.json").read_text(encoding="utf-8"))
+        with (BASE/"data"/"hokkaido_official_review.csv").open(encoding="utf-8-sig") as f:
+            audit=list(csv.DictReader(f))
+        self.assertEqual(179,len(audit))
+        self.assertEqual(179,len({r["code"] for r in audit}))
+        self.assertEqual(123,sum("採用" in item for item in review["entries"].values()))
+        self.assertEqual(34,sum("採用" in r["previous_missing"] and "採用" in review["entries"].get(r["code"],{}) for r in audit))
+        for k,entries in review["entries"].items():
+            for kind,items in entries.items():
+                for x in items:
+                    self.assertTrue(entry_scope_ok(kind,x["url"]))
+                    self.assertFalse(exclusion_reason("",x["url"]))
+
+    def test_v12_reviewed_title_requires_current_page_evidence(self):
+        u="https://city.example/jobs/"
+        page=Page(u,"自治体ホームページ","採用の情報",[],sections=("自治体の職員を探す",),main_links=[])
+        self.assertEqual("採用",entry_label(page,"採用","採用","自治体の職員を探す"))
+        self.assertEqual("",entry_label(page,"採用","採用","採用一覧に大きな変更"))
+        closed=Page(u,"募集終了","募集終了",[],sections=("自治体の職員を探す",))
+        self.assertEqual("",entry_label(closed,"採用","採用","自治体の職員を探す"))
+
+    def test_v12_curated_urls_are_not_preconfirmed(self):
+        u="https://city.example/"; job=u+"list/"
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                if url==job: raise ValueError("robots.txtで対象外")
+                return Page(url,"公式ホーム","町の情報",[])
+        args=argparse.Namespace(delay=0,allow_http=False,max_pages=4,basic_pages=3,depth=2,birth_year=1982,target_age=45,birth_date=None,mode="discover",ocr=False)
+        row={"code":"012190","name":"紋別市","prefecture":"北海道","homepage":u}
+        r=crawl(row,[],[],args,Fake,entries={"採用":[job]},reviewed_entries={job:"採用情報（職員）"})
+        self.assertNotIn("採用",r["current_coverage"])
+        self.assertEqual("部分確認",r["status"])
+        self.assertTrue(any(e["url"]==job for e in r["errors"]))
+
+    def test_v12_entry_labels_and_ocr_filename(self):
+        self.assertEqual("採用",entry_kind("採用情報（職員）"))
+        self.assertEqual("採用",entry_kind("真狩村職員の募集一覧"))
+        self.assertEqual("採用",entry_kind("帯広市職員の採用情報"))
+        self.assertEqual("新着",entry_kind("新着更新情報"))
+        self.assertEqual("教育",entry_kind("教育委員会・社会教育部"))
+        self.assertTrue(ocr_candidate("https://city.example/files/r9saiyou_1.pdf","PDF",""))
+        self.assertFalse(ocr_candidate("https://city.example/files/r9saiyou_1.pdf","申込書",""))
+        self.assertFalse(ocr_candidate("https://city.example/files/2020.pdf","施設案内",""))
 
 if __name__=="__main__": unittest.main()

@@ -36,6 +36,12 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 自動テスト
         run: python -m unittest discover -s tests -v
+      - name: 日本語OCRの準備（詳細探索のみ）
+        if: inputs.mode == 'discover' || github.event.schedule == '18 21 * * 6'
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-jpn
       - name: 公式ページ巡回・通知
         env:
           SCOPE: ${{ inputs.scope || 'all' }}
@@ -44,7 +50,7 @@ jobs:
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
           REPORT_URL: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.event.repository.default_branch }}/state/latest.md
-        run: python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --prefectures --notify
+        run: python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --prefectures --notify --ocr
       - name: 巡回記録を保存
         if: always()
         run: |
@@ -59,7 +65,7 @@ jobs:
         if: always()
         run: |
           if test -f state/latest.md; then
-            head -n 18 state/latest.md >> "$GITHUB_STEP_SUMMARY"
+            head -n 22 state/latest.md >> "$GITHUB_STEP_SUMMARY"
           else
             echo "今回のレポート生成に失敗しました。実行ログを確認してください。" >> "$GITHUB_STEP_SUMMARY"
           fi

@@ -1,0 +1,30 @@
+﻿code,name,last_checked,url,reason
+012190,紋別市,2026-12-31T18:36:31+09:00,https://mombetsu.jp/assets/images/news/news_20261216_184448.pdf,robots.txtで対象外
+012190,紋別市,2026-12-31T18:36:31+09:00,https://mombetsu.jp/assets/images/news/news_20261216_181851.pdf,robots.txtで対象外
+012190,紋別市,2026-12-31T18:36:31+09:00,https://mombetsu.jp/assets/images/news/news_20261216_185037.pdf,robots.txtで対象外
+012190,紋別市,2026-12-31T18:36:31+09:00,https://mombetsu.jp/assets/images/news/news_20260316_111313.pdf,robots.txtで対象外
+012157,美唄市,2026-12-31T18:36:54+09:00,https://www.city.bibai.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.city.bibai.hokkaido.jp/robots.txt'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+012084,北見市,2026-12-31T18:37:19+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20261106_082419.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T18:37:19+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20261106_082422.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T18:37:19+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260619_091116.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T18:37:19+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260618_182138.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T18:37:19+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260813_135544.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T18:37:19+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260622_093409.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T18:37:19+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260618_120049.pdf,robots.txtで対象外
+012343,北広島市,2026-12-31T18:45:29+09:00,http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html,HTTPのみのURL（要確認）: http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html
+012050,室蘭市,2026-12-31T18:45:42+09:00,https://www.city.muroran.lg.jp/assets/images/news/news_20261019_171059.pdf,robots.txtで対象外
+012050,室蘭市,2026-12-31T18:45:42+09:00,https://www.city.muroran.lg.jp/assets/images/news/news_20261027_105616.pdf,robots.txtで対象外
+012050,室蘭市,2026-12-31T18:45:42+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20260608_165950.pdf,robots.txtで対象外
+012050,室蘭市,2026-12-31T18:45:42+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20261020_183955.pdf,robots.txtで対象外
+012050,室蘭市,2026-12-31T18:45:42+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20261020_183959.pdf,robots.txtで対象外
+012211,名寄市,2026-12-31T18:45:49+09:00,https://www.city.nayoro.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T18:45:52+09:00,https://www.town.hamatonbetsu.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T18:45:52+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T18:45:52+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016080,様似町,2026-12-31T18:45:52+09:00,https://www.samani.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016080,様似町,2026-12-31T18:45:52+09:00,https://www.samani.jp/info/index1.html,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016632,浜中町,2026-12-31T18:45:55+09:00,https://www.townhamanaka.jp/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T18:45:55+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T18:45:55+09:00,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+P01,北海道,2026-12-31T18:46:10+09:00,https://www.pref.hokkaido.lg.jp/news/index.htm,HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html

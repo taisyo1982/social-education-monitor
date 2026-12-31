@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-31T19:34:55+09:00",
+  "token_configured": true,
+  "user_id_configured": true,
+  "accepted": 1,
+  "failed": 0,
+  "http_status": 200,
+  "result": "API受理（端末到達は別）",
+  "pending": 0
+}

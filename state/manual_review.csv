@@ -1,6 +1,4 @@
 ﻿code,name,last_checked,url,reason
-013927,寿都町,2026-12-31T18:48:55+09:00,https://www.town.suttu.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-013935,黒松内町,2026-12-31T18:48:56+09:00,https://www.kuromatsunai.com/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
 014001,倶知安町,2026-12-31T18:49:20+09:00,https://www.town.kutchan.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.town.kutchan.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
 014010,共和町,2026-12-31T18:49:30+09:00,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084909.pdf,robots.txtで対象外
@@ -60,19 +58,24 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
 012190,紋別市,2026-12-31T19:10:12+09:00,https://mombetsu.jp/assets/images/news/news_20261216_184448.pdf,robots.txtで対象外
 012211,名寄市,2026-12-31T19:09:51+09:00,https://www.city.nayoro.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-012343,北広島市,2026-12-31T19:10:55+09:00,http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html,HTTPのみのURL（要確認）: http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html
 013471,長万部町,2026-12-31T19:22:28+09:00,https://www.town.oshamambe.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.oshamambe.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
 013633,厚沢部町,2026-12-31T19:22:28+09:00,https://www.town.assabu.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.assabu.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
 013374,七飯町,2026-12-31T19:23:02+09:00,http://www.town.nanae.hokkaido.jp/education/,HTTPのみのURL（要確認）: http://www.town.nanae.hokkaido.jp/education/
-015121,浜頓別町,2026-12-31T19:22:38+09:00,https://www.town.hamatonbetsu.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-015121,浜頓別町,2026-12-31T19:22:38+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-015121,浜頓別町,2026-12-31T19:22:38+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-016080,様似町,2026-12-31T19:22:40+09:00,https://www.samani.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-016080,様似町,2026-12-31T19:22:40+09:00,https://www.samani.jp/info/index1.html,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-016632,浜中町,2026-12-31T19:22:48+09:00,https://www.townhamanaka.jp/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-016632,浜中町,2026-12-31T19:22:48+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-016632,浜中町,2026-12-31T19:22:48+09:00,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-015172,礼文町,2026-12-31T19:23:08+09:00,http://www.town.rebun.hokkaido.jp/kyoiku/,HTTPのみのURL（要確認）: http://www.town.rebun.hokkaido.jp/kyoiku/
-P01,北海道,2026-12-31T19:23:05+09:00,https://www.pref.hokkaido.lg.jp/news/index.htm,HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html
+012343,北広島市,2026-12-31T19:33:20+09:00,http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html,HTTPのみのURL（要確認）: http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html
+012343,北広島市,2026-12-31T19:33:20+09:00,http://www.city.kitahiroshima.hokkaido.jp/hotnews/category/380.html,HTTPのみのURL（要確認）: http://www.city.kitahiroshima.hokkaido.jp/hotnews/category/380.html
+013927,寿都町,2026-12-31T19:33:22+09:00,https://www.town.suttu.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+013935,黒松内町,2026-12-31T19:33:22+09:00,https://www.kuromatsunai.com/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T19:33:36+09:00,https://www.town.hamatonbetsu.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T19:33:36+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T19:33:36+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016080,様似町,2026-12-31T19:33:38+09:00,https://www.samani.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016080,様似町,2026-12-31T19:33:38+09:00,https://www.samani.jp/info/index1.html,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016632,浜中町,2026-12-31T19:33:48+09:00,https://www.townhamanaka.jp/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T19:33:48+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T19:33:48+09:00,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T19:33:48+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T19:33:48+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+015172,礼文町,2026-12-31T19:34:55+09:00,http://www.town.rebun.hokkaido.jp/kyoiku/,HTTPのみのURL（要確認）: http://www.town.rebun.hokkaido.jp/kyoiku/
+P01,北海道,2026-12-31T19:34:08+09:00,https://www.pref.hokkaido.lg.jp/news/index.htm,HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html

@@ -1,8 +1,35 @@
-# 全国自治体 社会教育系正規職員 採用監視 v0.5
+# 全国自治体 社会教育系正規職員 採用監視 v0.6
 
 2026年12月31日作成。個人用の求人調査支援システムです。応募可否は必ず自治体の最新の公式募集要項で確認します。
 
-## v0.5 更新内容（既存v0.4への上書き）
+## v0.6 更新内容（既存v0.5への上書き）
+
+更新ZIPは6ファイル（monitor.py、data/seeds.json、data/entrypoints.json、tests/test_monitor.py、README.md、.github/workflows/line-test.yml）。
+既存のSQLite、巡回カーソル、候補履歴、LINE Secrets、通常ワークフロー、定時実行設定、自治体台帳を上書きしない。
+
+- PDF中の「業務 内 容」「受 付 期 間」「受 験 資 格」「社会教育 主事」など、既知の語の分割を補正。PDF全体の空白を無条件に削除せず、元の本文ハッシュは保持する。
+- 応募要件・締切・業務・給与の根拠抽出を改善。随時募集は継続確認が必要な候補として表示する。生年月日条件は誕生日の境界を確認する。
+- その回に取得できた正職員募集一覧の見出しと、同じ職種の個別募集へのリンクが一致した場合にだけ、雇用形態の根拠として一覧URLを表示する。個別募集に有期の記載がある場合や複数職種の条件が混在する場合は推定しない。古いPDFだけでは現在募集中と断定しない。
+- PDFのページ数上限を35から80へ拡大（従来の12MB上限は維持）。画像PDFのOCRは未実装。
+- 2026年12月31日に公式情報を確認した浜中町の募集ページおよび社会教育主事試験案内PDFを重点取得先に追加。砂川市・江別市・根室市の採用入口を登録。GitHub環境での到達性は実行後に確認する。
+- v0.5の社会教育関連の未確認詳細候補を引き継ぎ、既知の公式HTMLシードを再調査する。広告等の不要なクリック計測URL、過去の職員採用結果への探索を抑える。旧v0.4/v0.5の基本巡回記録を保持。
+- `state/unconfirmed_urls.csv` に未取得URLと詳細探索残を一覧出力。SSL・robots.txt・未登録ドメイン等の制限を回避しない。浜中町などでアクセス不可が続く場合は公式ページの手動確認が必要。
+- LINE通知のAPI受理件数、未送信件数、HTTPステータス、設定有無を `state/line_status.json` に保存。最新報告にも結果を追記する。認証情報は出力しない。未設定・送信エラーでも巡回データを保存し、未送信を示す警告を出す。未送信通知は次回に再送（通常1回につき最新順で最大5件、旧通知も含む）。API受理は端末到達の保証ではない。
+- Actionsに「LINE通知テスト」を新設。手動でLINEだけを1件送信し、巡回・SQLite・カーソルに影響しない。
+- 28件の自動テスト合格（分割PDFの本文再現、浜中町の年齢と締切、正規の根拠照合、通知の失敗・再送・成功、v0.5キュー引継ぎ等）。実際のLINE着信、GitHubでの動作・速度は導入後に確認する。
+
+**導入:** Actionsの実行が停止していること、作業ツリーに意図しない変更がないことを確認して `git pull --ff-only`。更新ZIPを既存リポジトリの直下へ展開する。
+
+```powershell
+git add monitor.py data/seeds.json data/entrypoints.json tests/test_monitor.py README.md .github/workflows/line-test.yml
+git commit -m "Upgrade monitor to v0.6"
+git push
+```
+
+pushが拒否されたらActions終了後に `git pull --rebase origin main` を行い、成功後に再度pushする。強制pushはしない。
+更新後はまずActionsの「LINE通知テスト」を手動実行し、着信を確認する。次に通常の「社会教育採用監視」をscope=北海道、batch=10で実行し、浜中町の新要領と礼文町の条件が正しく取得・判定できるか確認する。
+
+## v0.5 更新内容（過去の記録）
 
 更新ZIPは5ファイル（monitor.py, data/seeds.json, data/entrypoints.json, tests/test_monitor.py, README.md）。
 既存のSQLite、巡回カーソル、候補・差分履歴、ワークフロー、LINE設定、自治体台帳は上書きしない。
@@ -120,7 +147,7 @@ pushがfetch firstで拒否された場合はActionsの終了を確認し、`git
 | data/entrypoints.json | 分類付き公式入口候補（採用・教育・新着） |
 | .github/workflows/monitor.yml | 定時実行、手動実行、記録保存、失敗通知 |
 | requirements.txt | 必要ライブラリ |
-| tests/test_monitor.py | 22件の自動テスト（台帳、年齢、雇用区分、HTML、巡回再開、差分、誤検出・再試行対策） |
+| tests/test_monitor.py | 28件の自動テスト（台帳、年齢、雇用区分、HTML、巡回再開、差分、LINE通知等） |
 | state/ | 実行後にSQLite・報告書等が作成される |
 
 ## 導入手順（GitHub Actions、Windows利用想定）

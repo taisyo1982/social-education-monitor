@@ -98,12 +98,25 @@
       "https://www.city.ashibetsu.hokkaido.jp/kosodate/manabi/"
     ]
   },
+  "012173": {
+    "採用": [
+      "https://www.city.ebetsu.hokkaido.jp/site/employment/"
+    ]
+  },
+  "012238": {
+    "採用": [
+      "https://www.city.nemuro.hokkaido.jp/lifeinfo/shinitsuite/shokuinsaiyou/4535.html"
+    ]
+  },
   "012262": {
     "教育": [
       "https://www.city.sunagawa.hokkaido.jp/kosodate_kyouiku/syakaikyouiku/index.html"
     ],
     "新着": [
       "https://www.city.sunagawa.hokkaido.jp/shisei/news/index.html"
+    ],
+    "採用": [
+      "https://www.city.sunagawa.hokkaido.jp/shisei/shiyakusho_shokuin/syokuinbosyu.html"
     ]
   },
   "015172": {

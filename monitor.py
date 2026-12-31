@@ -43,7 +43,7 @@ AGE += r"|(?:19|20)\d{2}\s*年\s*(?:\d{1,2}\s*月\s*\d{1,2}\s*日\s*)?(?:以降|
 DEADLINE = r"応募締切日?|募集締切日?|申込締切日?|申込期限|応募期限|受付期間|募集期間|申込期間|応募期間|申込受付期間|受付締切日?|受付期限|締切日|申込み期間"
 DATE = r"(?:(?:令和|平成|昭和)\s*(?:元|\d{1,2})\s*年|20\d{2}\s*年)\s*\d{1,2}\s*月\s*\d{1,2}\s*日|20\d{2}[-/.]\d{1,2}[-/.]\d{1,2}"
 DATE_RE = re.compile(DATE)
-VERSION = 5
+VERSION = 6
 RESULT_PAGE = r"(?:最終|第[12一二]次|補欠)?合格者|合格発表|採用試験実施状況|選考結果|試験結果"
 TEACHER = r"教員採用|教職員採用|教諭採用|教員選考|教員候補|教職員募集"
 OTHER_JOB = r"土木技師|土木技術|建築技術|機械技術|電気技術|保育士|看護師|薬剤師|医師|保健師|栄養士|消防吏員|測量技師|水産技師|給食調理員"
@@ -57,7 +57,7 @@ DETAIL = r"受験資格|応募資格|応募要件|受験要件|募集要領|募�
 SPECIAL = r"学芸員|図書館司書"
 CATEGORIES = ("採用","教育","新着")
 INTERVIEW = r"職員インタビュー|先輩職員|働いている職員の様子|職員の声|職員に聞いて|仕事紹介|職員紹介"
-ARCHIVE = r"過去の採用|過年度|採用試験の実施状況|過去の試験|アーカイブ|バックナンバー"
+ARCHIVE = r"過去の(?:職員)?採用|過年度|採用試験の実施状況|過去の試験|アーカイブ|バックナンバー"
 ENTRY = {
     "採用": r"(?:市|町|村|道|県|区)?職員採用(?:試験)?(?:情報|案内)?|採用情報|職員(?:を|の)?募集(?:情報|案内|します)?|正規職員(?:採用)?|正職員(?:の募集|募集|採用)?|人事・採用|職員採用・人事",
     "教育": r"教育委員会(?:事務局)?(?:社会教育部|教育部)?(?:社会教育課|生涯学習課)?|(?:教育部)?(?:社会教育|生涯学習)(?:課|文化課|推進課|係|部)?",
@@ -69,6 +69,27 @@ ACTION_TAGS = {CONSULT_TAG, "優先確認", "社会教育主事等・要詳細�
 
 def norm(text):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", text or "")).strip()
+
+
+# PDFの段組み・字間調整による分割だけを既知の語単位で補正する。
+PDF_TERMS = (
+    "社会教育主事任用資格","社会教育主事","社会教育士","社会教育事業","社会教育施設",
+    "地域学校協働","生涯学習","学芸員","図書館司書","公民館",
+    "業務内容","職務内容","仕事内容","勤務場所","応募要件","応募資格","受験資格",
+    "採用区分","採用人員","採用予定数","採用予定日","採用年月日",
+    "募集期間","受付期間","応募期間","申込期間","申込み期間","募集締切日","応募締切日","試験日","試験実施日","試験会場","募集開始日","提出書類","選考方法",
+    "給料月額","給与","基本給","初任給","大卒","短大卒","正職員","正規職員",
+    "会計年度任用職員","任用期間","雇用期間","年齢条件","年齢制限","年齢要件",
+    "採用者決定まで","合格者が採用予定者数に達するまで",
+)
+PDF_JOIN = [(re.compile(r"\s*".join(map(re.escape,w))),w)
+            for w in sorted(PDF_TERMS,key=len,reverse=True)]
+
+def pdf_text(text):
+    text=norm(text)
+    for pattern,word in PDF_JOIN:
+        text=pattern.sub(word,text)
+    return text
 
 
 def now():
@@ -136,7 +157,7 @@ def entry_label(page, label):
 def ignored_url(url):
     path=urlsplit(url).path.lower()
     return bool(path.endswith((".xml",".rss",".atom",".doc",".docx",".xls",".xlsx",".zip",".pptx"))
-                or "/rss/" in path or "@@" in path or "%40%40" in path)
+                or "/rss/" in path or "@@" in path or "%40%40" in path or path.endswith(("/banner_click.php","/adv/ba.php")))
 
 
 def old_link(label,url):
@@ -196,8 +217,8 @@ class Page:
 def decode_page(url, content, content_type=""):
     if content.startswith(b"%PDF") or "application/pdf" in content_type or urlsplit(url).path.lower().endswith(".pdf"):
         reader = PdfReader(io.BytesIO(content))
-        if len(reader.pages) > 35:
-            raise ValueError("PDFが35ページ超（手動確認）")
+        if len(reader.pages) > 80:
+            raise ValueError("PDFが80ページ超（手動確認）")
         text = "\n".join(p.extract_text() or "" for p in reader.pages)
         if len(norm(text)) < 30:
             raise ValueError("PDFの文字抽出不能（画像PDF等、手動確認）")
@@ -421,7 +442,8 @@ def parse_deadline(text):
 
 
 def candidate(page, origin, birth_year, target_age, birth_date=None):
-    s = norm(page.text)
+    raw_text = norm(page.text)
+    s = pdf_text(page.text) if page.pdf else raw_text
     title = norm(page.title + " " + origin)
     # PDFのファイル名は職種を示さないため、冒頭の募集表題も評価する。
     head = title + (" " + s[:420] if page.pdf else "")
@@ -499,14 +521,16 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
     elif re.search(CORE, head + " " + local): tag = "社会教育主事等・要詳細確認"
     content = {"url":page.url, "title":page.title, "terms":target_terms, "employment":employment, "age":age,
                "age_status":age_status,"age_exception_evidence":exception_evidence,"closed_title":closed_title,"deadline":deadline,
-               "qualification_evidence":evidence(s, r"応募資格|応募要件|受験資格|社会教育主事(?:任用)?資格|社会教育士(?:の)?資格|普通自動車運転免許", 70, 4) if exception_evidence else [],"deadline_evidence":deadline_evidence,
+               "qualification_evidence":evidence(s, r"応募資格|応募要件|受験資格|社会教育主事(?:任用)?資格|社会教育士(?:の)?資格|自動車運転免許", 70, 4) if not mixed else [],"deadline_evidence":deadline_evidence,
                "salary_evidence":evidence(s, r"給料月額|基本給|初任給|給与", 70, 3),
                "job_evidence":evidence(s, r"業務内容|職務内容|仕事内容|勤務場所", 90, 3),
-               "evidence":preview, "tag":tag, "detail_urls":[url for _,url in field_links]}
+               "evidence":preview, "tag":tag, "detail_urls":[url for _,url in field_links],
+               "mixed":mixed, "fixed_signal":bool(re.search(FIXED,s) or re.search(FIXED_PERIOD,s)),
+               "regular_list_title":bool(not page.pdf and re.search(r"正(?:規)?職員(?:の)?(?:募集|採用)",norm(page.title)) and not re.search(FIXED,norm(page.title)))}
     # 年齢判定・募集終了の変化も記録する。URLの異なる同一文書は実行内で集約。
-    stable = {k:v for k,v in content.items() if k not in ("url","detail_urls") and (k not in ("age_exception_evidence","closed_title","qualification_evidence") or v)}
+    stable = {k:v for k,v in content.items() if k not in ("url","detail_urls","mixed","fixed_signal","regular_list_title") and (k not in ("age_exception_evidence","closed_title","qualification_evidence") or v)}
     content["digest"] = hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-    content["document_digest"] = hashlib.sha256(s.encode()).hexdigest()
+    content["document_digest"] = hashlib.sha256(raw_text.encode()).hexdigest()
     return content
 
 
@@ -546,7 +570,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
     queues={"basic":[],"detail":[]}
     seen=set(); pages=[]; hits={}; failures={}; discovered={}; queued={}
     # 旧キューの組み替えのみ。DBの履歴やカーソルは保持される。
-    migration = resume if resume and resume.get("version")==4 else None
+    migration = resume if resume and resume.get("version") in (4,5) else None
     if resume and resume.get("version")!=VERSION: resume=None
     if resume and not resume.get("pending") and not resume.get("errors"): resume=None
     done=set((resume or {}).get("done_urls",[]))
@@ -601,7 +625,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
         if urlsplit(u).path.lower().endswith(".pdf"):
             put(u,"既知の公式募集要領",200,0,"detail",True,True)
         else:
-            put(u,"既知の公式ページ",150,0,"basic",not resume,True)
+            put(u,"既知の公式ページ",150,0,"basic",True,True)
     for old in previous:
         put(old,"前回検出した募集",175,0,"detail",True,True)
 
@@ -637,7 +661,10 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                 expected=entry_urls.get(url) or entry_urls.get(final)
                 ek=entry_label(page,label)
                 if expected and not page.pdf and (final!=root or url==final):
-                    if expected==kind(page.title) or expected==ek: ek=expected
+                    if expected==kind(page.title) or expected==ek:
+                        ek=expected
+                    elif expected=="採用" and re.search(r"試験案内|採用|職員募集",norm(page.title)) and re.search(r"職員採用|職員募集|採用試験",norm(page.text)):
+                        ek=expected
                 if url==root and any(re.match(r"^(?:新着情報|お知らせ|更新情報)(?:\s*[A-Z ]+)?$",h) for h in page.sections):
                     current.add("新着"); coverage.add("新着")
                 if ek in CATEGORIES:
@@ -756,16 +783,34 @@ def record(db, result):
                (result["code"],result["at"],result["status"],json.dumps(result_no_hits,ensure_ascii=False)))
     changes = []
     seen_docs = set()
+    aliases=result.get("aliases",{})
+    def resolved(u):
+        return aliases.get(u,u)
+    all_hits=[dict(h) for h in result["hits"]]
+    for h in all_hits:
+        h["detail_urls"]=[resolved(u) for u in h.get("detail_urls",[])]
+    for h in all_hits:
+        if h.get("mixed",True) or h.get("fixed_signal",True) or h["employment"]!="雇用形態要確認（混在含む）":
+            continue
+        for parent in all_hits:
+            if (parent.get("regular_list_title") and parent["tag"]!="終了日候補あり" and h["url"] in parent.get("detail_urls",[])
+                    and set(h["terms"]) & set(parent["terms"])):
+                h["employment"]="正規の可能性（公式一覧と照合）"
+                h["employment_source"]=parent["url"]
+                if h["tag"]=="社会教育主事等・要詳細確認" and h["age_status"]=="年齢条件適合の可能性":
+                    h["tag"]="優先確認"
+                h["digest"]=hashlib.sha256((h["digest"]+"|正規一覧照合|"+parent["url"]).encode()).hexdigest()
+                break
     # 個別募集まで取得した場合は、同じ求人の一覧ページを詳細通知しない。
-    detailed = {h["url"]:h for h in result["hits"] if h["tag"] not in ("募集一覧（詳細リンク参照）","複数職種・要照合")}
-    closed_links = {u for h in result["hits"] if h.get("closed_title") for u in h.get("detail_urls",[])}
-    open_links = {u for h in result["hits"] if h["tag"]!="終了日候補あり" for u in h.get("detail_urls",[])}
+    detailed = {h["url"]:h for h in all_hits if h["tag"] not in ("募集一覧（詳細リンク参照）","複数職種・要照合")}
+    closed_links = {u for h in all_hits if h.get("closed_title") for u in h.get("detail_urls",[])}
+    open_links = {u for h in all_hits if h["tag"]!="終了日候補あり" for u in h.get("detail_urls",[])}
     prior_docs = {}
     for url, data in db.execute("SELECT url,data FROM findings WHERE code=?",(result["code"],)):
         data=json.loads(data)
         if data.get("document_digest"):
             prior_docs.setdefault(data["document_digest"],[]).append((url,data))
-    for h in sorted(result["hits"], key=lambda x: (x["tag"] not in ACTION_TAGS, not x["url"].lower().endswith(".pdf"))):
+    for h in sorted(all_hits, key=lambda x: (x["tag"] not in ACTION_TAGS, not x["url"].lower().endswith(".pdf"))):
         h=dict(h)
         if h["tag"] in ACTION_TAGS and h["url"] in closed_links - open_links:
             h["tag"]="終了日候補あり"
@@ -810,7 +855,7 @@ def write_report(results, changes, next_code, scope, out, db):
     report_total = sum(historical[c]=="確認範囲充足" for c in recorded)
     attempted = [r for r in results if not r["code"].startswith("P")]
     # 集計上の「閲覧済み」は少なくとも本文を取得した自治体。完全網羅とは別。
-    lines = [f"# 社会教育系採用監視 v0.5 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
+    lines = [f"# 社会教育系採用監視 v0.6 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
         f"- 対象: {scope} / 今回自治体巡回 {len(attempted)} / 本文取得 {sum(bool(r['pages']) for r in attempted)}",
         f"- 確認範囲充足 {sum(r['status']=='確認範囲充足' for r in attempted)} / 部分・未確認 {sum(r['status']!='確認範囲充足' for r in attempted)}",
         f"- 累積台帳: {len(recorded)}/{len(codes)} 自治体に巡回記録あり / 確認範囲充足 {report_total} / 未巡回 {len(codes)-len(recorded)}",
@@ -826,7 +871,8 @@ def write_report(results, changes, next_code, scope, out, db):
     for c in sorted(primary,key=lambda x: ({CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(x["tag"],3),x["prefecture"],x["name"])):
         lines += [f"### {c['type']}｜{c['prefecture']} {c['name']}｜{c['tag']}",
                   f"- 公式URL: {c['url']}",f"- ページ名: {c['title']}",f"- 職種語: {'、'.join(c['terms'])}",
-                  f"- 雇用形態: {c['employment']}",f"- 年齢: {c['age_status']}／{'、'.join(c['age']) or '記載抽出なし'}",
+                  f"- 雇用形態: {c['employment']}",
+                  *([f"- 雇用形態の公式根拠: {c['employment_source']}"] if c.get("employment_source") else []),f"- 年齢: {c['age_status']}／{'、'.join(c['age']) or '記載抽出なし'}",
                   f"- 締切候補: {c['deadline'] or '要確認'}",
                   *([f"- 年齢相談の根拠: {c['age_exception_evidence'][0]}"] if c.get("age_exception_evidence") else []),
                   *([f"- 資格要件の根拠: {' / '.join(c['qualification_evidence'][:2])}"] if c.get("qualification_evidence") else []),
@@ -865,7 +911,7 @@ def write_report(results, changes, next_code, scope, out, db):
         for row in registry:
             if row["code"] not in codes: continue
             at,status,r=existing.get(row["code"],("","未巡回",{}))
-            verified=r.get("version")==VERSION
+            verified=r.get("version") in (4,5,VERSION)
             w.writerow([row["code"],row["prefecture"],row["name"],row["homepage"],at,status,
                         "完了" if verified and r.get("basic_complete") else "未完了" if verified else "未判定",
                         r.get("detail_status","未判定"),*(int(k in r.get("current_coverage",[])) for k in CATEGORIES),
@@ -877,23 +923,71 @@ def write_report(results, changes, next_code, scope, out, db):
             for e in r.get("errors",[]):
                 if e.get("manual") or blocked_reason(e.get("reason","")):
                     w.writerow([code,r.get("name",""),at,e["url"],e["reason"]])
+    with (out/"unconfirmed_urls.csv").open("w",encoding="utf-8-sig",newline="") as fh:
+        w=csv.writer(fh); w.writerow(["code","name","last_checked","type","url","reason","label"])
+        for code,(at,status,r) in sorted(existing.items()):
+            if code not in codes and not (code.startswith("P") and (scope=="all" or r.get("prefecture")==scope)): continue
+            for e in r.get("errors",[]):
+                w.writerow([code,r.get("name",""),at,"未取得",e["url"],e.get("reason",""),e.get("label","")])
+            for x in r.get("pending",[]):
+                if x.get("lane")=="detail":
+                    w.writerow([code,r.get("name",""),at,"詳細未確認",x["url"],"探索予算・深さ等",x.get("label","")])
     return report, totals
 
 
-def notify_outbox(db):
-    token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN")
-    uid = os.environ.get("LINE_USER_ID")
+def notify_outbox(db, limit=5):
+    """API受理と端末到達は別。認証情報・本文・レスポンス本文をログに出さない。"""
+    token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN","").strip()
+    uid = os.environ.get("LINE_USER_ID","").strip()
+    status={"at":now(),"token_configured":bool(token),"user_id_configured":bool(uid),
+            "accepted":0,"failed":0,"http_status":None,"result":"未実行"}
+    pending=lambda: db.execute("SELECT COUNT(*) FROM outbox WHERE sent=0").fetchone()[0]
     if not token or not uid:
+        status["result"]="認証情報未設定"
         print("LINE未設定：結果はレポートに保存（通知未送信）")
-        return
-    for rid, msg in db.execute("SELECT id,message FROM outbox WHERE sent=0 ORDER BY id").fetchall():
-        # LINE本文は長さ上限を超えないようにする。詳細はレポートへ。
+    else:
         import uuid
-        headers={"Authorization":f"Bearer {token}","X-Line-Retry-Key":str(uuid.uuid5(uuid.NAMESPACE_URL,rid))}
-        with httpx.Client(timeout=20) as client:
-            response=client.post("https://api.line.me/v2/bot/message/push",headers=headers,json={"to":uid,"messages":[{"type":"text","text":msg[:4900]}]})
-        if response.status_code!=409: response.raise_for_status()
-        db.execute("UPDATE outbox SET sent=1 WHERE id=?", (rid,)); db.commit()
+        for rid,msg in db.execute("SELECT id,message FROM outbox WHERE sent=0 ORDER BY id DESC LIMIT ?",(limit,)).fetchall():
+            headers={"Authorization":f"Bearer {token}","X-Line-Retry-Key":str(uuid.uuid5(uuid.NAMESPACE_URL,rid))}
+            try:
+                with httpx.Client(timeout=20) as client:
+                    response=client.post("https://api.line.me/v2/bot/message/push",headers=headers,
+                                         json={"to":uid,"messages":[{"type":"text","text":msg[:4900]}]})
+                status["http_status"]=response.status_code
+                accepted=(response.status_code==200 or
+                          response.status_code==409 and bool(response.headers.get("x-line-accepted-request-id")))
+                if not accepted:
+                    status["failed"]+=1
+                    status["result"]="API送信失敗"
+                    break
+                db.execute("UPDATE outbox SET sent=1 WHERE id=?", (rid,)); db.commit()
+                status["accepted"]+=1
+            except httpx.HTTPError:
+                status["failed"]+=1
+                status["result"]="通信障害"
+                break
+        if not status["failed"]:
+            status["result"]="API受理（端末到達は別）" if status["accepted"] else "送信待ちなし"
+    status["pending"]=pending()
+    print(f"LINE通知: {status['result']} / API受理 {status['accepted']} / 未送信 {status['pending']} / HTTP {status['http_status'] or '-'}",flush=True)
+    if status["failed"] or not token or not uid:
+        print("::warning::LINE通知未完了。state/line_status.json と設定を確認してください。")
+    return status
+
+
+def line_test():
+    import uuid
+    db=sqlite3.connect(":memory:")
+    try:
+        setup(db)
+        db.execute("INSERT INTO outbox(id,message) VALUES (?,?)",("test-"+str(uuid.uuid4()),
+                   "社会教育採用監視 v0.6：LINE通知の接続テストです。"))
+        db.commit()
+        status=notify_outbox(db,limit=1)
+        if not status["accepted"]:
+            raise SystemExit(1)
+    finally:
+        db.close()
 
 
 def run(args):
@@ -916,7 +1010,9 @@ def run(args):
             for url, data in db.execute("SELECT url,data FROM findings WHERE code=? ORDER BY last_seen DESC",(row["code"],)):
                 h=json.loads(data)
                 if h.get("tag") in ACTION_TAGS and not re.search(RESULT_PAGE,h.get("title","")):
-                    old.append(url)
+                    if url not in old: old.append(url)
+                    source=h.get("employment_source")
+                    if source and source not in old: old.append(source)
                     if len(old)>=4: break
             resume = None
             rec=db.execute("SELECT result,status FROM checks WHERE code=?",(row["code"],)).fetchone()
@@ -954,14 +1050,24 @@ def run(args):
         db.execute("DELETE FROM runs WHERE id NOT IN (SELECT id FROM runs ORDER BY at DESC LIMIT 30)")
         db.execute("DELETE FROM outbox WHERE sent=1 AND id NOT IN (SELECT id FROM outbox WHERE sent=1 ORDER BY id DESC LIMIT 30)")
         interesting=sorted((c for c in changes if c["tag"] in ACTION_TAGS),key=lambda c:{CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(c["tag"],3))
-        msg=f"社会教育採用監視 v0.5 {datetime.now(JST):%m/%d %H:%M}\n今回 {len(batch)}自治体＋再確認{len(retry)}＋重点{len(pri)}\n本文取得 {sum(bool(r['pages']) for r in results if not r['code'].startswith('P'))}自治体\n都道府県 {sum(r['code'].startswith('P') for r in results)}件試行\n通知対象の新規・更新候補 {len(interesting)}件（参考・対象外 {len(changes)-len(interesting)}件）\n次回 {next_code}"
+        msg=f"社会教育採用監視 v0.6 {datetime.now(JST):%m/%d %H:%M}\n今回 {len(batch)}自治体＋再確認{len(retry)}＋重点{len(pri)}\n本文取得 {sum(bool(r['pages']) for r in results if not r['code'].startswith('P'))}自治体\n都道府県 {sum(r['code'].startswith('P') for r in results)}件試行\n通知対象の新規・更新候補 {len(interesting)}件（参考・対象外 {len(changes)-len(interesting)}件）\n次回 {next_code}"
         for c in interesting[:8]:
             msg+=f"\n\n{c['name']}｜{c['tag']}\n{c['age_status']}\n{c['url']}"
         if os.environ.get("REPORT_URL"): msg+="\n\n詳細: "+os.environ["REPORT_URL"]
-        if args.notify and os.environ.get("LINE_CHANNEL_ACCESS_TOKEN") and os.environ.get("LINE_USER_ID"):
+        if args.notify:
             db.execute("INSERT OR IGNORE INTO outbox(id,message) VALUES (?,?)",(rid,msg))
         db.commit()
-        if args.notify: notify_outbox(db)
+        if args.notify:
+            line_status=notify_outbox(db)
+            (args.state/"line_status.json").write_text(json.dumps(line_status,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+            with (args.state/"latest.md").open("a",encoding="utf-8") as fh:
+                fh.write(f"\n## LINE通知結果\n\n- {line_status['result']} / API受理 {line_status['accepted']}件 / 未送信 {line_status['pending']}件 / HTTP {line_status['http_status'] or '-'}\n")
+            report_json=args.state/"latest.json"
+            data=json.loads(report_json.read_text(encoding="utf-8"))
+            data["line_status"]=line_status
+            report_json.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
+            db.execute("UPDATE runs SET report=? WHERE id=?",((args.state/"latest.md").read_text(encoding="utf-8"),rid))
+            db.commit()
         print(msg)
     finally: db.close()
 
@@ -983,7 +1089,10 @@ def main():
     p.add_argument("--prefectures",action="store_true")
     p.add_argument("--allow-http",action="store_true")
     p.add_argument("--notify",action="store_true")
+    p.add_argument("--line-test",action="store_true",help="巡回・履歴変更なしでLINEテストを1件送信")
     a=p.parse_args()
+    if a.line_test:
+        line_test(); return
     if a.batch<1 or a.retry<0 or not 1<=a.workers<=12 or not 1<=a.max_pages<=60 or a.delay<1 or a.depth<0 or not 1<=a.basic_pages<=60:
         p.error("batch>=1, retry>=0, workers=1..12, max-pages=1..60, basic-pages=1..60, delay>=1, depth>=0")
     if a.birth_date and a.birth_date.year!=a.birth_year: p.error("生年月日の年が不一致")

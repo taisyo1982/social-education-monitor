@@ -1,5 +1,6 @@
 import argparse
 import csv
+import os
 import tempfile
 import sqlite3
 import unittest
@@ -8,7 +9,7 @@ import httpx
 from datetime import date, datetime
 from pathlib import Path
 from monitor import (BASE, Page, age_label, candidate, crawl, decode_page,
-                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind)
+                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind, notify_outbox, line_test, pdf_text)
 
 class MonitorTests(unittest.TestCase):
     def test_registry(self):
@@ -251,7 +252,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.5",report)
+            self.assertIn("v0.6",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))
@@ -357,5 +358,98 @@ class MonitorTests(unittest.TestCase):
                 self.assertEqual(1,raw.call_count)
         finally:
             f.close()
+
+
+    def test_v6_split_pdf_fields_rebun(self):
+        p=Page("https://city.example/job.pdf","job.pdf",
+              "礼文町職員募集のお知らせ 1 採用区 分 社会教育 主事、社会教育士 "
+              "3 業務 内 容 社会教育事業の企画 4 応募 要 件 満40歳以下 "
+              "年齢が該当しない場合はご相談ください 12 募 集 期 間 随時(採用者決定まで)",[],True)
+        h=candidate(p,"既知の公式募集要領",1982,45)
+        self.assertEqual(CONSULT_TAG,h["tag"])
+        self.assertIn("随時",h["deadline"])
+        self.assertTrue(h["job_evidence"])
+        self.assertTrue(h["qualification_evidence"])
+        self.assertIn("社会教育主事",h["terms"])
+
+    def test_v6_hamanaka_deadline_and_age(self):
+        p=Page("https://city.example/job.pdf","job.pdf",
+             "令和9年度 浜中町職員採用資格試験案内 社会教育 主事 "
+             "受 付 期 間 令和8年12月25日(金)～令和9年1月21日(木) 試 験 日 令和9年1月30日 "
+             "受 験 資 格 昭和57年4月2日以降に 生まれた方 社会教育主事になりうる資格 "
+             "業務内容 社会教育行政の推進 受付期間 令和8年12月25日(金)～令和9年1月21日(木) "
+             "給 与 初任給 大 卒 241,500円",[],True)
+        h=candidate(p,"社会教育主事試験案内",1982,45)
+        self.assertEqual("2027-01-21",h["deadline"])
+        self.assertEqual("生年月日・基準日要照合",h["age_status"])
+        self.assertIn(h["tag"],ACTION_TAGS)
+        self.assertTrue(h["salary_evidence"])
+
+    def test_v6_regular_source_provenance(self):
+        u="https://city.example/"
+        parent=Page(u+"index","資格を活かそう(正職員の募集)",
+                    "職員募集 保健師 社会教育主事 社会教育士", [("社会教育主事募集要領",u+"alias.pdf")])
+        child=Page(u+"job.pdf","job.pdf","社会教育主事 募集要領 応募資格 満45歳以下",[],True)
+        hits=[candidate(parent,"",1982,45),candidate(child,"",1982,45)]
+        result={"code":"015172","name":"礼文町","prefecture":"北海道","at":"now","status":"部分確認",
+                "hits":hits,"aliases":{u+"alias.pdf":u+"job.pdf"}}
+        db=sqlite3.connect(":memory:");setup(db)
+        changes=record(db,result)
+        detail=next(c for c in changes if c["url"]==u+"job.pdf")
+        self.assertEqual("正規の可能性（公式一覧と照合）",detail["employment"])
+        self.assertEqual(u+"index",detail["employment_source"])
+        self.assertEqual("優先確認",detail["tag"])
+        self.assertEqual([],record(db,result))
+        child.text="社会教育主事 会計年度職員 募集要領 応募資格 満45歳以下"
+        result["hits"][1]=candidate(child,"",1982,45)
+        detail=next(c for c in record(db,result) if c["url"]==u+"job.pdf")
+        self.assertEqual("除外候補",detail["tag"])
+        self.assertNotIn("employment_source",detail)
+
+    def test_v6_notify_queue_nonconfigured_accepted_and_failed(self):
+        db=sqlite3.connect(":memory:");setup(db)
+        db.execute("INSERT INTO outbox(id,message) VALUES ('one','test')")
+        with patch.dict(os.environ,{},clear=True):
+            s=notify_outbox(db)
+            self.assertEqual("認証情報未設定",s["result"])
+            self.assertEqual(1,s["pending"])
+        with patch.dict(os.environ,{"LINE_CHANNEL_ACCESS_TOKEN":"token","LINE_USER_ID":"uid"}), patch("monitor.httpx.Client") as client:
+            post=client.return_value.__enter__.return_value.post
+            post.return_value=httpx.Response(401)
+            s=notify_outbox(db)
+            self.assertEqual(1,s["failed"])
+            self.assertEqual(1,s["pending"])
+            self.assertEqual(401,s["http_status"])
+            post.return_value=httpx.Response(200)
+            s=notify_outbox(db)
+            self.assertEqual(1,s["accepted"])
+            self.assertEqual(0,s["pending"])
+            db.execute("INSERT INTO outbox(id,message) VALUES ('two','test')")
+            post.return_value=httpx.Response(409)
+            self.assertEqual(1,notify_outbox(db)["pending"])
+            post.return_value=httpx.Response(409,headers={"x-line-accepted-request-id":"id"})
+            self.assertEqual(0,notify_outbox(db)["pending"])
+
+    def test_v6_line_test_only(self):
+        with patch.dict(os.environ,{"LINE_CHANNEL_ACCESS_TOKEN":"token","LINE_USER_ID":"uid"}), patch("monitor.httpx.Client") as client:
+            client.return_value.__enter__.return_value.post.return_value=httpx.Response(200)
+            line_test()
+            self.assertEqual(1,client.return_value.__enter__.return_value.post.call_count)
+
+    def test_v6_migration_from_v5_and_seeds(self):
+        u="https://city.example/"
+        calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                return Page(url,"公式ページ","公式本文",[])
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=5,basic_pages=2,depth=3,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"016632","name":"浜中町","prefecture":"北海道","homepage":u}
+        r=crawl(row,[u+"index"],[],a,Fake,resume={"version":5,"pending":[{"url":u+"detail.pdf","label":"社会教育主事募集要領","lane":"detail","score":160,"depth":2}]})
+        self.assertIn(u+"detail.pdf",calls)
+        r=crawl(row,[u+"index"],[],a,Fake,resume={"version":6,"pending":[{"url":u+"detail.pdf","label":"社会教育主事募集要領","lane":"detail","score":160,"depth":2}],"done_urls":[u+"index"]})
+        self.assertIn(u+"index",[p["url"] for p in r["pages"]])
 
 if __name__=="__main__": unittest.main()

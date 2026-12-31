@@ -1,0 +1,24 @@
+name: LINE通知テスト
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: social-education-monitor
+  cancel-in-progress: false
+jobs:
+  test-line:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: LINE接続テスト（巡回・履歴変更なし）
+        env:
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+        run: python monitor.py --line-test

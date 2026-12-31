@@ -281,308 +281,552 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 012343,北広島市,2026-12-31T19:33:20+09:00,未取得,http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html,HTTPのみのURL（要確認）: http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html,バナー広告募集中 詳しくはこちらから
 012343,北広島市,2026-12-31T19:33:20+09:00,未取得,http://www.city.kitahiroshima.hokkaido.jp/hotnews/category/380.html,HTTPのみのURL（要確認）: http://www.city.kitahiroshima.hokkaido.jp/hotnews/category/380.html,正職員
 012360,北斗市,2026-12-31T19:33:05+09:00,未取得,https://www.city.hokuto.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132449.pdf,探索予算・深さ等,・求人情報 株式会社 Matsumae未来社【事務員(パート可)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261214161121.pdf,探索予算・深さ等,・求人情報 社会福祉法人 松前町社会福祉協議会【ケアマネジャー】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261214161150.pdf,探索予算・深さ等,・求人情報 社会福祉法人 松前町社会福祉協議会【訪問介護業務(ホームヘルパー)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250917133735.pdf,探索予算・深さ等,・求人情報 松前自動車運輸 株式会社【運転手(50歳位まで)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250917133842.pdf,探索予算・深さ等,・求人情報 松前自動車運輸 株式会社【清掃作業員】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261118103338.pdf,探索予算・深さ等,・求人情報_ツルハドラッグ松前店【レジ・品出し・発注】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929133758.pdf,探索予算・深さ等,・求人情報_株式会社テーオーリテイリング イエローグローブ松前店【レジ・売場・品出し係】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617155709.pdf,探索予算・深さ等,・求人情報_光花園【宿泊業務】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617154757.pdf,探索予算・深さ等,・求人情報 光花園【管理人(シーツの洗濯・部屋の清掃業務)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132633.pdf,探索予算・深さ等,・求人情報_有限会社カネキン高松水産【スルメ加工】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132657.pdf,探索予算・深さ等,・求人情報_入荷水産株式会社(笠井水産)【スルメ加工(生処理作業)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260716145207.pdf,探索予算・深さ等,・求人情報_株式会社小川商店【ウニの加工】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132732.pdf,探索予算・深さ等,・求人情報 株式会社小川商店【ウニの加工(パート)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132754.pdf,探索予算・深さ等,・求人情報_マルタカ高橋水産【スルメ加工】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132816.pdf,探索予算・深さ等,・求人情報_有限会社マルイ池田水産【スルメ加工】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132837.pdf,探索予算・深さ等,・求人情報_医療法人社団よしだ整形外科【事務受付、看護助手】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929133444.pdf,探索予算・深さ等,・求人情報_グループホーム松前さくら苑【介護員/介護員(夜勤専属スタッフ)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630093958.pdf,探索予算・深さ等,・求人情報_ハイム介護計画株式会社【夜勤専門職員】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094048.pdf,探索予算・深さ等,・求人情報_三協機械建設株式会社(1)【現場監督】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094150.pdf,探索予算・深さ等,・求人情報_三協機械建設株式会社(2)【大型運転手・重機オペレーター】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094221.pdf,探索予算・深さ等,・求人情報_三協機械建設株式会社(3)【土木作業員】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260813162803.pdf,探索予算・深さ等,・求人情報_シーメンス・エナジー株式会社【風力発電機の運転・保守・点検作業】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260519162102.pdf,探索予算・深さ等,・求人情報_株式会社ニレミックス【生コンクリート製造・管理(現場での生コン試験など)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20251204092014.pdf,探索予算・深さ等,・求人情報_株式会社ニレミックス【コンクリートミキサー車ドライバー】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20251007104242.pdf,探索予算・深さ等,・求人情報_吉岡砕石工業株式会社【大型運転手・重機オペレーター】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260319140922.pdf,探索予算・深さ等,・求人情報_第一生命保険(株)北斗七飯営業オフィス 松前サテライト【生命保険営業】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132930.pdf,探索予算・深さ等,・求人情報_ビンゴ松前店【パチンコ店ホール、カウンタースタッフ】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132959.pdf,探索予算・深さ等,・求人情報_居酒屋 寿美【接客、調理補助等】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260917105050.pdf,探索予算・深さ等,・求人情報 株式会社 林間【土工】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617155431.pdf,探索予算・深さ等,・求人情報 有限会社 北進機工【建設作業員】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260826090902.pdf,探索予算・深さ等,・求人情報_ 有限会社北翔【土木作業員(シールド工事)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155459.pdf,探索予算・深さ等,・求人情報_株式会社大宇工業【8.10t車ドライバー】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155534.pdf,探索予算・深さ等,・求人情報_株式会社大宇工業【土木工事の施工管理】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155558.pdf,探索予算・深さ等,・求人情報_株式会社大宇工業【土木作業員】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630100745.pdf,探索予算・深さ等,・求人情報_有限会社宝福工業【土木作業員及びバックホーオペレーター】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630100822.pdf,探索予算・深さ等,・求人情報_福島工業株式会社【土木作業員】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250603.pdf,探索予算・深さ等,求人情報提供_様式
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00002700/00002788/20250702153524.pdf,探索予算・深さ等,求人情報_東急不動産株式会社【有償ボランティア(草刈りなどの環境整備活動)】
-013315,松前町,2026-12-31T19:10:57+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00002700/00002788/20250703171051.pdf,探索予算・深さ等,求人情報提供_様式
-013331,知内町,2026-12-31T19:22:57+09:00,詳細未確認,https://www.town.shiriuchi.hokkaido.jp/files/00002600/00002647/20261130181518.pdf,探索予算・深さ等,求人情報(パート)
-013374,七飯町,2026-12-31T19:23:02+09:00,未取得,http://www.town.nanae.hokkaido.jp/education/,HTTPのみのURL（要確認）: http://www.town.nanae.hokkaido.jp/education/,教育委員会ホームページ
-013439,鹿部町,2026-12-31T19:22:35+09:00,未取得,https://www.town.shikabe.lg.jp/soshiki/shogai_gakushu/index.html,ページ本文が空または動的レンダリング依存,教育委員会
-013439,鹿部町,2026-12-31T19:22:35+09:00,未取得,https://www.town.shikabe.lg.jp/choseijoho/jinji_saiyo_shokuin/index.html,ページ本文が空または動的レンダリング依存,人事・採用・職員
-013471,長万部町,2026-12-31T19:22:28+09:00,未取得,https://www.town.oshamambe.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.oshamambe.lg.jp/robots.txt'
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132449.pdf,探索予算・深さ等,・求人情報 株式会社 Matsumae未来社【事務員(パート可)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261214161121.pdf,探索予算・深さ等,・求人情報 社会福祉法人 松前町社会福祉協議会【ケアマネジャー】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261214161150.pdf,探索予算・深さ等,・求人情報 社会福祉法人 松前町社会福祉協議会【訪問介護業務(ホームヘルパー)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250917133735.pdf,探索予算・深さ等,・求人情報 松前自動車運輸 株式会社【運転手(50歳位まで)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250917133842.pdf,探索予算・深さ等,・求人情報 松前自動車運輸 株式会社【清掃作業員】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261118103338.pdf,探索予算・深さ等,・求人情報_ツルハドラッグ松前店【レジ・品出し・発注】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929133758.pdf,探索予算・深さ等,・求人情報_株式会社テーオーリテイリング イエローグローブ松前店【レジ・売場・品出し係】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617155709.pdf,探索予算・深さ等,・求人情報_光花園【宿泊業務】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617154757.pdf,探索予算・深さ等,・求人情報 光花園【管理人(シーツの洗濯・部屋の清掃業務)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132633.pdf,探索予算・深さ等,・求人情報_有限会社カネキン高松水産【スルメ加工】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132657.pdf,探索予算・深さ等,・求人情報_入荷水産株式会社(笠井水産)【スルメ加工(生処理作業)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260716145207.pdf,探索予算・深さ等,・求人情報_株式会社小川商店【ウニの加工】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132732.pdf,探索予算・深さ等,・求人情報 株式会社小川商店【ウニの加工(パート)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132754.pdf,探索予算・深さ等,・求人情報_マルタカ高橋水産【スルメ加工】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132816.pdf,探索予算・深さ等,・求人情報_有限会社マルイ池田水産【スルメ加工】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132837.pdf,探索予算・深さ等,・求人情報_医療法人社団よしだ整形外科【事務受付、看護助手】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929133444.pdf,探索予算・深さ等,・求人情報_グループホーム松前さくら苑【介護員/介護員(夜勤専属スタッフ)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630093958.pdf,探索予算・深さ等,・求人情報_ハイム介護計画株式会社【夜勤専門職員】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094048.pdf,探索予算・深さ等,・求人情報_三協機械建設株式会社(1)【現場監督】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094150.pdf,探索予算・深さ等,・求人情報_三協機械建設株式会社(2)【大型運転手・重機オペレーター】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094221.pdf,探索予算・深さ等,・求人情報_三協機械建設株式会社(3)【土木作業員】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260813162803.pdf,探索予算・深さ等,・求人情報_シーメンス・エナジー株式会社【風力発電機の運転・保守・点検作業】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260519162102.pdf,探索予算・深さ等,・求人情報_株式会社ニレミックス【生コンクリート製造・管理(現場での生コン試験など)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20251204092014.pdf,探索予算・深さ等,・求人情報_株式会社ニレミックス【コンクリートミキサー車ドライバー】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20251007104242.pdf,探索予算・深さ等,・求人情報_吉岡砕石工業株式会社【大型運転手・重機オペレーター】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260319140922.pdf,探索予算・深さ等,・求人情報_第一生命保険(株)北斗七飯営業オフィス 松前サテライト【生命保険営業】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132930.pdf,探索予算・深さ等,・求人情報_ビンゴ松前店【パチンコ店ホール、カウンタースタッフ】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132959.pdf,探索予算・深さ等,・求人情報_居酒屋 寿美【接客、調理補助等】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260917105050.pdf,探索予算・深さ等,・求人情報 株式会社 林間【土工】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617155431.pdf,探索予算・深さ等,・求人情報 有限会社 北進機工【建設作業員】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260826090902.pdf,探索予算・深さ等,・求人情報_ 有限会社北翔【土木作業員(シールド工事)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155459.pdf,探索予算・深さ等,・求人情報_株式会社大宇工業【8.10t車ドライバー】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155534.pdf,探索予算・深さ等,・求人情報_株式会社大宇工業【土木工事の施工管理】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155558.pdf,探索予算・深さ等,・求人情報_株式会社大宇工業【土木作業員】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630100745.pdf,探索予算・深さ等,・求人情報_有限会社宝福工業【土木作業員及びバックホーオペレーター】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630100822.pdf,探索予算・深さ等,・求人情報_福島工業株式会社【土木作業員】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250603.pdf,探索予算・深さ等,求人情報提供_様式
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00002700/00002788/20250702153524.pdf,探索予算・深さ等,求人情報_東急不動産株式会社【有償ボランティア(草刈りなどの環境整備活動)】
+013315,松前町,2026-12-31T19:36:21+09:00,詳細未確認,https://www.town.matsumae.hokkaido.jp/hotnews/files/00002700/00002788/20250703171051.pdf,探索予算・深さ等,求人情報提供_様式
+013331,知内町,2026-12-31T19:36:51+09:00,詳細未確認,https://www.town.shiriuchi.hokkaido.jp/files/00002600/00002647/20261130181518.pdf,探索予算・深さ等,求人情報(パート)
+013374,七飯町,2026-12-31T19:36:34+09:00,未取得,http://www.town.nanae.hokkaido.jp/education/,HTTPのみのURL（要確認）: http://www.town.nanae.hokkaido.jp/education/,教育委員会ホームページ
+013439,鹿部町,2026-12-31T19:36:06+09:00,未取得,https://www.town.shikabe.lg.jp/soshiki/shogai_gakushu/index.html,ページ本文が空または動的レンダリング依存,教育委員会
+013439,鹿部町,2026-12-31T19:36:06+09:00,未取得,https://www.town.shikabe.lg.jp/choseijoho/jinji_saiyo_shokuin/index.html,ページ本文が空または動的レンダリング依存,人事・採用・職員
+013471,長万部町,2026-12-31T19:36:17+09:00,未取得,https://www.town.oshamambe.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.oshamambe.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-013625,上ノ国町,2026-12-31T19:34:05+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/category/130.html,Server disconnected without sending a response.,教育
-013625,上ノ国町,2026-12-31T19:34:05+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/rss.rdf,RSS/XML・対象外文書（募集本文ではない）,新着情報のRSS
-013625,上ノ国町,2026-12-31T19:34:05+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/group/33.html,Server disconnected without sending a response.,社会教育グループ
-013625,上ノ国町,2026-12-31T19:34:05+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/detail/00003248.html,Server disconnected without sending a response.,上ノ国町教育委員会、北海道上ノ国高等学校及び札幌大学が教育的包括連携協定を締結
-013625,上ノ国町,2026-12-31T19:34:05+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/detail/00003956.html,Server disconnected without sending a response.,上ノ国町職員採用試験公告【社会福祉士・主任介護支援専門員】
-013625,上ノ国町,2026-12-31T19:34:05+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/category/2.html,Server disconnected without sending a response.,くらしの情報 各種証明・福祉・引越しなど、暮らしに関わる情報をご案内します
-013625,上ノ国町,2026-12-31T19:34:05+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/category/4.html,Server disconnected without sending a response.,観光 見所や食べ物、特産品など観光に関する情報をご案内します
-013633,厚沢部町,2026-12-31T19:22:28+09:00,未取得,https://www.town.assabu.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.assabu.lg.jp/robots.txt'
+013625,上ノ国町,2026-12-31T19:36:37+09:00,未取得,https://www.town.kaminokuni.lg.jp/hotnews/rss.rdf,RSS/XML・対象外文書（募集本文ではない）,新着情報のRSS
+013633,厚沢部町,2026-12-31T19:36:24+09:00,未取得,https://www.town.assabu.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.assabu.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-013676,奥尻町,2026-12-31T19:33:58+09:00,未取得,https://www.town.okushiri.lg.jp/hotnews/files/00003000/00003015/20211208134530.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,第9次奥尻町社会教育中期5カ年計画
-013927,寿都町,2026-12-31T19:33:22+09:00,未取得,https://www.town.suttu.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-013935,黒松内町,2026-12-31T19:33:22+09:00,未取得,https://www.kuromatsunai.com/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115047.pdf,探索予算・深さ等,令和9年度蘭越町職員(一般行政職(社会人経験者))採用選考案内 (PDF/86KB)
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115052.pdf,探索予算・深さ等,令和9年度蘭越町職員(専門職(社会人経験者))採用選考案内 (PDF/85KB)
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20260728_214648.pdf,探索予算・深さ等,蘭越町職員募集パンフレット(PDF/3497KB)
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115510.pdf,探索予算・深さ等,令和9年度蘭越町職員(一般行政職(新卒者))採用選考案内(PDF/73KB)
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115515.pdf,探索予算・深さ等,令和9年度蘭越町職員(専門職(新卒者))採用選考案内(PDF/75KB)
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20260728_215023.pdf,探索予算・深さ等,蘭越町職員募集パンフレット(PDF/3497KB)
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/administration/town/detail.html?content=136,探索予算・深さ等,役場のご案内
-013943,蘭越町,2026-12-31T18:49:21+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/administration/town/detail.html?content=910,探索予算・深さ等,ふるさと納税の募集費用の支払先に係る一覧表
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180122kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第1回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180301kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第2回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180327kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第3回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180403kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第4回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180517kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第5回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180705kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第6回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180809kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第7回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180903kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第8回教育委員会議
-013951,ニセコ町,2026-12-31T18:49:27+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20181001kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第9回教育委員会議
-013960,真狩村,2026-12-31T18:49:17+09:00,未取得,https://www.vill.makkari.lg.jp/resources/output/contents/file/release/1969/13757/R9panfuretto_doboku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,3_募集パンフレット
-013978,留寿都村,2026-12-31T18:49:29+09:00,未取得,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,"職員採用パンフレット(1/2)(PDFファイル:1,119KB)"
-013978,留寿都村,2026-12-31T18:49:29+09:00,未取得,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,"職員採用パンフレット(2/2)(PDFファイル:1,071KB)"
-014001,倶知安町,2026-12-31T18:49:20+09:00,未取得,https://www.town.kutchan.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.town.kutchan.hokkaido.jp/robots.txt'
+013676,奥尻町,2026-12-31T19:36:37+09:00,未取得,https://www.town.okushiri.lg.jp/hotnews/files/00003000/00003015/20211208134530.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,第9次奥尻町社会教育中期5カ年計画
+013927,寿都町,2026-12-31T19:36:34+09:00,未取得,https://www.town.suttu.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+013935,黒松内町,2026-12-31T19:36:34+09:00,未取得,https://www.kuromatsunai.com/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115047.pdf,探索予算・深さ等,令和9年度蘭越町職員(一般行政職(社会人経験者))採用選考案内 (PDF/86KB)
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115052.pdf,探索予算・深さ等,令和9年度蘭越町職員(専門職(社会人経験者))採用選考案内 (PDF/85KB)
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20260728_214648.pdf,探索予算・深さ等,蘭越町職員募集パンフレット(PDF/3497KB)
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115510.pdf,探索予算・深さ等,令和9年度蘭越町職員(一般行政職(新卒者))採用選考案内(PDF/73KB)
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20261211_115515.pdf,探索予算・深さ等,令和9年度蘭越町職員(専門職(新卒者))採用選考案内(PDF/75KB)
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20260728_215023.pdf,探索予算・深さ等,蘭越町職員募集パンフレット(PDF/3497KB)
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/administration/town/detail.html?content=136,探索予算・深さ等,役場のご案内
+013943,蘭越町,2026-12-31T19:36:59+09:00,詳細未確認,https://www.town.rankoshi.hokkaido.jp/administration/town/detail.html?content=910,探索予算・深さ等,ふるさと納税の募集費用の支払先に係る一覧表
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180122kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第1回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180301kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第2回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180327kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第3回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180403kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第4回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180517kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第5回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180705kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第6回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180809kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第7回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20180903kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第8回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,未取得,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20181001kaigiroku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,平成30年第9回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20181115kaigiroku.pdf,探索予算・深さ等,平成30年第10回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/20212/20181221kaigiroku.pdf,探索予算・深さ等,平成30年第11回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20190123kaigiroku.pdf,探索予算・深さ等,平成31年第1回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20190301kaigiroku.pdf,探索予算・深さ等,平成31年第2回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20190327kaigiroku.pdf,探索予算・深さ等,平成31年第3回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20190520kaigiroku.pdf,探索予算・深さ等,令和元年第4回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20190708kaigiroku.pdf,探索予算・深さ等,令和元年第5回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20190809kaigiroku.pdf,探索予算・深さ等,令和元年第6回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20190906kaigiroku.pdf,探索予算・深さ等,令和元年第7回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20191001kaigiroku.pdf,探索予算・深さ等,令和元年第8回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20191112kaigiroku.pdf,探索予算・深さ等,令和元年第9回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/719/29193/20191226kaigiroku.pdf,探索予算・深さ等,令和元年第10回教育委員会議
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4635/c12ddc68f29a2c058602e83b0c00076e.pdf,探索予算・深さ等,平成25年度点検・評価報告書(はじめに・教育委員会の活動状況 )
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4660/26tenken_hyouka.pdf,探索予算・深さ等,平成26年度点検・評価報告書(はじめに・教育委員会の活動状況 )
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4662/27hajimeni.pdf,探索予算・深さ等,平成27年度点検・評価報告書(はじめに・教育委員会の活動状況 )
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4666/28hajimeni.pdf,探索予算・深さ等,平成28年度点検・評価報告書(はじめに・教育委員会の活動状況 )
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/23403/1.pdf,探索予算・深さ等,教育委員会の活動状況
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/29293/1.pdf,探索予算・深さ等,教育委員会の活動状況
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/34718/1.pdf,探索予算・深さ等,教育委員会の活動状況
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/44000/1.pdf,探索予算・深さ等,教育委員会の活動状況
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/48942/1.pdf,探索予算・深さ等,教育委員会の活動状況
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/56581/1.pdf,探索予算・深さ等,教育委員会の活動状況
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/725/4711/c23c74223224065094df658bd6eb6734.pdf,探索予算・深さ等,ニセコ町教育委員会交際費の支出基準及び公表に関する要綱
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4635/e944830086d5a0fd3e1320f1f180c810.pdf,探索予算・深さ等,平成25年度 事業実績書(町民学習・社会教育)
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4660/26shakai.pdf,探索予算・深さ等,平成26年度 事業実績書(町民学習・社会教育)
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4662/27shakaikyoiku.pdf,探索予算・深さ等,平成27年度 事業実績書(町民学習・社会教育)
+013951,ニセコ町,2026-12-31T19:37:08+09:00,詳細未確認,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/4666/28shokaikyouiku.pdf,探索予算・深さ等,平成28年度 事業実績書(町民学習・社会教育)
+013960,真狩村,2026-12-31T19:36:55+09:00,未取得,https://www.vill.makkari.lg.jp/resources/output/contents/file/release/1969/13757/R9panfuretto_doboku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,3_募集パンフレット
+013978,留寿都村,2026-12-31T19:37:00+09:00,未取得,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,"職員採用パンフレット(1/2)(PDFファイル:1,119KB)"
+013978,留寿都村,2026-12-31T19:37:00+09:00,未取得,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,"職員採用パンフレット(2/2)(PDFファイル:1,071KB)"
+014001,倶知安町,2026-12-31T19:36:56+09:00,未取得,https://www.town.kutchan.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.town.kutchan.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-014010,共和町,2026-12-31T18:49:30+09:00,未取得,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084909.pdf,robots.txtで対象外,令和9年度上級後志町村職員採用資格試験案内 [PDF|204.1KB]
-014010,共和町,2026-12-31T18:49:30+09:00,未取得,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084830.pdf,robots.txtで対象外,令和9年度初級後志町村職員採用資格試験案内 [PDF|204.1KB]
-014010,共和町,2026-12-31T18:49:30+09:00,未取得,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260407_092318.pdf,robots.txtで対象外,令和9年度上級後志町村職員採用資格試験案内 [PDF|296.5KB]
-014028,岩内町,2026-12-31T18:49:21+09:00,未取得,https://www.town.iwanai.hokkaido.jp/,HTTPのみのURL（要確認）: http://www.town.iwanai.hokkaido.jp/robots.txt,公式トップ
-014036,泊村,2026-12-31T18:49:38+09:00,未取得,https://www.vill.tomari.hokkaido.jp/fs/1/2/3/8/8/_/_________________.png,HTML/PDF以外,泊村職員採用支度金支給制度について (PNG 1.7MB)
-014061,古平町,2026-12-31T18:49:51+09:00,詳細未確認,https://www.town.furubira.lg.jp/info/detail.php?id=25,探索予算・深さ等,農業委員の募集について
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/2026-0622-0906-10.html,探索予算・深さ等,令和9年度後志町村職員採用資格試験(初級)
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_shiribeshi_recruit_information.pdf,探索予算・深さ等,採用資格試験案内
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_shiribeshi_recruit_poster.pdf,探索予算・深さ等,後志町村職員採用資格試験PRポスター
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_zyoukyuannai_no.1.pdf.pdf,探索予算・深さ等,採用資格試験案内
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_pr_poster.pdf,探索予算・深さ等,後志町村職員採用資格試験PRポスター
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9mensetusi-to.pdf,探索予算・深さ等,面接試験用シート(共通)(203KB)
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R8sikensi-to.pdf,探索予算・深さ等,面接試験用シート(共通)(203KB)
-014087,余市町,2026-12-31T18:49:52+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_interview_sheet.pdf,探索予算・深さ等,面接試験用シート(共通)(86KB)
-014095,赤井川村,2026-12-31T18:49:35+09:00,未取得,https://www.akaigawa.com/,ページ本文が空または動的レンダリング依存,公式トップ
-014231,南幌町,2026-12-31T18:49:56+09:00,未取得,https://www.town.nanporo.hokkaido.jp/files/kakuka/kyouiku/kousou/kousou.pdf,PDFが35ページ超（手動確認）,南幌町生涯学習推進基本構想
-014231,南幌町,2026-12-31T18:49:56+09:00,未取得,https://www.town.nanporo.hokkaido.jp/files/2022/03/社会教育中期推進計画完成版.pdf,PDFが35ページ超（手動確認）,第4期社会教育中期推進計画≪完成版≫
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2024/10/町内事業者の求人（20241001ドトール南幌）.pdf,探索予算・深さ等,町内事業者の求人(株式会社オカモト):ドトール南幌
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/07/①求人情報（介護施設スタッフ）.pdf,探索予算・深さ等,求人情報シート(医療法人やわらぎ):介護施設スタッフ
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/07/②求人情報（看護助手スタッフ）.pdf,探索予算・深さ等,求人情報シート(医療法人やわらぎ):看護助手スタッフ
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/07/③求人情報（総務スタッフ）.pdf,探索予算・深さ等,求人情報シート(医療法人やわらぎ):総務スタッフ
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/10/01-ファクトリーライズ求人.pdf,探索予算・深さ等,求人情報シート(株式会社ファクトリーライズ):クリーニング(パートタイム)
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/05/HP用越浦パイプ町内事業者の求人.pdf,探索予算・深さ等,求人情報シート(越浦パイプ株式会社):営業
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/05/HP用サン・トラスト施工町内事業者の求人.pdf,探索予算・深さ等,求人情報シート(株式会社サン・トラスト):ビニールハウス組立施工 作業員
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/09/町内事業者の求人_パート.pdf,探索予算・深さ等,求人情報シート(株式会社スリービー):製造業(パートタイム)
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/09/町内事業者の求人_工場社員.pdf,探索予算・深さ等,求人情報シート(株式会社スリービー):工場社員
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/09/町内事業者の求人_事務.pdf,探索予算・深さ等,求人情報シート(株式会社スリービー):一般・経理事務員
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/11/えぽっく-ハニカム-R8.10.pdf,探索予算・深さ等,求人情報シート(社会福祉法人えぽっく):支援員・送迎運転手(パートタイム)
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/12/合同会社nocca.pdf,探索予算・深さ等,求人情報シート(合同会社nocca):飲食業(パートタイム)
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/10/求人詳細-1.pdf,探索予算・深さ等,求人詳細
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/08/02-R09採用資格試験応募状況　-公表用-ｒ8.8.12.pdf,探索予算・深さ等,R09採用資格試験応募状況
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/06/①-R9-採用資格試験案内.pdf,探索予算・深さ等,1-R9-採用資格試験案内
-014231,南幌町,2026-12-31T18:49:56+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/06/④-R9-専門職員採用予定一覧.pdf,探索予算・深さ等,4-R9-専門職員採用予定一覧
-014249,奈井江町,2026-12-31T18:49:55+09:00,未取得,https://www.town.naie.hokkaido.jp/oshirase/1944/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/,令和9年度奈井江町職員採用試験(一般事務職)のご案内
-014249,奈井江町,2026-12-31T18:49:55+09:00,未取得,https://www.town.naie.hokkaido.jp/oshirase/1899/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/,令和9年度空知総合振興局管内町職員採用試験のご案内
-014257,上砂川町,2026-12-31T18:49:51+09:00,未取得,https://town.kamisunagawa.hokkaido.jp/soshiki/kyoiku_iinkai/shakai/shakai/index.html,ページ本文が空または動的レンダリング依存,社会教育
-014281,長沼町,2026-12-31T18:54:23+09:00,未取得,https://www.maoi-net.jp/kenko_fukushi/clinic/recruit/,"Client error '404 Not Found' for url 'https://www.maoi-net.jp/kenko_fukushi/clinic/recruit/'
+014010,共和町,2026-12-31T19:37:06+09:00,未取得,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084909.pdf,robots.txtで対象外,令和9年度上級後志町村職員採用資格試験案内 [PDF|204.1KB]
+014010,共和町,2026-12-31T19:37:06+09:00,未取得,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084830.pdf,robots.txtで対象外,令和9年度初級後志町村職員採用資格試験案内 [PDF|204.1KB]
+014010,共和町,2026-12-31T19:37:06+09:00,未取得,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260407_092318.pdf,robots.txtで対象外,令和9年度上級後志町村職員採用資格試験案内 [PDF|296.5KB]
+014036,泊村,2026-12-31T19:37:21+09:00,未取得,https://www.vill.tomari.hokkaido.jp/fs/1/2/3/8/8/_/_________________.png,HTML/PDF以外,泊村職員採用支度金支給制度について (PNG 1.7MB)
+014044,神恵内村,2026-12-31T19:37:13+09:00,未取得,https://www.vill.kamoenai.hokkaido.jp/hotnews/category/4.html,Server disconnected without sending a response.,行政情報
+014061,古平町,2026-12-31T19:37:30+09:00,詳細未確認,https://www.town.furubira.lg.jp/info/detail.php?id=25,探索予算・深さ等,農業委員の募集について
+014061,古平町,2026-12-31T19:37:30+09:00,詳細未確認,https://www.town.furubira.lg.jp/common/img/content/cassette_0_pdf01_20251017_152024.pdf,探索予算・深さ等,古平町B&G海洋センターの指定管理者の募集について【チラシはこちら】
+014061,古平町,2026-12-31T19:37:30+09:00,詳細未確認,https://www.town.furubira.lg.jp/common/img/content/cassette_4_pdf01_20261224_093529.pdf,探索予算・深さ等,指定管理候補者の募集について
+014061,古平町,2026-12-31T19:37:30+09:00,詳細未確認,https://www.town.furubira.lg.jp/common/img/content/cassette_6_pdf01_20261224_105806.pdf,探索予算・深さ等,指定管理候補者の募集について
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/2026-0622-0906-10.html,探索予算・深さ等,令和9年度後志町村職員採用資格試験(初級)
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_shiribeshi_recruit_information.pdf,探索予算・深さ等,採用資格試験案内
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_shiribeshi_recruit_poster.pdf,探索予算・深さ等,後志町村職員採用資格試験PRポスター
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_zyoukyuannai_no.1.pdf.pdf,探索予算・深さ等,採用資格試験案内
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_pr_poster.pdf,探索予算・深さ等,後志町村職員採用資格試験PRポスター
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/files/syakaikyouiku7new.pdf,探索予算・深さ等,第7次余市町社会教育中期計画(1202KB)
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9mensetusi-to.pdf,探索予算・深さ等,面接試験用シート(共通)(203KB)
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R8sikensi-to.pdf,探索予算・深さ等,面接試験用シート(共通)(203KB)
+014087,余市町,2026-12-31T19:37:33+09:00,詳細未確認,https://www.town.yoichi.hokkaido.jp/chousei/saiyou/syokuinsaiyou/files/R9_interview_sheet.pdf,探索予算・深さ等,面接試験用シート(共通)(86KB)
+014095,赤井川村,2026-12-31T19:37:14+09:00,未取得,https://www.akaigawa.com/,ページ本文が空または動的レンダリング依存,公式トップ
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/07/①求人情報（介護施設スタッフ）.pdf,探索予算・深さ等,求人情報シート(医療法人やわらぎ):介護施設スタッフ
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/07/②求人情報（看護助手スタッフ）.pdf,探索予算・深さ等,求人情報シート(医療法人やわらぎ):看護助手スタッフ
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/07/③求人情報（総務スタッフ）.pdf,探索予算・深さ等,求人情報シート(医療法人やわらぎ):総務スタッフ
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2025/10/01-ファクトリーライズ求人.pdf,探索予算・深さ等,求人情報シート(株式会社ファクトリーライズ):クリーニング(パートタイム)
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/05/HP用越浦パイプ町内事業者の求人.pdf,探索予算・深さ等,求人情報シート(越浦パイプ株式会社):営業
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/05/HP用サン・トラスト施工町内事業者の求人.pdf,探索予算・深さ等,求人情報シート(株式会社サン・トラスト):ビニールハウス組立施工 作業員
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/09/町内事業者の求人_パート.pdf,探索予算・深さ等,求人情報シート(株式会社スリービー):製造業(パートタイム)
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/09/町内事業者の求人_工場社員.pdf,探索予算・深さ等,求人情報シート(株式会社スリービー):工場社員
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/09/町内事業者の求人_事務.pdf,探索予算・深さ等,求人情報シート(株式会社スリービー):一般・経理事務員
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/11/えぽっく-ハニカム-R8.10.pdf,探索予算・深さ等,求人情報シート(社会福祉法人えぽっく):支援員・送迎運転手(パートタイム)
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/12/合同会社nocca.pdf,探索予算・深さ等,求人情報シート(合同会社nocca):飲食業(パートタイム)
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/10/求人詳細-1.pdf,探索予算・深さ等,求人詳細
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/08/02-R09採用資格試験応募状況　-公表用-ｒ8.8.12.pdf,探索予算・深さ等,R09採用資格試験応募状況
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/06/①-R9-採用資格試験案内.pdf,探索予算・深さ等,1-R9-採用資格試験案内
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/06/④-R9-専門職員採用予定一覧.pdf,探索予算・深さ等,4-R9-専門職員採用予定一覧
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2022/03/社会教育中期推進計画完成版.pdf,探索予算・深さ等,第4期社会教育中期推進計画≪完成版≫
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2022/03/社会教育中期推進計画概要版.pdf,探索予算・深さ等,第4期社会教育中期推進計画≪概要版≫
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/12/新着図書案内（一般書）令和8年12月27日現在.pdf,探索予算・深さ等,新着図書案内(一般書)令和8年12月27日現在
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/12/新着図書案内（児童書）令和8年12月27日現在.pdf.pdf,探索予算・深さ等,新着図書案内(児童書)令和8年12月27日現在
+014231,南幌町,2026-12-31T19:37:38+09:00,詳細未確認,https://www.town.nanporo.hokkaido.jp/files/2026/08/Ｒ82026閲覧雑誌一覧.pdf,探索予算・深さ等,R8(2026)閲覧雑誌一覧
+014249,奈井江町,2026-12-31T19:37:39+09:00,未取得,https://www.town.naie.hokkaido.jp/oshirase/1944/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/,令和9年度奈井江町職員採用試験(一般事務職)のご案内
+014249,奈井江町,2026-12-31T19:37:39+09:00,未取得,https://www.town.naie.hokkaido.jp/oshirase/1899/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/,令和9年度空知総合振興局管内町職員採用試験のご案内
+014257,上砂川町,2026-12-31T19:37:36+09:00,未取得,https://town.kamisunagawa.hokkaido.jp/soshiki/kyoiku_iinkai/shakai/shakai/index.html,ページ本文が空または動的レンダリング依存,社会教育
+014281,長沼町,2026-12-31T19:37:53+09:00,未取得,https://www.maoi-net.jp/kenko_fukushi/clinic/recruit/,"Client error '404 Not Found' for url 'https://www.maoi-net.jp/kenko_fukushi/clinic/recruit/'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",職員募集
-014290,栗山町,2026-12-31T18:54:02+09:00,未取得,https://www.town.kuriyama.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.town.kuriyama.hokkaido.jp/robots.txt'
+014290,栗山町,2026-12-31T19:37:34+09:00,未取得,https://www.town.kuriyama.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.town.kuriyama.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-014303,月形町,2026-12-31T18:54:23+09:00,詳細未確認,https://www.town.tsukigata.hokkaido.jp/page/1542.html,探索予算・深さ等,令和9年度空知総合振興局管内町職員採用試験応募状況
-014303,月形町,2026-12-31T18:54:23+09:00,詳細未確認,https://www.town.tsukigata.hokkaido.jp/page/7385.html,探索予算・深さ等,月形町職員(消防職)募集情報
-014311,浦臼町,2026-12-31T18:54:04+09:00,未取得,https://www.town.urausu.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
-014320,新十津川町,2026-12-31T18:54:08+09:00,未取得,https://www.town.shintotsukawa.lg.jp/hotnews/detail/00004995.html,Server disconnected without sending a response.,教育委員会定例会
-014320,新十津川町,2026-12-31T18:54:08+09:00,未取得,https://www.town.shintotsukawa.lg.jp/hotnews/sitemap/,Server disconnected without sending a response.,サイトマップ
-014338,妹背牛町,2026-12-31T18:54:27+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/1209.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第10回妹背牛町教育委員会会議録.pdf(417KB)
-014338,妹背牛町,2026-12-31T18:54:27+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/scan-80.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第8回妹背牛町教育委員会会議録.pdf(200KB)
-014338,妹背牛町,2026-12-31T18:54:27+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0828.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第7回妹背牛町教育委員会会議録.pdf(207KB)
-014338,妹背牛町,2026-12-31T18:54:27+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0730.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第6回妹背牛町教育委員会会議録.pdf(159KB)
-014338,妹背牛町,2026-12-31T18:54:27+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0526.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第5回妹背牛町教育委員会会議録.pdf(300KB)
-014338,妹背牛町,2026-12-31T18:54:27+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0527.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第4回妹背牛町教育委員会会議録.pdf(200KB)
-014524,鷹栖町,2026-12-31T18:54:47+09:00,詳細未確認,https://www.town.takasu.hokkaido.jp/page/9152.html,探索予算・深さ等,鷹栖町水道料金及び公共下水道使用料等の 改定(案)に関するパブリックコメントによる意見募集
-014524,鷹栖町,2026-12-31T18:54:47+09:00,詳細未確認,https://www.town.takasu.hokkaido.jp/page/1370.html,探索予算・深さ等,鷹栖町農業交流センター あったかファーム研修生募集について
-014541,当麻町,2026-12-31T18:54:40+09:00,未取得,https://www.town.tohma.hokkaido.jp/contact/12,ページ本文が空または動的レンダリング依存,社会教育課
-014575,上川町,2026-12-31T18:54:49+09:00,未取得,https://www.town.hokkaido-kamikawa.lg.jp/,The read operation timed out,公式トップ
-014583,東川町,2026-12-31T18:54:53+09:00,未取得,https://higashikawa-town.jp/storage/files/files/%E3%80%90PC%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E6%9D%B1%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%E5%8B%9F%E9%9B%86%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,東川町職員採用パンフレット
-014591,美瑛町,2026-12-31T18:55:20+09:00,未取得,https://town.biei.hokkaido.jp/life/municipa-housing/news/,ページ本文が空または動的レンダリング依存,お知らせ
-014621,南富良野町,2026-12-31T18:55:04+09:00,未取得,https://www.town.minamifurano.hokkaido.jp/kyouikuiinkai/,Server disconnected without sending a response.,教育委員会
-014621,南富良野町,2026-12-31T18:55:04+09:00,未取得,https://www.town.minamifurano.hokkaido.jp/%e5%8d%97%e5%af%8c%e8%89%af%e9%87%8e%e7%94%ba%e7%a4%be%e4%bc%9a%e6%95%99%e8%82%b2%e4%b8%ad%e6%9c%9f%e8%a8%88%e7%94%bb-2/,Server disconnected without sending a response.,南富良野町社会教育中期計画
-014621,南富良野町,2026-12-31T18:55:04+09:00,未取得,https://www.town.minamifurano.hokkaido.jp/saiyo_kyujin/r8kenchikushi/,Server disconnected without sending a response.,職員採用募集のお知らせ(建築士・正職員)
-014630,占冠村,2026-12-31T18:55:15+09:00,未取得,https://www.vill.shimukappu.lg.jp/shimukappu/section/soumu/lka6ns00000010gz-att/lka6ns00000010qy.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,試験説明会 (PDF:233KB)
-014648,和寒町,2026-12-31T18:55:31+09:00,未取得,https://www.town.wassamu.hokkaido.jp/school-board/files/2021/12/fc23be10d781ad89e2d8e1272164f8d5.pdf,PDFが35ページ超（手動確認）,令和元年度 教育委員会の事務の管理及び執行状況の点検・評価報告書
-014648,和寒町,2026-12-31T18:55:31+09:00,未取得,https://www.town.wassamu.hokkaido.jp/school-board/files/2021/12/199d43b2562a7abf455b83be18e92933.pdf,PDFが35ページ超（手動確認）,平成30年度 教育委員会の事務の管理及び執行状況の点検・評価報告書
-014648,和寒町,2026-12-31T18:55:31+09:00,未取得,https://www.town.wassamu.hokkaido.jp/school-board/files/2017/12/h28hyoukahoukoku.pdf,PDFが35ページ超（手動確認）,平成28年度 教育委員会の事務の管理及び執行状況の点検・評価報告書
-014648,和寒町,2026-12-31T18:55:31+09:00,未取得,https://www.town.wassamu.hokkaido.jp/school-board/files/2013/01/82ddb1cff3fdeac9ba4b27214ace52ac.pdf,取得サイズ上限超過,平成27年度 教育委員会の事務の管理及び執行状況の点検・評価報告書
-014681,下川町,2026-12-31T18:55:28+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%80%90%E6%B8%88%E3%80%9102-01-20250916_%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E4%B8%8B%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%EF%BC%88%E4%B8%80%E8%88%AC%E8%A1%8C%E6%94%BF%E4%BA%8B%E5%8B%99-%E7%A4%BE%E4%BC%9A.pdf,探索予算・深さ等,職員採用試験案内(下川町職員(一般行政事務-社会人経験者).pdfをダウンロード
-014681,下川町,2026-12-31T18:55:28+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/02-%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E5%B1%B1%E3%81%B3%E3%81%93%E5%AD%A6%E5%9C%92%EF%BC%89R9.4.1%28%E7%9B%B8%E8%AB%87%E5%8F%AF%29.pdf,探索予算・深さ等,職員採用試験案内(山びこ学園生活支援員).pdf
-014681,下川町,2026-12-31T18:55:28+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%80%90%E6%B8%88%E3%80%9102-%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E3%83%87%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E4%B8%BB%E4%BB%BB%E4%BB%8B%E8%AD%B7%E6%94%AF.pdf,探索予算・深さ等,職員採用試験案内(デイサービスセンター-主任介護支援専門員).pdf
-014681,下川町,2026-12-31T18:55:28+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%80%90%E6%B8%88%E3%80%9102-%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E3%81%82%E3%81%91%E3%81%BC%E3%81%AE%E5%9C%92%E8%81%B7%E5%93%A1-%E6%A9%9F%E8%83%BD%E8%A8%93%E7%B7%B4%E6%8C%87%E5%B0%8E%E5%93%A1%EF%BC%89.pdf,探索予算・深さ等,職員採用試験案内(あけぼの園職員-機能訓練指導員).pdf
-014681,下川町,2026-12-31T18:55:28+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E4%B8%8B%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%EF%BC%88%E9%87%8E%E7%94%9F%E9%B3%A5%E7%8D%A3%E5%B0%82%E9%96%80%E5%93%A1%EF%BC%88%E4%B8%80%E8%88%AC%E8%A1%8C%E6%94%BF.pdf,探索予算・深さ等,職員採用試験案内(下川町職員(野生鳥獣専門員)).pdfをダウンロード
-014702,音威子府村,2026-12-31T18:55:32+09:00,未取得,https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/,"Client error '403 Forbidden' for url 'https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/'
+014303,月形町,2026-12-31T19:37:56+09:00,詳細未確認,https://www.town.tsukigata.hokkaido.jp/uploaded/attachment/5232.pdf,探索予算・深さ等,令和8年第2回教育委員会会議録(令和8年2月19日) [PDFファイル/325KB]
+014303,月形町,2026-12-31T19:37:56+09:00,詳細未確認,https://www.town.tsukigata.hokkaido.jp/uploaded/attachment/5096.pdf,探索予算・深さ等,令和8年第1回教育委員会会議録(令和8年1月22日) [PDFファイル/134KB]
+014303,月形町,2026-12-31T19:37:56+09:00,詳細未確認,https://www.town.tsukigata.hokkaido.jp/page/7385.html,探索予算・深さ等,月形町職員(消防職)募集情報
+014311,浦臼町,2026-12-31T19:37:39+09:00,未取得,https://www.town.urausu.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
+014320,新十津川町,2026-12-31T19:37:56+09:00,未取得,http://www.town.shintotsukawa.lg.jp/reiki/H411920100007/H411920100007.html,HTTPのみのURL（要確認）: http://www.town.shintotsukawa.lg.jp/reiki/H411920100007/H411920100007.html,新十津川町教育委員会傍聴人規則
+014320,新十津川町,2026-12-31T19:37:56+09:00,未取得,https://www.town.shintotsukawa.lg.jp/home.html,Server disconnected without sending a response.,くらし・行政情報はこちら
+014338,妹背牛町,2026-12-31T19:38:04+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/1209.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第10回妹背牛町教育委員会会議録.pdf(417KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/scan-80.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第8回妹背牛町教育委員会会議録.pdf(200KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,未取得,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0828.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,令和8年第7回妹背牛町教育委員会会議録.pdf(207KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,詳細未確認,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0730.pdf,探索予算・深さ等,令和8年第6回妹背牛町教育委員会会議録.pdf(159KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,詳細未確認,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0526.pdf,探索予算・深さ等,令和8年第5回妹背牛町教育委員会会議録.pdf(300KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,詳細未確認,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0527.pdf,探索予算・深さ等,令和8年第4回妹背牛町教育委員会会議録.pdf(200KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,詳細未確認,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/260428.pdf,探索予算・深さ等,令和8年第3回妹背牛町教育委員会会議録.pdf(576KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,詳細未確認,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/260403.pdf,探索予算・深さ等,令和8年第2回妹背牛町教育委員会会議録.pdf(338KB)
+014338,妹背牛町,2026-12-31T19:38:04+09:00,詳細未確認,https://www.town.moseushi.hokkaido.jp/gyousei/oshirase/files/0219.pdf,探索予算・深さ等,令和8年第1回妹背牛町教育委員会会議録.pdf(213KB)
+014541,当麻町,2026-12-31T19:38:15+09:00,未取得,https://www.town.tohma.hokkaido.jp/contact/12,ページ本文が空または動的レンダリング依存,社会教育課
+014567,愛別町,2026-12-31T19:38:34+09:00,未取得,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R810kyouikuiinkaigi.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,第10回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,未取得,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R89kyouikuiinkaigi.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,第9回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R88kyouikuiinkaigi.pdf,探索予算・深さ等,第8回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R87kyouikuiinkaigi.pdf,探索予算・深さ等,第7回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R86kyouikuiinkaigi.pdf,探索予算・深さ等,第6回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R85kyouikuiinkaigi.pdf,探索予算・深さ等,第5回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R84kyouikuiinkaigi.pdf,探索予算・深さ等,第4回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R83kyouikuiinkaigi.pdf,探索予算・深さ等,第3回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R82kyouikuiinkaigi.pdf,探索予算・深さ等,第2回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R8/R81kyouikuiinkaigi.pdf,探索予算・深さ等,第1回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R711kyouikuiinkaigi.pdf,探索予算・深さ等,第11回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R710kyouikuiinkaigi.pdf,探索予算・深さ等,第10回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R79kyouikuiinkaigi.pdf,探索予算・深さ等,第9回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R78kyouikuiinkaigi.pdf,探索予算・深さ等,第8回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R77kyouikuiinkaigi.pdf,探索予算・深さ等,第7回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R76kyouikuiinkaigi.pdf,探索予算・深さ等,第6回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R75kyouikuiinkaigi.pdf,探索予算・深さ等,第5回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R74kyouikuiinkaigi.pdf,探索予算・深さ等,第4回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R73kyouikuiinkaigi.pdf,探索予算・深さ等,第3回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R72kyouikuiinkaigi().pdf,探索予算・深さ等,第2回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R7/R71kyouikuiinkaigi.pdf,探索予算・深さ等,第1回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R614kyouikuiinkaigi.pdf,探索予算・深さ等,第14回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R613kyouikuiinkaigi.pdf,探索予算・深さ等,第13回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R612kyouikuiinkaigi.pdf,探索予算・深さ等,第12回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R611kyouikuiinkaigi.pdf,探索予算・深さ等,第11回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R610kyouikuiinkaigi.pdf,探索予算・深さ等,第10回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R69kyouikuiinkaigi.pdf,探索予算・深さ等,第9回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R68kyouikuiinkaigi.pdf,探索予算・深さ等,第8回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R67kyouikuiinkaigi.pdf,探索予算・深さ等,第7回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R66kyouikuiinkaigi.pdf,探索予算・深さ等,第6回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R65kyouikuiinkaigi.pdf,探索予算・深さ等,第5回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R64kyouikuiinkaigi.pdf,探索予算・深さ等,第4回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R63kyouikuiinkaigi.pdf,探索予算・深さ等,第3回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R62kyouikuiinkaigi.pdf,探索予算・深さ等,第2回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R6/R61kyouikuiinkaigi.pdf,探索予算・深さ等,第1回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R510kyouikuiinkaigi.pdf,探索予算・深さ等,第10回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R59kyouikuiinkaigi.pdf,探索予算・深さ等,第9回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R58kyouikuiinkaigi.pdf,探索予算・深さ等,第8回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R57kyouikuiinkaigi.pdf,探索予算・深さ等,第7回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R56kyouikuiinkaigi.pdf,探索予算・深さ等,第6回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R55kyouikuiinkaigi.pdf,探索予算・深さ等,第5回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R54kyouikuiinkaigi.pdf,探索予算・深さ等,第4回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R53kyouikuiinkaigi.pdf,探索予算・深さ等,第3回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R52kyouikuiinkaigi.pdf,探索予算・深さ等,第2回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R5/R51kyouikuiinkaigi.pdf,探索予算・深さ等,第1回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R412kyouikuiinkaigi.pdf,探索予算・深さ等,第12回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R411kyouikuiinkaigi.pdf,探索予算・深さ等,第11回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R410kyouikuiinkaigi.pdf,探索予算・深さ等,第10回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R49kyouikuiinkaigi.pdf,探索予算・深さ等,第9回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R48kyouikuiinkaigi.pdf,探索予算・深さ等,第8回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R47kyouikuiinkaigi.pdf,探索予算・深さ等,第7回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R46kyouikuiinkaigi.pdf,探索予算・深さ等,第6回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R45kyouikuiinkaigi.pdf,探索予算・深さ等,第5回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R44kyouikuiinkaigi.pdf,探索予算・深さ等,第4回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R43kyouikuiinkaigi.pdf,探索予算・深さ等,第3回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R42kyouikuiinkaigi.pdf,探索予算・深さ等,第2回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0R4/R41kyouikuiinkaigi.pdf,探索予算・深さ等,第1回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R312kyouikuiinkaigi.pdf,探索予算・深さ等,第12回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R311kyouikuiinkaigi.pdf,探索予算・深さ等,第11回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R310kyouikuiinkaigi(1).pdf,探索予算・深さ等,第10回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R39kyouikuiinkaigi(1).pdf,探索予算・深さ等,第9回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R38kyouikuiinkaigi.pdf,探索予算・深さ等,第8回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R37kyouikuiinkaigi.pdf,探索予算・深さ等,第7回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R36kyouikuiinkaigi.pdf,探索予算・深さ等,第6回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R35kyouikuiinkaigi.pdf,探索予算・深さ等,第5回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R34kyouikuiinkaigi.pdf,探索予算・深さ等,第4回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R33kyouikuiinkaigi.pdf,探索予算・深さ等,第3回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R32kyouikuiinkaigi.pdf,探索予算・深さ等,第2回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kyoiku/pdf/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E8%AD%B0/R31kyouikuiinkaigi(1).pdf,探索予算・深さ等,第1回教育委員会議
+014567,愛別町,2026-12-31T19:38:34+09:00,詳細未確認,https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/soumu/pdf/%E8%AA%AC%E6%98%8E%E4%BC%9A%E6%A1%88%E5%86%85%EF%BC%88%E9%81%93%E7%94%BA%E6%9D%91%E4%BC%9A%EF%BC%A8%EF%BC%B0%EF%BC%89%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6.pdf,探索予算・深さ等,試験説明会概要チラシ
+014575,上川町,2026-12-31T19:38:25+09:00,未取得,https://www.town.hokkaido-kamikawa.lg.jp/,The read operation timed out,公式トップ
+014583,東川町,2026-12-31T19:38:27+09:00,未取得,https://higashikawa-town.jp/storage/files/files/%E3%80%90PC%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E6%9D%B1%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%E5%8B%9F%E9%9B%86%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,東川町職員採用パンフレット
+014591,美瑛町,2026-12-31T19:39:04+09:00,未取得,https://town.biei.hokkaido.jp/life/municipa-housing/news/,ページ本文が空または動的レンダリング依存,お知らせ
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h30_tenkenhyoka.pdf,探索予算・深さ等,平成30年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h29_tenkenhyoka.pdf,探索予算・深さ等,平成29年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h28_tenkenhyoka.pdf,探索予算・深さ等,平成28年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h27_tenkenhyoka.pdf,探索予算・深さ等,平成27年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h26_tenkenhyoka.pdf,探索予算・深さ等,平成26年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h25_tenkenhyoka.pdf,探索予算・深さ等,平成25年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h24_tenkenhyoka.pdf,探索予算・深さ等,平成24年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h23_tenkenhyoka.pdf,探索予算・深さ等,平成23年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h22_tenkenhyoka.pdf,探索予算・深さ等,平成22年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0910gakyo/h21_tenkenhyoka.pdf,探索予算・深さ等,平成21年度 上富良野町教育委員会点検・評価報告書
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0920shakyo/riyou/yoyaku/2026.12.21.pdf,探索予算・深さ等,「社会教育総合センターの予約状況(12月21日更新分)」について掲載しました。
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0920shakyo/riyou/yoyaku/2026.12.07.pdf,探索予算・深さ等,「社会教育総合センターの予約状況(12月7日更新分)」について掲載しました。
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/09kyosin/0920shakyo/riyou/yoyaku/2026.11.16.pdf,探索予算・深さ等,「社会教育総合センターの予約状況(11月16日更新分)」について掲載しました。
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/tekiseika_6.pdf,探索予算・深さ等,第6次職員適正化計画
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/tekiseika_7.pdf,探索予算・深さ等,第7次職員適正化計画
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/tokuteijigyounushi_2020_4_1.pdf,探索予算・深さ等,特定事業主行動計画書(次世代育成・女性活躍)
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/jinzaiikuseihoushin3.pdf,探索予算・深さ等,人材育成基本方針
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/syogaisabetsukaisyo.pdf,探索予算・深さ等,障がい差別解消の推進に関する対応要領
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/rinri.pdf,探索予算・深さ等,職員倫理規程
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/gino_minaosi.pdf,探索予算・深さ等,技能労務職の給与等の見直し方針
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/26-04-01soshikizu2.pdf,探索予算・深さ等,令和8年4月1日現在
+014605,上富良野町,2026-12-31T19:38:53+09:00,詳細未確認,https://www.town.kamifurano.hokkaido.jp/index.php?id=2636,探索予算・深さ等,「UIJターン新規就業支援事業」マッチングサイト登録法人募集
+014621,南富良野町,2026-12-31T19:38:40+09:00,未取得,https://www.town.minamifurano.hokkaido.jp/kurashi-info/%e7%94%9f%e6%b6%af%e5%ad%a6%e7%bf%92-2/,Server disconnected without sending a response.,教育
+014621,南富良野町,2026-12-31T19:38:40+09:00,未取得,https://www.town.minamifurano.hokkaido.jp/?p=4137,Server disconnected without sending a response.,生涯学習
+014621,南富良野町,2026-12-31T19:38:40+09:00,未取得,https://www.town.minamifurano.hokkaido.jp/%e5%8d%97%e5%af%8c%e8%89%af%e9%87%8e%e7%94%ba%e7%a4%be%e4%bc%9a%e6%95%99%e8%82%b2%e4%b8%ad%e6%9c%9f%e8%a8%88%e7%94%bb-2/,Server disconnected without sending a response.,南富良野町社会教育中期計画
+014630,占冠村,2026-12-31T19:39:01+09:00,未取得,https://www.vill.shimukappu.lg.jp/shimukappu/section/kyouiku/nmudtq000002wvv5-att/nmudtq000002wvyn.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,北海道占冠村第7次社会教育中期計画 (PDF:6.97MB)
+014630,占冠村,2026-12-31T19:39:01+09:00,未取得,https://www.vill.shimukappu.lg.jp/shimukappu/section/kyouiku/p4ictp0000007fs5-att/p4ictp0000007fuq.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,北海道占冠村第8次社会教育中期計画 (PDF:4.93MB)
+014630,占冠村,2026-12-31T19:39:01+09:00,未取得,https://www.vill.shimukappu.lg.jp/shimukappu/section/soumu/lka6ns00000010gz-att/lka6ns00000010qy.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,試験説明会 (PDF:233KB)
+014648,和寒町,2026-12-31T19:39:12+09:00,未取得,https://www.town.wassamu.hokkaido.jp/school-board/files/2013/01/82ddb1cff3fdeac9ba4b27214ace52ac.pdf,取得サイズ上限超過,平成27年度 教育委員会の事務の管理及び執行状況の点検・評価報告書
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/2025/12/post-615.html,探索予算・深さ等,令和8年度 下川町職員 採用一次試験(テストセンター方式)を実施します
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%80%90%E6%B8%88%E3%80%9102-01-20250916_%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E4%B8%8B%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%EF%BC%88%E4%B8%80%E8%88%AC%E8%A1%8C%E6%94%BF%E4%BA%8B%E5%8B%99-%E7%A4%BE%E4%BC%9A.pdf,探索予算・深さ等,職員採用試験案内(下川町職員(一般行政事務-社会人経験者).pdfをダウンロード
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/02-%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E5%B1%B1%E3%81%B3%E3%81%93%E5%AD%A6%E5%9C%92%EF%BC%89R9.4.1%28%E7%9B%B8%E8%AB%87%E5%8F%AF%29.pdf,探索予算・深さ等,職員採用試験案内(山びこ学園生活支援員).pdf
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%80%90%E6%B8%88%E3%80%9102-%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E3%83%87%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E4%B8%BB%E4%BB%BB%E4%BB%8B%E8%AD%B7%E6%94%AF.pdf,探索予算・深さ等,職員採用試験案内(デイサービスセンター-主任介護支援専門員).pdf
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%80%90%E6%B8%88%E3%80%9102-%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E3%81%82%E3%81%91%E3%81%BC%E3%81%AE%E5%9C%92%E8%81%B7%E5%93%A1-%E6%A9%9F%E8%83%BD%E8%A8%93%E7%B7%B4%E6%8C%87%E5%B0%8E%E5%93%A1%EF%BC%89.pdf,探索予算・深さ等,職員採用試験案内(あけぼの園職員-機能訓練指導員).pdf
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%EF%BC%88%E4%B8%8B%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%EF%BC%88%E9%87%8E%E7%94%9F%E9%B3%A5%E7%8D%A3%E5%B0%82%E9%96%80%E5%93%A1%EF%BC%88%E4%B8%80%E8%88%AC%E8%A1%8C%E6%94%BF.pdf,探索予算・深さ等,職員採用試験案内(下川町職員(野生鳥獣専門員)).pdfをダウンロード
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E9%96%8B%E9%A4%A8.pdf,探索予算・深さ等,03 下川町教育委員会各種施設の年末年始休館日末年始の開館
+014681,下川町,2026-12-31T19:39:15+09:00,詳細未確認,https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%81%AF%E3%81%9F%E3%81%A1%E3%82%92%E7%A5%9D%E3%81%86%E3%81%A4%E3%81%A9%E3%81%84%E5%8B%9F%E9%9B%86.pdf,探索予算・深さ等,07令和9年「はたちを祝うつどい」参加者募集のお知らせ
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/nuv41p000000l8sc.pdf,探索予算・深さ等,令和8年第1回臨時教育委員会会議(令和8年1月9日開催) (PDF:99.5KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000d3dr.pdf,探索予算・深さ等,平成31年第1回定例教育委員会会議(平成31年1月22日開催) (PDF:260KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000d3v5.pdf,探索予算・深さ等,平成31年第2回定例教育委員会会議(平成31年2月15日開催) (PDF:288KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000dq3y.pdf,探索予算・深さ等,平成31年第1回臨時教育委員会会議(平成31年2月19日開催) (PDF:254KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000e7md.pdf,探索予算・深さ等,平成31年第2回臨時教育委員会会議(平成31年2月22日開催) (PDF:107KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000dpeo.pdf,探索予算・深さ等,平成31年第3回定例教育委員会会議(平成31年3月27日開催) (PDF:267KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000dqr3.pdf,探索予算・深さ等,平成31年第4回定例教育委員会会議(平成31年4月24日開催) (PDF:272KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000dqvx.pdf,探索予算・深さ等,令和元年第5回定例教育委員会会議(令和元年5月22日開催) (PDF:216KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000dqx7.pdf,探索予算・深さ等,令和元年第6回定例教育委員会会議(令和元年6月26日開催) (PDF:229KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000dqxz.pdf,探索予算・深さ等,令和元年第7回定例教育委員会会議(令和元年7月25日開催) (PDF:310KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000du2m.pdf,探索予算・深さ等,令和元年第8回定例教育委員会会議(令和元年8月21日開催) (PDF:307KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000e6fd.pdf,探索予算・深さ等,令和元年第9回定例教育委員会会議(令和元年9月24日開催) (PDF:265KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000e6xu.pdf,探索予算・深さ等,令和元年第3回臨時教育委員会会議(令和元年9月30日開催) (PDF:110KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000e72a.pdf,探索予算・深さ等,令和元年第4回臨時教育委員会会議(令和元年10月1日開催) (PDF:266KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000ecnt.pdf,探索予算・深さ等,令和元年第10回定例教育委員会会議(令和元年10月23日開催) (PDF:341KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000erc6.pdf,探索予算・深さ等,令和元年第11回定例教育委員会会議(令和元年11月26日開催) (PDF:257KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000ercx.pdf,探索予算・深さ等,令和元年第12回定例教育委員会会議(令和元年12月26日開催) (PDF:399KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw6w.pdf,探索予算・深さ等,平成30年第1回定例教育委員会会議(平成30年1月22日開催) (PDF:256KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw8o.pdf,探索予算・深さ等,平成30年第1回臨時教育委員会会議(平成30年1月26日開催) (PDF:113KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw7c.pdf,探索予算・深さ等,平成30年第2回定例教育委員会会議(平成30年2月26日開催) (PDF:288KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw7s.pdf,探索予算・深さ等,平成30年第3回定例教育委員会会議(平成30年3月28日開催) (PDF:233KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw88.pdf,探索予算・深さ等,平成30年第4回定例教育委員会会議(平成30年4月23日開催) (PDF:242KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwb8.pdf,探索予算・深さ等,平成30年第5回定例教育委員会会議(平成30年5月14日開催) (PDF:196KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwbo.pdf,探索予算・深さ等,平成30年第2回臨時教育委員会会議(平成30年6月5日開催) (PDF:114KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwc4.pdf,探索予算・深さ等,平成30年第3回臨時教育委員会会議(平成30年6月12日開催) (PDF:114KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwck.pdf,探索予算・深さ等,平成30年第6回定例教育委員会会議(平成30年6月25日開催) (PDF:197KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwd0.pdf,探索予算・深さ等,平成30年第7回定例教育委員会会議(平成30年7月19日開催) (PDF:198KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwdg.pdf,探索予算・深さ等,平成30年第8回定例教育委員会会議(平成30年8月23日開催) (PDF:304KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwdw.pdf,探索予算・深さ等,平成30年第4回臨時教育委員会会議(平成30年8月31日開催) (PDF:115KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bwec.pdf,探索予算・深さ等,平成30年第9回定例教育委員会会議(平成30年9月25日開催) (PDF:229KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009mk5.pdf,探索予算・深さ等,平成29年第1回定例教育委員会会議(平成29年1月30日開催) (PDF:238KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009mkl.pdf,探索予算・深さ等,平成29年第2回定例教育委員会会議(平成29年2月21日開催) (PDF:229KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009ml1.pdf,探索予算・深さ等,平成29年第3回定例教育委員会会議(平成29年3月28日開催) (PDF:286KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009mlh.pdf,探索予算・深さ等,平成29年第4回定例教育委員会会議(平成29年4月18日開催) (PDF:276KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009mlx.pdf,探索予算・深さ等,平成29年第5回定例教育委員会会議(平成29年5月16日開催) (PDF:308KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009mmd.pdf,探索予算・深さ等,平成29年第6回定例教育委員会会議(平成29年6月21日開催) (PDF:217KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009mmt.pdf,探索予算・深さ等,平成29年第7回定例教育委員会会議(平成29年7月20日開催) (PDF:186KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009zt3.pdf,探索予算・深さ等,平成29年第8回定例教育委員会会議(平成29年8月23日開催) (PDF:81.6KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009ztj.pdf,探索予算・深さ等,平成29年第9回定例教育委員会会議(平成29年9月19日開催) (PDF:304KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009ztz.pdf,探索予算・深さ等,平成29年第1回臨時教育委員会会議(平成29年9月27日開催) (PDF:197KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009zuf.pdf,探索予算・深さ等,平成29年第2回臨時教育委員会会議(平成29年10月2日開催) (PDF:191KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000003sss.pdf,探索予算・深さ等,平成28年第1回定例教育委員会会議(平成28年1月25日開催) (PDF:221KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006vm5.pdf,探索予算・深さ等,平成28年第2回定例教育委員会会議(平成28年2月24日開催) (PDF:209KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000007k6c.pdf,探索予算・深さ等,平成28年第3回定例教育委員会会議(平成28年3月24日開催) (PDF:257KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000007k6u.pdf,探索予算・深さ等,平成28年第4回定例教育委員会会議(平成28年4月19日開催) (PDF:208KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000007k7c.pdf,探索予算・深さ等,平成28年第5回定例教育委員会会議(平成28年5月17日開催) (PDF:217KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000007k7u.pdf,探索予算・深さ等,平成28年第6回定例教育委員会会議(平成28年6月22日開催) (PDF:215KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000007n3f.pdf,探索予算・深さ等,平成28年第7回定例教育委員会会議(平成28年7月21日開催) (PDF:238KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000007v78.pdf,探索予算・深さ等,平成28年第8回定例教育委員会会議(平成28年8月23日開催) (PDF:285KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000007v7q.pdf,探索予算・深さ等,平成28年第1回臨時教育委員会会議(平成28年9月2日開催) (PDF:112KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp600000089er.pdf,探索予算・深さ等,平成28年第9回定例教育委員会会議(平成28年9月23日開催) (PDF:221KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp600000041oo.pdf,探索予算・深さ等,平成27年第1回定例教育委員会会議(平成27年1月28日開催) (PDF:67.3KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp600000041p4.pdf,探索予算・深さ等,平成27年第1回臨時教育委員会会議(平成27年2月18日開催) (PDF:91.2KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000005dk8.pdf,探索予算・深さ等,平成27年第2回定例教育委員会会議(平成27年2月24日開催) (PDF:69.0KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000005dl6.pdf,探索予算・深さ等,平成27年第2回臨時教育委員会会議(平成27年3月4日開催) (PDF:52.3KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000005r7z.pdf,探索予算・深さ等,平成27年第3回定例教育委員会会議(平成27年3月27日開催) (PDF:107KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000005rfk.pdf,探索予算・深さ等,平成27年第4回定例教育委員会会議(平成27年4月28日開催) (PDF:228KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000005v5b.pdf,探索予算・深さ等,平成27年第5回定例教育委員会会議(平成27年5月27日開催) (PDF:236KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006481.pdf,探索予算・深さ等,平成27年第6回定例教育委員会会議(平成27年6月24日開催) (PDF:188KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000647l.pdf,探索予算・深さ等,平成27年第7回定例教育委員会会議(平成27年7月29日開催) (PDF:206KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006a3o.pdf,探索予算・深さ等,平成27年第8回定例教育委員会会議(平成27年8月26日開催) (PDF:236KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006ayo.pdf,探索予算・深さ等,平成27年第9回定例教育委員会会議(平成27年9月30日開催) (PDF:232KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006az4.pdf,探索予算・深さ等,平成27年第3回臨時教育委員会会議(平成27年10月1日開催) (PDF:179KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000bx85.pdf,探索予算・深さ等,平成30年第10回定例教育委員会会議(平成30年10月24日開催) (PDF:262KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000d2yc.pdf,探索予算・深さ等,平成30年第11回定例教育委員会会議(平成30年11月19日開催) (PDF:203KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000d39j.pdf,探索予算・深さ等,平成30年第12回定例教育委員会会議(平成30年12月26日開催) (PDF:299KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw56.pdf,探索予算・深さ等,平成29年第10回定例教育委員会会議(平成29年10月25日開催) (PDF:277KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw5m.pdf,探索予算・深さ等,平成29年第11回定例教育委員会会議(平成29年11月27日開催) (PDF:228KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp6000000aw62.pdf,探索予算・深さ等,平成29年第12回定例教育委員会会議(平成29年12月27日開催) (PDF:276KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp600000089f7.pdf,探索予算・深さ等,平成28年第10回定例教育委員会会議(平成28年10月19日開催) (PDF:248KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp600000089fn.pdf,探索予算・深さ等,平成28年第11回定例教育委員会会議(平成28年11月28日開催) (PDF:204KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000009mj9.pdf,探索予算・深さ等,平成28年第12回定例教育委員会会議(平成28年12月28日開催) (PDF:286KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006i4g.pdf,探索予算・深さ等,平成27年第10回定例教育委員会会議(平成27年10月16日開催) (PDF:218KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006i4w.pdf,探索予算・深さ等,平成27年第11回定例教育委員会会議(平成27年11月19日開催) (PDF:221KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000003fd9-att/i63vp60000006p88.pdf,探索予算・深さ等,平成27年第12回定例教育委員会会議(平成27年12月22日開催) (PDF:230KB)
+014699,美深町,2026-12-31T19:39:19+09:00,詳細未確認,https://www.town.bifuka.hokkaido.jp/cms/section/soumu/nuv41p000000n7sz-att/nuv41p000000n81d.pdf,探索予算・深さ等,受験者注意事項 (PDF:171KB)
+014702,音威子府村,2026-12-31T19:39:18+09:00,未取得,https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/,"Client error '403 Forbidden' for url 'https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",職員採用
-014818,増毛町,2026-12-31T18:55:35+09:00,未取得,https://www.town.mashike.hokkaido.jp/documents/m_files/1653367662.pdf,PDFが35ページ超（手動確認）,第九次増毛町社会教育中期計画
-014826,小平町,2026-12-31T18:55:33+09:00,未取得,http://www.town.obira.hokkaido.jp/hotnews/group/65.html,HTTPのみのURL（要確認）: http://www.town.obira.hokkaido.jp/hotnews/group/65.html,社会教育課
-014826,小平町,2026-12-31T18:55:33+09:00,未取得,http://www.town.obira.hokkaido.jp/hotnews/group/66.html,HTTPのみのURL（要確認）: http://www.town.obira.hokkaido.jp/hotnews/group/66.html,社会教育係
-014834,苫前町,2026-12-31T18:55:31+09:00,未取得,https://www.town.tomamae.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-014842,羽幌町,2026-12-31T18:55:32+09:00,未取得,https://www.town.haboro.lg.jp/,HTTPのみのURL（要確認）: http://www.town.haboro.lg.jp/etc/404.html,公式トップ
-014851,初山別村,2026-12-31T18:55:56+09:00,未取得,https://www.vill.shosanbetsu.lg.jp/files/00000900/00000965/20260728123910.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,北留萌消防組合初山別支署職員(社会人経験者)を募集
-014869,遠別町,2026-12-31T18:55:46+09:00,未取得,https://www.town.embetsu.hokkaido.jp/c90/c9090/,ページ本文が空または動的レンダリング依存,新着一覧
-014869,遠別町,2026-12-31T18:55:46+09:00,未取得,http://www.town.embetsu.hokkaido.jp/docs/4189.html,HTTPのみのURL（要確認）: http://www.town.embetsu.hokkaido.jp/docs/4189.html,4.北留萌消防組合職員【遠別町消防職員】の募集について
-015113,猿払村,2026-12-31T18:55:52+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/rss.rdf,Server disconnected without sending a response.,新着情報のRSS
-015113,猿払村,2026-12-31T18:55:52+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/sitemap/,Server disconnected without sending a response.,サイトマップ
-015113,猿払村,2026-12-31T18:55:52+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/files/00005000/00005050/20261030125246.pdf,Server disconnected without sending a response.,【募集要領】
-015113,猿払村,2026-12-31T18:55:52+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/category/3.html,Server disconnected without sending a response.,教育・子育て 子育て支援や教育などに関する情報をご案内します
-015121,浜頓別町,2026-12-31T19:33:36+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-015121,浜頓別町,2026-12-31T19:33:36+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
-015121,浜頓別町,2026-12-31T19:33:36+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/1_Advanced_ExamGuide.pdf,探索予算・深さ等,・令和9年度採用宗谷管内町村職員採用資格試験案内_上級
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/3_Advanced_ApplicasionProcedure.pdf,探索予算・深さ等,・採用試験申込方法(上級)
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/1_elementary_ExamGuide.pdf,探索予算・深さ等,・令和9年度採用宗谷管内町村職員採用資格試験案内<初級・消防>
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/3_elementary_ApplicasionProcedure.pdf,探索予算・深さ等,・採用試験申し込み方法<消防・初級>
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/51767/,探索予算・深さ等,中頓別町職員採用について
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/b3cc705b216091f107c025f5da3b1225.pdf,探索予算・深さ等,令和8年度採用(司書)
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/99eecc5a67599f30d81e6fbb31ac2eaf.pdf,探索予算・深さ等,令和8年度採用【二次募集】宗谷管内町村職員採用資格試験_案内(上級)
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/65d0ac1491ed9604e5657f09818e7303.pdf,探索予算・深さ等,令和8年度採用【二次募集】宗谷管内町村職員採用資格試験_案内(初級)
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/94c5bd809657738cec7b70d20b08cbaa.pdf,探索予算・深さ等,令和8年度採用【二次募集】宗谷管内町村職員採用資格試験 申込方法(上級・初級共通)
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/50165988814b6ef278af8d11c8e4aed0.pdf,探索予算・深さ等,令和8年度採用宗谷管内町村職員採用資格試験案内
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/b38008fa4834da38fde9bd45dcfc1b8d-3.pdf,探索予算・深さ等,採用試験申込方法(初級・消防)
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/39513b1924b3a5d45b03318c39f3555f.pdf,探索予算・深さ等,令和8年度採用宗谷管内町村職員採用資格試験案内_上級
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/bf06bb09847e76c205c8c49bc1a33049.pdf,探索予算・深さ等,採用試験申込方法(上級)
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/2611a43f38115fe43c01f629cbe53b53.pdf,探索予算・深さ等,令和9年度採用 中頓別町職員<助産師>採用試験(社会人試験)募集要領
-015130,中頓別町,2026-12-31T18:56:11+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/58931/,探索予算・深さ等,長寿園募集ページ
-015148,枝幸町,2026-12-31T18:56:05+09:00,未取得,https://www.esashi.jp/education/announce/r7_saitakukekka.html,"Client error '404 Not Found' for url 'https://www.esashi.jp/education/announce/r7_saitakukekka.html'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",【教育委員会】令和9年度に使用する教科用図書の採択結果等の公表について
-015172,礼文町,2026-12-31T19:34:55+09:00,未取得,http://www.town.rebun.hokkaido.jp/kyoiku/,HTTPのみのURL（要確認）: http://www.town.rebun.hokkaido.jp/kyoiku/,教育委員会
-015172,礼文町,2026-12-31T19:34:55+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003000/00003088/20260604111915.pdf,探索予算・深さ等,令和9年度礼文町建設技術者就業支援金募集要領
-015181,利尻町,2026-12-31T18:56:06+09:00,未取得,https://www.town.rishiri.hokkaido.jp/,The read operation timed out,公式トップ
-015181,利尻町,2026-12-31T18:56:06+09:00,未取得,https://rishiri-town.jp/announcement-category/recruit/,ページ本文が空または動的レンダリング依存,採用
-015199,利尻富士町,2026-12-31T18:55:57+09:00,未取得,https://www.town.rishirifuji.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
-015431,美幌町,2026-12-31T18:56:29+09:00,未取得,https://www.town.bihoro.hokkaido.jp/uploaded/attachment/13216.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,R9病院事務職(診療情報管理士)募集要領 [PDFファイル/2.44MB]
-015431,美幌町,2026-12-31T18:56:29+09:00,未取得,https://www.town.bihoro.hokkaido.jp/uploaded/attachment/6906.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,案内図 [PDFファイル/499KB]
-015431,美幌町,2026-12-31T18:56:29+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4.html,探索予算・深さ等,各種ご案内
-015431,美幌町,2026-12-31T18:56:29+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-8.html,探索予算・深さ等,病院案内
-015431,美幌町,2026-12-31T18:56:29+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-9.html,探索予算・深さ等,受診案内
-015431,美幌町,2026-12-31T18:56:29+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-34.html,探索予算・深さ等,健診・予防接種案内
-015431,美幌町,2026-12-31T18:56:29+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-35.html,探索予算・深さ等,外来診療科案内
-015431,美幌町,2026-12-31T18:56:29+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list6-84.html,探索予算・深さ等,入院のご案内
-015431,美幌町,2026-12-31T18:56:29+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/life/sub/2/,探索予算・深さ等,募集
-015458,斜里町,2026-12-31T18:56:18+09:00,未取得,https://www.town.shari.hokkaido.jp/choseijoho/shokuinsaiyo/seishokuinsaiyou/index.html,ページ本文が空または動的レンダリング依存,正規職員採用情報
-015466,清里町,2026-12-31T18:56:28+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090348.pdf,robots.txtで対象外,令和8年度採用清里町職員(障がい者枠)採用試験実施要項 [PDF|157.2KB]
-015466,清里町,2026-12-31T18:56:28+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090435.pdf,robots.txtで対象外,令和8年度採用清里町職員(障がい者枠)採用試験実施要項 [PDF|157.2KB]
-015466,清里町,2026-12-31T18:56:28+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090040.pdf,robots.txtで対象外,令和8年度採用清里町職員(水道事務職)採用試験実施要項 [PDF|165.5KB]
-015466,清里町,2026-12-31T18:56:28+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090155.pdf,robots.txtで対象外,令和8年度採用清里町職員(水道事務職)採用試験実施要項 [PDF|165.5KB]
-015466,清里町,2026-12-31T18:56:28+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085232.pdf,robots.txtで対象外,令和8年度採用清里町職員(社会福祉士)採用試験実施要項 [PDF|176.1KB]
-015466,清里町,2026-12-31T18:56:28+09:00,詳細未確認,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085343.pdf,探索予算・深さ等,令和8年度採用清里町職員(社会福祉士)採用試験実施要項 [PDF|176.1KB]
-015474,小清水町,2026-12-31T18:56:44+09:00,未取得,https://www.town.koshimizu.hokkaido.jp/education/rss.html,RSS/XML・対象外文書（募集本文ではない）,新着情報のRSS
-015504,置戸町,2026-12-31T18:56:37+09:00,未取得,https://www.town.oketo.hokkaido.jp/chosei/saiyou/katuyamasyujibosyuu/,リダイレクト過多,勝山公民館主事を募集します
-015521,佐呂間町,2026-12-31T18:56:48+09:00,詳細未確認,https://www.town.saroma.hokkaido.jp/kakuka/soumuka/oshirase/files/osirase.pdf,探索予算・深さ等,試験案内及び試験申込のお知らせ
-015555,遠軽町,2026-12-31T18:56:52+09:00,未取得,https://engaru.jp/common/img/content/content_20200909_100851.pdf,PDFが35ページ超（手動確認）,遠軽町社会教育施設長寿命化計画(PDFファイル9.22MB)
-015555,遠軽町,2026-12-31T18:56:52+09:00,未取得,https://engaru.jp/common/img/content/content_20220708_141520.pdf,PDFが35ページ超（手動確認）,第4次遠軽町社会教育中期計画(PDFファイル6.3MB)
-015555,遠軽町,2026-12-31T18:56:52+09:00,詳細未確認,https://engaru.jp/common/img/content/content_20211125_164523.pdf,探索予算・深さ等,遠軽町ふるさと納税寄附金返礼品等募集要領(PDFファイル:191KB)
-015601,滝上町,2026-12-31T18:56:55+09:00,未取得,https://www.town.takinoue.hokkaido.jp/chosei/oshirase/,ページ本文が空または動的レンダリング依存,町からのお知らせ
-015601,滝上町,2026-12-31T18:56:55+09:00,未取得,https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/social/,ページ本文が空または動的レンダリング依存,社会教育
-015610,興部町,2026-12-31T18:57:00+09:00,未取得,https://www.town.okoppe.lg.jp/cms/section/education/shakai/lgdqf50000003mth-att/lgdqf50000003myi.pdf,PDFが35ページ超（手動確認）,第10次社会教育中期計画 (PDF:1.13MB)
-015628,西興部村,2026-12-31T18:57:01+09:00,未取得,https://www.vill.nishiokoppe.lg.jp/recruit/feeuub0000000ixk-att/feeuub0000000iyb.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,PDFファイル求人情報記入要項(PDF:1.87MB)
-015628,西興部村,2026-12-31T18:57:01+09:00,詳細未確認,https://www.vill.nishiokoppe.lg.jp/recruit/feeuub0000000jgz.html,探索予算・深さ等,2026年4月3日 軽費老人ホーム「ケアハウスせせらぎ」入居者募集
-015717,豊浦町,2026-12-31T18:57:18+09:00,未取得,https://www.town.toyoura.hokkaido.jp/hotnews/category/133.html,Server disconnected without sending a response.,社会教育
-015717,豊浦町,2026-12-31T18:57:18+09:00,未取得,https://www.town.toyoura.hokkaido.jp/hotnews/category/304.html,Server disconnected without sending a response.,豊浦町教育委員会
-015717,豊浦町,2026-12-31T18:57:18+09:00,未取得,https://www.town.toyoura.hokkaido.jp/hotnews/detail/00000766.html,Server disconnected without sending a response.,教育委員会の点検・評価
-015717,豊浦町,2026-12-31T18:57:18+09:00,未取得,https://www.town.toyoura.hokkaido.jp/hotnews/detail/00006317.html,Server disconnected without sending a response.,豊浦町国民健康保険病院職員の募集について
-015717,豊浦町,2026-12-31T18:57:18+09:00,未取得,https://www.town.toyoura.hokkaido.jp/hotnews/files/00004200/00004263/20260715105347.pdf,Server disconnected without sending a response.,受験資格一覧
-015717,豊浦町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/detail/00007089.html,探索予算・深さ等,西いぶり定住自立圏共生ビジョン懇談会委員の募集について
-015717,豊浦町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/detail/00007035.html,探索予算・深さ等,豊浦町国民健康保険病院職員【看護補助者】の募集について
-015717,豊浦町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/detail/00005669.html,探索予算・深さ等,豊浦町交通安全婦人指導員・交通安全指導員を募集します
-015750,壮瞥町,2026-12-31T18:57:14+09:00,未取得,https://www.town.sobetsu.lg.jp/shinchaku/2026/11/post-804.html,"Client error '404 Not Found' for url 'https://www.town.sobetsu.lg.jp/shinchaku/2026/11/post-804.html'
+014826,小平町,2026-12-31T19:39:20+09:00,未取得,http://www.town.obira.hokkaido.jp/hotnews/group/65.html,HTTPのみのURL（要確認）: http://www.town.obira.hokkaido.jp/hotnews/group/65.html,社会教育課
+014826,小平町,2026-12-31T19:39:20+09:00,未取得,http://www.town.obira.hokkaido.jp/hotnews/group/66.html,HTTPのみのURL（要確認）: http://www.town.obira.hokkaido.jp/hotnews/group/66.html,社会教育係
+014834,苫前町,2026-12-31T19:39:19+09:00,未取得,https://www.town.tomamae.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+014842,羽幌町,2026-12-31T19:39:20+09:00,未取得,https://www.town.haboro.lg.jp/,HTTPのみのURL（要確認）: http://www.town.haboro.lg.jp/etc/404.html,公式トップ
+014851,初山別村,2026-12-31T19:39:40+09:00,未取得,https://www.vill.shosanbetsu.lg.jp/files/00000900/00000965/20260728123910.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,北留萌消防組合初山別支署職員(社会人経験者)を募集
+014869,遠別町,2026-12-31T19:39:33+09:00,未取得,https://www.town.embetsu.hokkaido.jp/c90/c9090/,ページ本文が空または動的レンダリング依存,新着一覧
+014869,遠別町,2026-12-31T19:39:33+09:00,未取得,http://www.town.embetsu.hokkaido.jp/docs/4189.html,HTTPのみのURL（要確認）: http://www.town.embetsu.hokkaido.jp/docs/4189.html,4.北留萌消防組合職員【遠別町消防職員】の募集について
+015113,猿払村,2026-12-31T19:39:47+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/rss.rdf,RSS/XML・対象外文書（募集本文ではない）,新着情報のRSS
+015113,猿払村,2026-12-31T19:39:47+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/category/4.html,Server disconnected without sending a response.,観光情報 見所や食べ物、特産品など観光に関する情報をご案内します
+015121,浜頓別町,2026-12-31T19:39:26+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+015121,浜頓別町,2026-12-31T19:39:26+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
+015121,浜頓別町,2026-12-31T19:39:26+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/38951/,探索予算・深さ等,令和8年度宗谷管内町村職員採用試験(上級)の案内について
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/51767/,探索予算・深さ等,中頓別町職員採用について
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/2611a43f38115fe43c01f629cbe53b53.pdf,探索予算・深さ等,令和9年度採用 中頓別町職員<助産師>採用試験(社会人試験)募集要領
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/1_Advanced_ExamGuide.pdf,探索予算・深さ等,・令和9年度採用宗谷管内町村職員採用資格試験案内_上級
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/3_Advanced_ApplicasionProcedure.pdf,探索予算・深さ等,・採用試験申込方法(上級)
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/1_elementary_ExamGuide.pdf,探索予算・深さ等,・令和9年度採用宗谷管内町村職員採用資格試験案内<初級・消防>
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/3_elementary_ApplicasionProcedure.pdf,探索予算・深さ等,・採用試験申し込み方法<消防・初級>
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/b3cc705b216091f107c025f5da3b1225.pdf,探索予算・深さ等,令和8年度採用(司書)
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/99eecc5a67599f30d81e6fbb31ac2eaf.pdf,探索予算・深さ等,令和8年度採用【二次募集】宗谷管内町村職員採用資格試験_案内(上級)
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/65d0ac1491ed9604e5657f09818e7303.pdf,探索予算・深さ等,令和8年度採用【二次募集】宗谷管内町村職員採用資格試験_案内(初級)
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/94c5bd809657738cec7b70d20b08cbaa.pdf,探索予算・深さ等,令和8年度採用【二次募集】宗谷管内町村職員採用資格試験 申込方法(上級・初級共通)
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/50165988814b6ef278af8d11c8e4aed0.pdf,探索予算・深さ等,令和8年度採用宗谷管内町村職員採用資格試験案内
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/b38008fa4834da38fde9bd45dcfc1b8d-3.pdf,探索予算・深さ等,採用試験申込方法(初級・消防)
+015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/58931/,探索予算・深さ等,長寿園募集ページ
+015172,礼文町,2026-12-31T19:39:51+09:00,未取得,http://www.town.rebun.hokkaido.jp/kyoiku/,HTTPのみのURL（要確認）: http://www.town.rebun.hokkaido.jp/kyoiku/,教育委員会
+015181,利尻町,2026-12-31T19:39:54+09:00,未取得,https://www.town.rishiri.hokkaido.jp/,The read operation timed out,公式トップ
+015181,利尻町,2026-12-31T19:39:54+09:00,未取得,https://rishiri-town.jp/announcement-category/recruit/,ページ本文が空または動的レンダリング依存,採用
+015199,利尻富士町,2026-12-31T19:39:46+09:00,未取得,https://www.town.rishirifuji.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
+015431,美幌町,2026-12-31T19:40:10+09:00,未取得,https://www.town.bihoro.hokkaido.jp/uploaded/attachment/13216.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,R9病院事務職(診療情報管理士)募集要領 [PDFファイル/2.44MB]
+015431,美幌町,2026-12-31T19:40:10+09:00,未取得,https://www.town.bihoro.hokkaido.jp/uploaded/attachment/6906.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,案内図 [PDFファイル/499KB]
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/library/list17.html,探索予算・深さ等,各種ご案内
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/library/list17-47.html,探索予算・深さ等,図書館案内
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4.html,探索予算・深さ等,各種ご案内
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-8.html,探索予算・深さ等,病院案内
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-9.html,探索予算・深さ等,受診案内
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-34.html,探索予算・深さ等,健診・予防接種案内
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list4-35.html,探索予算・深さ等,外来診療科案内
+015431,美幌町,2026-12-31T19:40:10+09:00,詳細未確認,https://www.town.bihoro.hokkaido.jp/site/hospital/list6-84.html,探索予算・深さ等,入院のご案内
+015458,斜里町,2026-12-31T19:40:04+09:00,未取得,https://www.town.shari.hokkaido.jp/choseijoho/shokuinsaiyo/seishokuinsaiyou/index.html,ページ本文が空または動的レンダリング依存,正規職員採用情報
+015466,清里町,2026-12-31T19:40:11+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090348.pdf,robots.txtで対象外,令和8年度採用清里町職員(障がい者枠)採用試験実施要項 [PDF|157.2KB]
+015466,清里町,2026-12-31T19:40:11+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090435.pdf,robots.txtで対象外,令和8年度採用清里町職員(障がい者枠)採用試験実施要項 [PDF|157.2KB]
+015466,清里町,2026-12-31T19:40:11+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090040.pdf,robots.txtで対象外,令和8年度採用清里町職員(水道事務職)採用試験実施要項 [PDF|165.5KB]
+015466,清里町,2026-12-31T19:40:11+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090155.pdf,robots.txtで対象外,令和8年度採用清里町職員(水道事務職)採用試験実施要項 [PDF|165.5KB]
+015466,清里町,2026-12-31T19:40:11+09:00,未取得,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085232.pdf,robots.txtで対象外,令和8年度採用清里町職員(社会福祉士)採用試験実施要項 [PDF|176.1KB]
+015466,清里町,2026-12-31T19:40:11+09:00,詳細未確認,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085343.pdf,探索予算・深さ等,令和8年度採用清里町職員(社会福祉士)採用試験実施要項 [PDF|176.1KB]
+015474,小清水町,2026-12-31T19:40:19+09:00,未取得,https://www.town.koshimizu.hokkaido.jp/education/rss.html,RSS/XML・対象外文書（募集本文ではない）,新着情報のRSS
+015491,訓子府町,2026-12-31T19:40:31+09:00,未取得,https://www.town.kunneppu.hokkaido.jp/fs/1/6/1/8/8/0/_/shakyotyuuki1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,第3期社会教育中期計画前半.pdf (PDF 6.14MB)
+015491,訓子府町,2026-12-31T19:40:31+09:00,未取得,https://www.town.kunneppu.hokkaido.jp/fs/1/6/1/8/7/9/_/syakyotyuuki2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,第3期社会教育中期計画後半.pdf (PDF 5.74MB)
+015491,訓子府町,2026-12-31T19:40:31+09:00,未取得,https://www.town.kunneppu.hokkaido.jp/fs/1/6/1/8/8/1/_/digest.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,第3期社会教育中期計画ダイジェスト版.pdf (PDF 585KB)
+015504,置戸町,2026-12-31T19:40:29+09:00,未取得,https://www.town.oketo.hokkaido.jp/chosei/saiyou/katuyamasyujibosyuu/,リダイレクト過多,勝山公民館主事を募集します
+015521,佐呂間町,2026-12-31T19:40:34+09:00,詳細未確認,https://www.town.saroma.hokkaido.jp/kakuka/soumuka/oshirase/files/osirase.pdf,探索予算・深さ等,試験案内及び試験申込のお知らせ
+015555,遠軽町,2026-12-31T19:40:36+09:00,未取得,https://engaru.jp/common/img/content/content_20200909_100851.pdf,PDFが80ページ超（手動確認）,遠軽町社会教育施設長寿命化計画(PDFファイル9.22MB)
+015555,遠軽町,2026-12-31T19:40:36+09:00,詳細未確認,https://engaru.jp/information/page.php?id=663,探索予算・深さ等,お試し暮らし体験住宅の利用者を募集します
+015555,遠軽町,2026-12-31T19:40:36+09:00,詳細未確認,https://engaru.jp/information/page.php?id=339,探索予算・深さ等,ふるさと納税寄附金の返礼品を募集します
+015601,滝上町,2026-12-31T19:40:43+09:00,未取得,https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/social/,ページ本文が空または動的レンダリング依存,社会教育
+015601,滝上町,2026-12-31T19:40:43+09:00,未取得,https://www.town.takinoue.hokkaido.jp/chosei/oshirase/,ページ本文が空または動的レンダリング依存,町からのお知らせ
+015601,滝上町,2026-12-31T19:40:43+09:00,詳細未確認,https://www.town.takinoue.hokkaido.jp/oshigoto/yakuba/20261214.html,探索予算・深さ等,滝上町職員募集のお知らせ
+015601,滝上町,2026-12-31T19:40:43+09:00,詳細未確認,https://www.town.takinoue.hokkaido.jp/oshigoto/yakuba/20261015.html,探索予算・深さ等,令和9年度滝上町職員(一般事務職)採用第2次試験【初級】の実施について
+015601,滝上町,2026-12-31T19:40:43+09:00,詳細未確認,https://www.town.takinoue.hokkaido.jp/oshigoto/chonaikigyo/,探索予算・深さ等,町内企業求人情報(個別情報)
+015601,滝上町,2026-12-31T19:40:43+09:00,詳細未確認,https://www.town.takinoue.hokkaido.jp/oshigoto/kinrinkigyo/,探索予算・深さ等,滝上町近隣企業求人情報(ハローワーク紋別)
+015601,滝上町,2026-12-31T19:40:43+09:00,詳細未確認,https://www.town.takinoue.hokkaido.jp/oshigoto/kinrinkigyo/index.html,探索予算・深さ等,滝上町近隣企業求人情報(ハローワーク紋別)
+015628,西興部村,2026-12-31T19:40:53+09:00,未取得,https://www.vill.nishiokoppe.lg.jp/recruit/feeuub0000000ixk-att/feeuub0000000iyb.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,PDFファイル求人情報記入要項(PDF:1.87MB)
+015628,西興部村,2026-12-31T19:40:53+09:00,詳細未確認,https://www.vill.nishiokoppe.lg.jp/section/kyouiku/feeuub0000003ide-att/feeuub0000003ifw.pdf,探索予算・深さ等,PDFファイル社会教育関係団体活動費補助金請求書(PDF:4.58KB)
+015628,西興部村,2026-12-31T19:40:53+09:00,詳細未確認,https://www.vill.nishiokoppe.lg.jp/section/kyouiku/feeuub0000003ide-att/feeuub0000003ifi.pdf,探索予算・深さ等,PDFファイル社会教育関係団体活動費収支予算書(PDF:3.94KB)
+015628,西興部村,2026-12-31T19:40:53+09:00,詳細未確認,https://www.vill.nishiokoppe.lg.jp/recruit/vi2gvk0000003cgm.html,探索予算・深さ等,2026年4月16日 令和8年度 西興部村介護支援専門員の募集について
+015628,西興部村,2026-12-31T19:40:53+09:00,詳細未確認,https://www.vill.nishiokoppe.lg.jp/recruit/feeuub0000000jgz.html,探索予算・深さ等,2026年4月3日 軽費老人ホーム「ケアハウスせせらぎ」入居者募集
+015717,豊浦町,2026-12-31T19:41:07+09:00,未取得,https://www.town.toyoura.hokkaido.jp/hotnews/category/133.html,Server disconnected without sending a response.,社会教育
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00004400/00004475/20261109102521.pdf,探索予算・深さ等,【豊浦町求人情報】
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00007000/00007035/20261105090245.png,探索予算・深さ等,豊浦町国民健康保険病院募集要項
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00007000/00007067/20261208114454.pdf,探索予算・深さ等,豊浦町国民健康保険病院募集要項(PDF)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20200108110700.pdf,探索予算・深さ等,平成30年度(平成29年度対象)教育委員会の点検・評価報告書(PDF 451KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20200108110626.pdf,探索予算・深さ等,平成29年度(平成28年度対象)教育委員会の点検・評価報告書(PDF 455KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20170621105438.pdf,探索予算・深さ等,平成28年度(平成27年度対象)教育委員会の点検・評価報告書(PDF 439KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20170621105414.pdf,探索予算・深さ等,平成27年度(平成26年度対象)教育委員会の点検・評価報告書(PDF 437KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20170621105341.pdf,探索予算・深さ等,平成26年度(平成25年度対象)教育委員会の点検・評価報告書(PDF 471KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20140815154308.pdf,探索予算・深さ等,25年度(平成24年度対象)教育委員会の点検・評価報告書(PDF 283KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20130729160308.pdf,探索予算・深さ等,平成24年度(平成23年度対象)教育委員会の点検・評価報告書(PDF 2244KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20130813101004484.pdf,探索予算・深さ等,平成24年度(平成23年度対象)教育委員会の点検・評価報告書(PDF 3427KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20130314161613.pdf,探索予算・深さ等,平成23年度(平成22年度対象)教育委員会の点検・評価報告書(PDF 315KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20120409141040.pdf,探索予算・深さ等,平成22年度(平成21年度対象)教育委員会の点検・評価報告書(PDF 1151KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20120409141225.pdf,探索予算・深さ等,平成22年度(平成21年度対象)教育委員会の点検・評価報告書(PDF 1982KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20101229135700.pdf,探索予算・深さ等,平成21年度(平成20年度対象)教育委員会の点検・評価報告書(PDF 673KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20101229135801.pdf,探索予算・深さ等,平成20年度(平成19年度対象)教育委員会の点検・評価報告書(PDF 1.6MB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20130314172620.pdf,探索予算・深さ等,平成23年度(平成22年度対象)教育委員会の点検・評価報告書【学校教育】(PDF 866KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20130314174202.pdf,探索予算・深さ等,平成23年度(平成22年度対象)教育委員会の点検・評価報告書【社会教育】(PDF 512KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20120409141535.pdf,探索予算・深さ等,平成22年度(平成21年度対象)教育委員会の点検・評価報告書【学校教育】(PDF 3845KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00000700/00000766/20120409141646.pdf,探索予算・深さ等,平成22年度(平成21年度対象)教育委員会の点検・評価報告書【社会教育】(PDF 3209KB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00003400/00003400/%E7%AC%AC%EF%BC%98%E6%AC%A1%E8%B1%8A%E6%B5%A6%E7%94%BA%E7%A4%BE%E4%BC%9A%E6%95%99%E8%82%B2%E4%B8%AD%E6%9C%9F%E8%A8%88%E7%94%BB.pdf,探索予算・深さ等,第8次豊浦町社会教育中期計画(PDF 1.57MB)
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00004200/00004263/20260715105347.pdf,探索予算・深さ等,受験資格一覧
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/files/00004200/00004263/20260715105411.pdf,探索予算・深さ等,実施要項
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/detail/00007089.html,探索予算・深さ等,西いぶり定住自立圏共生ビジョン懇談会委員の募集について
+015717,豊浦町,2026-12-31T19:41:07+09:00,詳細未確認,https://www.town.toyoura.hokkaido.jp/hotnews/detail/00005669.html,探索予算・深さ等,豊浦町交通安全婦人指導員・交通安全指導員を募集します
+015750,壮瞥町,2026-12-31T19:41:00+09:00,未取得,https://www.town.sobetsu.lg.jp/chosei/gyosei,HTTPのみのURL（要確認）: http://www.town.sobetsu.lg.jp/chosei/gyosei/,行政情報
+015750,壮瞥町,2026-12-31T19:41:00+09:00,未取得,https://www.town.sobetsu.lg.jp/shinchaku/2026/11/post-804.html,"Client error '404 Not Found' for url 'https://www.town.sobetsu.lg.jp/shinchaku/2026/11/post-804.html'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",壮瞥町職員の募集についてはこちら
-015750,壮瞥町,2026-12-31T18:57:14+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/20200101_syokuin_jikopryousiki.pdf,探索予算・深さ等,壮瞥町採用試験自己PRシート
-015750,壮瞥町,2026-12-31T18:57:14+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/20190701_syokuin_youkou.pdf,探索予算・深さ等,職員募集要項
-015750,壮瞥町,2026-12-31T18:57:14+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/20181001_syokutaku_youkou.pdf,探索予算・深さ等,嘱託職員募集要項
-015750,壮瞥町,2026-12-31T18:57:14+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/2020/10/post-347.html,探索予算・深さ等,【募集終了】壮瞥町役場建設課事務補助員の募集について
-015750,壮瞥町,2026-12-31T18:57:14+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/2020/05/sports-chiikiokoshi-202005.html,探索予算・深さ等,【募集終了】北海道壮瞥町でアウトドアスポーツによる魅力おこし隊員募集!
-015784,白老町,2026-12-31T18:57:18+09:00,未取得,https://www.town.shiraoi.hokkaido.jp/event/,robots.txtで対象外,新着一覧
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/5/6/8/6/8/_/20251008____.pdf,探索予算・深さ等,【道央佐藤病院】正社員求人情報(給食) (PDF 554KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/5/1/8/8/7/_/_____.pdf,探索予算・深さ等,【北海道新聞おぎの販売所】求人情報 (PDF 221KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/3/0/3/5/_/___________rotated.pdf,探索予算・深さ等,【有限会社マルイチ鈴木海産】求人情報 (PDF 188KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/3/5/8/5/_/_______________________.pdf,探索予算・深さ等,【株式会社オークコーポレーション】求人情報 (PDF 228KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/4/2/8/6/4/_/____________.pdf,探索予算・深さ等,白老町内求人情報掲載要領 (PDF 121KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/3/5/2/6/_/_____R9.4______.pdf,探索予算・深さ等,試験要領(R9.4社会福祉士) (PDF 235KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/2/2/5/1/_/___________.pdf,探索予算・深さ等,試験要領(社会福祉士) (PDF 243KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/1/3/7/5/_/__________.pdf,探索予算・深さ等,試験要領(心理士) (PDF 246KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/0/7/8/5/_/___________.pdf,探索予算・深さ等,試験要領(社会福祉士) (PDF 225KB)
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/8735.html,探索予算・深さ等,2026年12月28日【随時受付中】白老町ローカルイベント支援事業補助金の募集について
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/5181.html,探索予算・深さ等,2026年12月17日水道メーター検針員募集の案内
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/7966.html,探索予算・深さ等,2026年7月15日【申請受付中~7/31まで】白老町魅力発信応援事業補助金の募集について
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/5637.html,探索予算・深さ等,2026年7月3日奨学金返還支援補助金の募集について
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/7811.html,探索予算・深さ等,2026年3月6日白老町農業委員会の委員候補者募集の終了について
-015784,白老町,2026-12-31T18:57:18+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/7659.html,探索予算・深さ等,2026年1月27日白老町農業委員会候補者募集について
-015814,厚真町,2026-12-31T18:57:20+09:00,未取得,https://www.town.atsuma.lg.jp/life/5/41/,"Client error '404 Not Found' for url 'https://www.town.atsuma.lg.jp/life/5/41/'
+015750,壮瞥町,2026-12-31T19:41:00+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/93c0f27ac0f45458d185194d2950772c387b5f24.pdf,探索予算・深さ等,令和9年度壮瞥町職員採用試験要項(PDF)一般職他
+015750,壮瞥町,2026-12-31T19:41:00+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/20200101_syokuin_youkou.pdf,探索予算・深さ等,壮瞥町職員募集要項
+015750,壮瞥町,2026-12-31T19:41:00+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/20200101_syokuin_jikopryousiki.pdf,探索予算・深さ等,壮瞥町採用試験自己PRシート
+015750,壮瞥町,2026-12-31T19:41:00+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/20190701_syokuin_youkou.pdf,探索予算・深さ等,職員募集要項
+015750,壮瞥町,2026-12-31T19:41:00+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/uploads/20181001_syokutaku_youkou.pdf,探索予算・深さ等,嘱託職員募集要項
+015750,壮瞥町,2026-12-31T19:41:00+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/2020/10/post-347.html,探索予算・深さ等,【募集終了】壮瞥町役場建設課事務補助員の募集について
+015750,壮瞥町,2026-12-31T19:41:00+09:00,詳細未確認,https://www.town.sobetsu.lg.jp/shinchaku/2020/05/sports-chiikiokoshi-202005.html,探索予算・深さ等,【募集終了】北海道壮瞥町でアウトドアスポーツによる魅力おこし隊員募集!
+015784,白老町,2026-12-31T19:41:06+09:00,未取得,https://www.town.shiraoi.hokkaido.jp/event/,robots.txtで対象外,新着一覧
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/5/6/8/6/8/_/20251008____.pdf,探索予算・深さ等,【道央佐藤病院】正社員求人情報(給食) (PDF 554KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/5/1/8/8/7/_/_____.pdf,探索予算・深さ等,【北海道新聞おぎの販売所】求人情報 (PDF 221KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/3/0/3/5/_/___________rotated.pdf,探索予算・深さ等,【有限会社マルイチ鈴木海産】求人情報 (PDF 188KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/3/5/8/5/_/_______________________.pdf,探索予算・深さ等,【株式会社オークコーポレーション】求人情報 (PDF 228KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/4/2/8/6/4/_/____________.pdf,探索予算・深さ等,白老町内求人情報掲載要領 (PDF 121KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/3/5/2/6/_/_____R9.4______.pdf,探索予算・深さ等,試験要領(R9.4社会福祉士) (PDF 235KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/2/2/5/1/_/___________.pdf,探索予算・深さ等,試験要領(社会福祉士) (PDF 243KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/1/3/7/5/_/__________.pdf,探索予算・深さ等,試験要領(心理士) (PDF 246KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/fs/6/0/7/8/5/_/___________.pdf,探索予算・深さ等,試験要領(社会福祉士) (PDF 225KB)
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/8735.html,探索予算・深さ等,2026年12月28日【随時受付中】白老町ローカルイベント支援事業補助金の募集について
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/5181.html,探索予算・深さ等,2026年12月17日水道メーター検針員募集の案内
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/7966.html,探索予算・深さ等,2026年7月15日【申請受付中~7/31まで】白老町魅力発信応援事業補助金の募集について
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/5637.html,探索予算・深さ等,2026年7月3日奨学金返還支援補助金の募集について
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/7811.html,探索予算・深さ等,2026年3月6日白老町農業委員会の委員候補者募集の終了について
+015784,白老町,2026-12-31T19:41:06+09:00,詳細未確認,https://www.town.shiraoi.hokkaido.jp/docs/7659.html,探索予算・深さ等,2026年1月27日白老町農業委員会候補者募集について
+015814,厚真町,2026-12-31T19:41:03+09:00,未取得,https://www.town.atsuma.lg.jp/life/5/41/,"Client error '404 Not Found' for url 'https://www.town.atsuma.lg.jp/life/5/41/'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",町の人事・採用
-015849,洞爺湖町,2026-12-31T18:57:01+09:00,未取得,https://www.town.toyako.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20429,探索予算・深さ等,令和9年4月1日採用 安平町職員採用試験案内
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20751,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20705,探索予算・深さ等,安平町職員採用試験 胆振管内共同試験【終了】
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20642,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20327,探索予算・深さ等,2月12日 苫小牧工業高校にて、安平町役場の職員採用説明会を行ってきました
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20751,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20705,探索予算・深さ等,安平町職員採用試験 胆振管内共同試験【終了】
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20642,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20327,探索予算・深さ等,2月12日 苫小牧工業高校にて、安平町役場の職員採用説明会を行ってきました
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20168,探索予算・深さ等,12月18日 札幌学院大学で安平町役場の職員採用説明会を行わせていただきました!
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19966,探索予算・深さ等,安平町職員採用試験 ~地方で土木の力を発揮したい方募集~
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19894,探索予算・深さ等,UIJターン限定特別採用枠 安平町職員を募集します(終了)
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19390,探索予算・深さ等,社会人経験者採用枠 安平町職員を募集します(終了)
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/35/20969,探索予算・深さ等,期限付教職員の募集について
-015857,安平町,2026-12-31T19:34:24+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/21290/youkou.pdf,探索予算・深さ等,【R9】安平町集落支援員募集要項
-016012,日高町,2026-12-31T18:57:29+09:00,未取得,https://www.town.hidaka.hokkaido.jp/search/?q=職員募集,ページ本文が空または動的レンダリング依存,職員募集
-016071,浦河町,2026-12-31T18:57:21+09:00,未取得,https://www.town.urakawa.hokkaido.jp/gyosei/search/?q=職員募集,ページ本文が空または動的レンダリング依存,職員募集
-016080,様似町,2026-12-31T19:33:38+09:00,未取得,https://www.samani.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-016080,様似町,2026-12-31T19:33:38+09:00,未取得,https://www.samani.jp/info/index1.html,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
-016098,えりも町,2026-12-31T18:57:55+09:00,未取得,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000hg4e.pdf,取得サイズ上限超過,教育委員会だより第164号 (PDF 23.1MB)
-016098,えりも町,2026-12-31T18:57:55+09:00,未取得,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000h9qu.pdf,取得サイズ上限超過,教育委員会だより第163号 (PDF 12.3MB)
-016101,新ひだか町,2026-12-31T18:57:45+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/185.html,ページ本文が空または動的レンダリング依存,職員募集
-016101,新ひだか町,2026-12-31T18:57:45+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/193.html,ページ本文が空または動的レンダリング依存,教育委員会
-016101,新ひだか町,2026-12-31T18:57:45+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/179.html,ページ本文が空または動的レンダリング依存,生涯学習
-016101,新ひだか町,2026-12-31T18:57:45+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/135.html,ページ本文が空または動的レンダリング依存,お知らせ
-016101,新ひだか町,2026-12-31T18:57:45+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/399.html,ページ本文が空または動的レンダリング依存,お知らせ
-016101,新ひだか町,2026-12-31T18:57:45+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/395.html,ページ本文が空または動的レンダリング依存,お知らせ
-016101,新ひだか町,2026-12-31T18:57:45+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/307.html,ページ本文が空または動的レンダリング依存,教育委員会からのお知らせ
-016314,音更町,2026-12-31T18:57:47+09:00,未取得,https://www.town.otofuke.hokkaido.jp/machi/kyoikuiinkai/,ページ本文が空または動的レンダリング依存,教育委員会
-016322,士幌町,2026-12-31T18:57:56+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091039.pdf,探索予算・深さ等,ハローワーク求人情報(11/25発行)(PDF/352KB)
-016322,士幌町,2026-12-31T18:57:56+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091044.pdf,探索予算・深さ等,ハローワーク求人情報(11/19発行)(PDF/440KB)
-016322,士幌町,2026-12-31T18:57:56+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091049.pdf,探索予算・深さ等,ハローワーク求人情報(11/9発行)(PDF/455KB)
-016322,士幌町,2026-12-31T18:57:56+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091053.pdf,探索予算・深さ等,ハローワーク求人情報(11/5発行)(PDF/401KB)
-016322,士幌町,2026-12-31T18:57:56+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091057.pdf,探索予算・深さ等,ハローワーク求人情報(11/4発行)(PDF/401KB)
-016357,新得町,2026-12-31T18:57:57+09:00,未取得,https://www.shintoku-town.jp/gyousei/saiyou/tokatityousonsyokuin/,HTTPのみのURL（要確認）: http://www.shintoku-town.jp/err404/,十勝町村職員採用試験情報
-016357,新得町,2026-12-31T18:57:57+09:00,未取得,https://www.shintoku-town.jp/output/contents/file/release/3575/37467/annai.pdf,robots.txtで対象外,・採用試験案内(一般行政職)
-016373,芽室町,2026-12-31T18:58:08+09:00,未取得,https://www.memuro.net/business/saiyou/index.html,"Client error '404 Not Found' for url 'https://www.memuro.net/business/saiyou/index.html'
+015849,洞爺湖町,2026-12-31T19:40:53+09:00,未取得,https://www.town.toyako.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20327,探索予算・深さ等,2月12日 苫小牧工業高校にて、安平町役場の職員採用説明会を行ってきました
+015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20168,探索予算・深さ等,12月18日 札幌学院大学で安平町役場の職員採用説明会を行わせていただきました!
+015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19966,探索予算・深さ等,安平町職員採用試験 ~地方で土木の力を発揮したい方募集~
+015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19894,探索予算・深さ等,UIJターン限定特別採用枠 安平町職員を募集します(終了)
+015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19390,探索予算・深さ等,社会人経験者採用枠 安平町職員を募集します(終了)
+015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/35/20969,探索予算・深さ等,期限付教職員の募集について
+015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/21290/youkou.pdf,探索予算・深さ等,【R9】安平町集落支援員募集要項
+016012,日高町,2026-12-31T19:41:12+09:00,未取得,https://www.town.hidaka.hokkaido.jp/search/?q=職員募集,ページ本文が空または動的レンダリング依存,職員募集
+016047,新冠町,2026-12-31T19:41:29+09:00,詳細未確認,https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/R8.3kyouikuiinkaikaisaikekka.pdf,探索予算・深さ等,令和8年第3回教育委員会(73KB)
+016047,新冠町,2026-12-31T19:41:29+09:00,詳細未確認,https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/R8.2kyouikuiinkaikaisaikekka.pdf,探索予算・深さ等,令和8年第2回教育委員会(89KB)
+016047,新冠町,2026-12-31T19:41:29+09:00,詳細未確認,https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/R8.1kyouikuiinkaikaisaikekka.pdf,探索予算・深さ等,令和8年第1回教育委員会(89KB)
+016071,浦河町,2026-12-31T19:41:10+09:00,未取得,https://www.town.urakawa.hokkaido.jp/gyosei/search/?q=職員募集,ページ本文が空または動的レンダリング依存,職員募集
+016080,様似町,2026-12-31T19:41:09+09:00,未取得,https://www.samani.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+016080,様似町,2026-12-31T19:41:09+09:00,未取得,https://www.samani.jp/info/index1.html,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
+016098,えりも町,2026-12-31T19:41:39+09:00,未取得,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000hg4e.pdf,取得サイズ上限超過,教育委員会だより第164号 (PDF 23.1MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,未取得,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000h9qu.pdf,取得サイズ上限超過,教育委員会だより第163号 (PDF 12.3MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000gsoo.pdf,探索予算・深さ等,教育委員会だより第160号 (PDF 1.70MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000goiz.pdf,探索予算・深さ等,教育委員会だより第159号 (PDF 1.66MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000gij1.pdf,探索予算・深さ等,教育委員会だより第158号 (PDF 1.41MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000ggub.pdf,探索予算・深さ等,教育委員会だより第157号 (PDF 2.21MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000ggqk.pdf,探索予算・深さ等,教育委員会だより第156-2号 (PDF 491KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000ggr0.pdf,探索予算・深さ等,教育委員会だより第156-1号 (PDF 259KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000g333.pdf,探索予算・深さ等,教育委員会だより第155号 (PDF 1.50MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000fym6.pdf,探索予算・深さ等,教育委員会だより第154号 (PDF 1.45MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000fskf.pdf,探索予算・深さ等,教育委員会だより第153号 (PDF 2.10MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000fnyy.pdf,探索予算・深さ等,教育委員会だより第152号 (PDF 897KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000fku3.pdf,探索予算・深さ等,教育委員会だより第151号 (PDF 1.48MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000fb5t.pdf,探索予算・深さ等,教育委員会だより第149号 (PDF 561KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000f6l9.pdf,探索予算・深さ等,教育委員会だより第148号 (PDF 324KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000exrx.pdf,探索予算・深さ等,教育委員会だより第147号 (PDF 456KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000etkh.pdf,探索予算・深さ等,教育委員会だより第146号 (PDF 504KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000eoxe.pdf,探索予算・深さ等,教育委員会だより第145号 (PDF 514KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000ea28.pdf,探索予算・深さ等,教育委員会だより第144号 (PDF 635KB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/syakaikyouiku/sg6h940000004cqo-att/sg6h940000009rzb.pdf,探索予算・深さ等,第7次えりも町社会教育中期計画書 (PDF 2.89MB)
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kensetsu/sg6h940000000udd.html,探索予算・深さ等,公営住宅等の入居者募集
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/hoken/sg6h94000000795t.html,探索予算・深さ等,えりも町職員(社会福祉士)の募集について
+016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h94000000d7pd.html,探索予算・深さ等,検定試験受験料補助事業について
+016101,新ひだか町,2026-12-31T19:41:34+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/185.html,ページ本文が空または動的レンダリング依存,職員募集
+016101,新ひだか町,2026-12-31T19:41:34+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/193.html,ページ本文が空または動的レンダリング依存,教育委員会
+016101,新ひだか町,2026-12-31T19:41:34+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/179.html,ページ本文が空または動的レンダリング依存,生涯学習
+016101,新ひだか町,2026-12-31T19:41:34+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/135.html,ページ本文が空または動的レンダリング依存,お知らせ
+016101,新ひだか町,2026-12-31T19:41:34+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/399.html,ページ本文が空または動的レンダリング依存,お知らせ
+016101,新ひだか町,2026-12-31T19:41:34+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/395.html,ページ本文が空または動的レンダリング依存,お知らせ
+016101,新ひだか町,2026-12-31T19:41:34+09:00,未取得,https://www.shinhidaka-hokkaido.jp/hotnews/category/307.html,ページ本文が空または動的レンダリング依存,教育委員会からのお知らせ
+016101,新ひだか町,2026-12-31T19:41:34+09:00,詳細未確認,https://www.shinhidaka-hokkaido.jp/hotnews/files/00009300/00009386/260424_04_kyouikuiinkai_kokuji.pdf,探索予算・深さ等,新ひだか町教育委員会告示第4号
+016314,音更町,2026-12-31T19:41:33+09:00,未取得,https://www.town.otofuke.hokkaido.jp/machi/kyoikuiinkai/,ページ本文が空または動的レンダリング依存,教育委員会
+016322,士幌町,2026-12-31T19:41:36+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091049.pdf,探索予算・深さ等,ハローワーク求人情報(11/9発行)(PDF/455KB)
+016322,士幌町,2026-12-31T19:41:36+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091053.pdf,探索予算・深さ等,ハローワーク求人情報(11/5発行)(PDF/401KB)
+016322,士幌町,2026-12-31T19:41:36+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261201_091057.pdf,探索予算・深さ等,ハローワーク求人情報(11/4発行)(PDF/401KB)
+016322,士幌町,2026-12-31T19:41:36+09:00,詳細未確認,https://www.shihoro.jp/common/img/content/content_20261221_111446.pdf,探索予算・深さ等,士幌町社会教育中期計画(R9~R13)(案)(PDF/779KB)
+016322,士幌町,2026-12-31T19:41:36+09:00,詳細未確認,https://www.shihoro.jp/common/img/news/news_20261228_095324.pdf,探索予算・深さ等,社会教育中期計画(R9~R13)案(PDF/779KB)
+016357,新得町,2026-12-31T19:41:46+09:00,未取得,https://www.shintoku-town.jp/gyousei/saiyou/tokatityousonsyokuin/,HTTPのみのURL（要確認）: http://www.shintoku-town.jp/err404/,十勝町村職員採用試験情報
+016357,新得町,2026-12-31T19:41:46+09:00,未取得,https://www.shintoku-town.jp/output/contents/file/release/3575/37467/annai.pdf,robots.txtで対象外,・採用試験案内(一般行政職)
+016365,清水町,2026-12-31T19:41:57+09:00,未取得,https://www.town.shimizu.hokkaido.jp/living/14/files/221608ceec96a6fcb085f4e7c4203a4f.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,清水町社会教育関係団体設立要綱
+016365,清水町,2026-12-31T19:41:57+09:00,未取得,https://www.town.shimizu.hokkaido.jp/living/14/files/a930dc044f1d2f0929111bc02458ee43.pdf,PDFの文字抽出不能（画像PDF等、手動確認）,インターネット上の書き込みなどに関する相談・通報窓口のご案内.pdf
+016365,清水町,2026-12-31T19:41:57+09:00,詳細未確認,https://www.town.shimizu.hokkaido.jp/facility/index.html,探索予算・深さ等,公共施設案内
+016373,芽室町,2026-12-31T19:41:53+09:00,未取得,https://www.memuro.net/business/saiyou/index.html,"Client error '404 Not Found' for url 'https://www.memuro.net/business/saiyou/index.html'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",職員採用
-016381,中札内村,2026-12-31T18:57:56+09:00,未取得,https://www.vill.nakasatsunai.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.vill.nakasatsunai.hokkaido.jp/robots.txt'
+016381,中札内村,2026-12-31T19:41:37+09:00,未取得,https://www.vill.nakasatsunai.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.vill.nakasatsunai.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-016411,大樹町,2026-12-31T18:58:08+09:00,未取得,https://www.town.taiki.hokkaido.jp/choseijoho/jinji-shokuinsaiyo/index.html,ページ本文が空または動的レンダリング依存,人事・職員採用
-016420,広尾町,2026-12-31T18:57:58+09:00,未取得,https://www.town.hiroo.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.hiroo.lg.jp/robots.txt'
+016411,大樹町,2026-12-31T19:41:50+09:00,未取得,https://www.town.taiki.hokkaido.jp/choseijoho/jinji-shokuinsaiyo/index.html,ページ本文が空または動的レンダリング依存,人事・職員採用
+016420,広尾町,2026-12-31T19:41:38+09:00,未取得,https://www.town.hiroo.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.hiroo.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-016438,幕別町,2026-12-31T18:58:20+09:00,未取得,https://www.town.makubetsu.lg.jp/kyouiku/shogaigakushu/shakaikyoikuiinkai/,ページ本文が空または動的レンダリング依存,社会教育委員会
-016438,幕別町,2026-12-31T18:58:20+09:00,未取得,https://www.town.makubetsu.lg.jp/kyouiku/kyoikuiinkai/about_kyoiku/kyoikuiinkai_gijiroku/,ページ本文が空または動的レンダリング依存,幕別町教育委員会会議議事録
-016438,幕別町,2026-12-31T18:58:20+09:00,未取得,https://www.town.makubetsu.lg.jp/news/recruit,HTTPのみのURL（要確認）: http://www.town.makubetsu.lg.jp/news/recruit/,採用・募集
-016471,足寄町,2026-12-31T18:58:11+09:00,未取得,https://www.town.ashoro.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
-016616,釧路町,2026-12-31T18:58:20+09:00,未取得,https://www.town.kushiro.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-016632,浜中町,2026-12-31T19:33:48+09:00,未取得,https://www.townhamanaka.jp/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,公式トップ
-016632,浜中町,2026-12-31T19:33:48+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
-016632,浜中町,2026-12-31T19:33:48+09:00,未取得,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
-016632,浜中町,2026-12-31T19:33:48+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
-016632,浜中町,2026-12-31T19:33:48+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式募集要領
+016438,幕別町,2026-12-31T19:42:10+09:00,未取得,https://www.town.makubetsu.lg.jp/kyouiku/shogaigakushu/shakaikyoikuiinkai/,ページ本文が空または動的レンダリング依存,社会教育委員会
+016438,幕別町,2026-12-31T19:42:10+09:00,未取得,https://www.town.makubetsu.lg.jp/kyouiku/kyoikuiinkai/about_kyoiku/kyoikuiinkai_gijiroku/,ページ本文が空または動的レンダリング依存,幕別町教育委員会会議議事録
+016438,幕別町,2026-12-31T19:42:10+09:00,未取得,https://www.town.makubetsu.lg.jp/news/recruit,HTTPのみのURL（要確認）: http://www.town.makubetsu.lg.jp/news/recruit/,採用・募集
+016471,足寄町,2026-12-31T19:41:48+09:00,未取得,https://www.town.ashoro.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
+016616,釧路町,2026-12-31T19:41:50+09:00,未取得,https://www.town.kushiro.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,公式トップ
+016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
+016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
+016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
+016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式募集要領
 016641,標茶町,2026-12-31T18:58:24+09:00,未取得,https://www.town.shibecha.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
 016675,鶴居村,2026-12-31T18:58:34+09:00,未取得,https://www.vill.tsurui.lg.jp/soshikikarasagasu/kyoikuiinkai/kyoikuiinkai_shakaikyoikuka/index.html,ページ本文が空または動的レンダリング依存,教育委員会 社会教育課
 016918,別海町,2026-12-31T18:58:28+09:00,未取得,https://betsukai.jp/,"Client error '403 Forbidden' for url 'https://betsukai.jp/robots.txt'
@@ -602,7 +846,7 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 016934,標津町,2026-12-31T18:58:49+09:00,詳細未確認,https://www.shibetsutown.jp/administration/?content=749,探索予算・深さ等,一般職(林政・自然環境係(”正職員”自然保護専門員:野生鳥獣対策))の募集について
 016934,標津町,2026-12-31T18:58:49+09:00,詳細未確認,https://www.shibetsutown.jp/administration/?content=729,探索予算・深さ等,標津町職員(文化財担当職員)募集のお知らせ
 016934,標津町,2026-12-31T18:58:49+09:00,詳細未確認,https://www.shibetsutown.jp/administration/?content=644,探索予算・深さ等,一般職(林政・自然環境係(自然保護専門員))の募集について
-P01,北海道,2026-12-31T19:34:08+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/,ページ本文が空または動的レンダリング依存,新着情報一覧へ
-P01,北海道,2026-12-31T19:34:08+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d008/,ページ本文が空または動的レンダリング依存,観光・道立施設・文化・スポーツ・国際
-P01,北海道,2026-12-31T19:34:08+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/index.htm,HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html,新着情報一覧
-P01,北海道,2026-12-31T19:34:08+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d004/,ページ本文が空または動的レンダリング依存,採用・試験・資格
+P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/,ページ本文が空または動的レンダリング依存,新着情報一覧へ
+P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d008/,ページ本文が空または動的レンダリング依存,観光・道立施設・文化・スポーツ・国際
+P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/index.htm,HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html,新着情報一覧
+P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d004/,ページ本文が空または動的レンダリング依存,採用・試験・資格

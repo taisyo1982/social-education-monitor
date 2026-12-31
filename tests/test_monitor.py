@@ -253,7 +253,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.12",report)
+            self.assertIn("v1.0",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))

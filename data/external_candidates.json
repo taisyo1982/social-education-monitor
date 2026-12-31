@@ -1,0 +1,18 @@
+{
+  "note": "外部照合の参考資料。GitHub Actionsの自動検出や応募資格確定とは別に表示する。期限以降は非表示。",
+  "candidates": [
+    {
+      "code": "016632",
+      "name": "浜中町",
+      "prefecture": "北海道",
+      "role": "社会教育主事",
+      "count": 1,
+      "deadline": "2027-01-21",
+      "as_of": "2027-01-01",
+      "source": "公式募集ページ及び募集要項PDFの外部取得内容",
+      "url": "https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html",
+      "detail_url": "https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf",
+      "note": "昭和57年4月2日以降出生、社会教育主事任用資格等・自動車運転免許が条件。昭和57年生まれの方は生年月日で要照合。令和9年4月1日採用予定。自動巡回では取得不能のため、最新状況・雇用条件は原本と町に確認。"
+    }
+  ]
+}

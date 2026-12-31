@@ -1,10 +1,12 @@
 import argparse
+import csv
+import tempfile
 import sqlite3
 import unittest
 from datetime import date, datetime
 from pathlib import Path
 from monitor import (BASE, Page, age_label, candidate, crawl, decode_page,
-                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST)
+                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason)
 
 class MonitorTests(unittest.TestCase):
     def test_registry(self):
@@ -193,5 +195,87 @@ class MonitorTests(unittest.TestCase):
         self.assertEqual("年齢上限対象外の可能性",candidate(p,"",1982,45)["age_status"])
         self.assertEqual(0,priority("採用試験情報",u+"rss/list.xml","採用"))
         self.assertEqual(0,priority("過去の採用試験",u+"kako/","採用"))
+
+    def test_v4_separate_lanes_and_noise(self):
+        u="https://city.example/"
+        calls=[]
+        junk=[("行政情報",u+"nav"+str(i)) for i in range(110)]
+        target=("社会教育主事 正職員募集",u+"detail")
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u:
+                    return Page(u,"公式ホーム","町の情報",junk+[("職員採用",u+"recruit"),("教育委員会",u+"edu"),("新着情報",u+"news")])
+                if url.endswith("recruit"): return Page(url,"職員採用","採用情報",[target]+junk,main_links=[target])
+                if url.endswith("detail"): return Page(url,"社会教育主事 正職員募集","社会教育主事 正職員 募集 満45歳以下 応募資格",[])
+                if url.endswith("edu"): return Page(url,"教育委員会","社会教育情報",[])
+                if url.endswith("news"): return Page(url,"新着情報","新着情報",[])
+                return Page(url,"行政情報","行政情報",[])
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=5,basic_pages=4,depth=3,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        r=crawl(row,[],[],a,Fake)
+        self.assertIn(u+"detail",calls)
+        self.assertTrue(r["basic_complete"])
+        self.assertEqual("詳細候補確認済",r["detail_status"])
+        self.assertGreater(r["omitted_discovery"],0)
+        self.assertLessEqual(r["basic_remaining"],18)
+        self.assertEqual("部分確認",r["status"])
+        self.assertEqual(1,r["lane_counts"]["detail"])
+
+    def test_v4_fingerprints_and_ledger(self):
+        u="https://city.example/"
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                if url.endswith("blocked"):
+                    raise RuntimeError("403 Forbidden")
+                return Page(url,"新着情報","市の新着情報",[])
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=5,basic_pages=3,depth=3,birth_year=1982,target_age=45,birth_date=None)
+        db=sqlite3.connect(":memory:");setup(db)
+        db.execute("INSERT INTO cursor VALUES (?,?)",("北海道","012254"))
+        first=crawl(row,[],[],a,Fake)
+        record(db,first)
+        fp=dict(db.execute("SELECT url,digest FROM fingerprints WHERE code=?",(row["code"],)))
+        second=crawl(row,[u+"blocked"],[],a,Fake,fingerprints=fp)
+        self.assertEqual(1,second["diff_counts"]["変更なし"])
+        self.assertTrue(second["errors"][0]["manual"])
+        self.assertTrue(blocked_reason("robots.txtで対象外"))
+        record(db,second)
+        self.assertEqual("012254",db.execute("SELECT code FROM cursor WHERE scope='北海道'").fetchone()[0])
+        with tempfile.TemporaryDirectory() as t:
+            out=Path(t)
+            report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
+            self.assertIn("v0.4",report)
+            self.assertIn("基本巡回完了",report)
+            with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
+                rows=list(csv.DictReader(f))
+            self.assertEqual(179,len(rows))
+            self.assertEqual(178,sum(r["status"]=="未巡回" for r in rows))
+            with (out/"manual_review.csv").open(encoding="utf-8-sig",newline="") as f:
+                manual=list(csv.DictReader(f))
+            self.assertEqual(1,len(manual))
+            self.assertEqual(u+"blocked",manual[0]["url"])
+
+    def test_v4_main_links_and_pending_detail(self):
+        u="https://city.example/"
+        p=decode_page(u,('<html><head><title>職員採用</title></head><body><nav><a href="/nav">人事情報</a></nav><main><p>詳細募集案内です。職員採用を実施しています。</p><a href="/apply.pdf">社会教育主事募集要領</a></main></body></html>').encode(),"text/html; charset=utf-8")
+        self.assertIn(("人事情報",u+"nav"),p.links)
+        self.assertNotIn(("人事情報",u+"nav"),p.main_links)
+        self.assertIn(("社会教育主事募集要領",u+"apply.pdf"),p.main_links)
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                return Page(url,"公式ホーム","案内情報",[("社会教育主事募集要領",u+"apply.pdf")])
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=1,basic_pages=1,depth=0,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        r=crawl(row,[],[],a,Fake)
+        self.assertEqual(1,r["detail_remaining"])
+        self.assertEqual("詳細未完了",r["detail_status"])
+        self.assertEqual("detail",r["pending"][0]["lane"])
 
 if __name__=="__main__": unittest.main()

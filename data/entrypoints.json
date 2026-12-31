@@ -23,7 +23,9 @@
   },
   "012033": {
     "採用": [
-      "https://www.city.otaru.lg.jp/docs/2021040200012/"
+      "https://www.city.otaru.lg.jp/docs/2021040200012/",
+      "https://www.city.otaru.lg.jp/categories/bunya/sosiki/saiyo/",
+      "https://www.city.otaru.lg.jp/categories/kubun/boshu/syokuin/"
     ],
     "教育": [
       "https://www.city.otaru.lg.jp/soshiki/kyoiku/syogaigakushu/"
@@ -442,6 +444,9 @@
     ],
     "新着": [
       "https://www.town.taiki.hokkaido.jp/news.html"
+    ],
+    "教育": [
+      "https://www.town.taiki.hokkaido.jp/soshiki/shakaikyoikuka/index.html"
     ]
   },
   "016438": {
@@ -472,6 +477,9 @@
     ],
     "教育": [
       "https://www.akkeshi-town.jp/gyosei/soshiki/kyoiku_shougai/"
+    ],
+    "新着": [
+      "https://www.akkeshi-town.jp/oshirase/"
     ]
   },
   "013048": {
@@ -543,12 +551,16 @@
   },
   "012319": {
     "採用": [
-      "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/jinji_shokuin/index.html"
+      "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/jinji_shokuin/index.html",
+      "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/jinji_shokuin/saiyo/index.html"
     ]
   },
   "012351": {
     "教育": [
       "https://www.city.ishikari.hokkaido.jp/kosodate-kyoiku/kyoikuiinkai/index.html"
+    ],
+    "新着": [
+      "https://www.city.ishikari.hokkaido.jp/newslist.html"
     ]
   },
   "012297": {
@@ -580,6 +592,12 @@
   "016934": {
     "採用": [
       "https://www.shibetsutown.jp/administration/?category=54"
+    ]
+  },
+  "016497": {
+    "採用": [
+      "https://www.urahoro.jp/administration/?category=53",
+      "https://www.urahoro.jp/administration/?category=178"
     ]
   }
 }

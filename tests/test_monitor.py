@@ -253,7 +253,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.10",report)
+            self.assertIn("v0.11",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))
@@ -803,5 +803,70 @@ class MonitorTests(unittest.TestCase):
         record(db,r)
         self.assertEqual([],record(db,{**r,"hits":[],"pages":[{"url":u,"text_source":"ocr"}]}))
         self.assertIn(json.loads(db.execute("SELECT data FROM findings").fetchone()[0])["tag"],ACTION_TAGS)
+
+    def test_v11_ambiguous_entry_keeps_verified_history(self):
+        db=sqlite3.connect(":memory:"); setup(db)
+        u="https://city.example/jobs/"
+        db.execute("INSERT INTO entrypoints VALUES (?,?,?,?)",("011002","採用",u,"old"))
+        r={"code":"011002","name":"札幌市","prefecture":"北海道","at":"2026-12-31T23:30:00+09:00","status":"部分確認","pages":[{"url":u,"title":"市公式ホームページ","entry":"","kind":"採用","expected_entry":"採用"}],"hits":[]}
+        record(db,r)
+        self.assertEqual(("old",),db.execute("SELECT at FROM entrypoints").fetchone())
+        record(db,{**r,"pages":[{"url":u,"title":"病院職員募集","kind":"対象外","expected_entry":"採用"}]})
+        self.assertEqual(0,db.execute("SELECT count(*) FROM entrypoints").fetchone()[0])
+
+    def test_v11_active_priority_and_v10_migration(self):
+        u="https://city.example/"; calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u: return Page(url,"公式ホーム","町の情報",[( "職員採用",u+"jobs/")])
+                if url==u+"active": return Page(url,"社会教育主事募集","社会教育主事 正職員募集 年齢不問",[])
+                if url==u+"jobs/": return Page(url,"職員採用","採用情報",[("社会教育主事募集",u+"pending.pdf")])
+                return Page(url,"募集要項","職員採用 募集要項",[],True)
+        a=argparse.Namespace(delay=0,allow_http=False,max_pages=4,basic_pages=3,depth=3,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        resume={"version":10,"pending":[{"url":u+"pending.pdf","label":"社会教育主事募集","lane":"detail"}]}
+        r=crawl(row,[],[u+"active"],a,Fake,resume=resume)
+        self.assertEqual(u+"active",calls[0])
+        self.assertEqual("本文取得",r["active_checks"][0]["status"])
+        self.assertIn(u+"pending.pdf",calls)
+        self.assertEqual(4,r["fetch_count"])
+
+    def test_v11_archive_and_unrelated_jobs(self):
+        u="https://city.example/"
+        self.assertEqual(archive_variant(u+"saiyo/more@docs_3.html"),archive_variant(u+"saiyo/more@docs_3.p2.html"))
+        self.assertEqual("",archive_variant(u+"news/detail.html?content=55"))
+        p=Page(u+"kaizoe.html","介添員募集","介添員募集 応募資格 教育委員会 生涯学習 図書館司書 学芸員",[])
+        self.assertIsNone(candidate(p,"職員採用",1982,45))
+        p=Page(u+"saiyo/more@docs_3.p2.html","職員採用情報","学芸員募集 応募資格",[])
+        self.assertIsNone(candidate(p,"職員採用",1982,45))
+        self.assertTrue(exclusion_reason("申込書",u+"moushikomisyo.pdf"))
+        self.assertFalse(exclusion_reason("社会教育主事 募集要領・申込書",u+"application.pdf"))
+
+    def test_v11_ocr_backlog_retry_and_robots_preserved(self):
+        u="https://city.example/"; calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u: return Page(url,"公式ホーム","町の情報",[])
+                return Page(url,"募集要項","社会教育主事 正職員 募集要項",[],True)
+        a=argparse.Namespace(delay=0,allow_http=False,max_pages=4,basic_pages=2,depth=3,birth_year=1982,target_age=45,birth_date=None,mode="discover",ocr=True)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        e={"url":u+"job.pdf","label":"募集要項","lane":"detail","reason":"PDFの文字抽出不能（画像PDF等、手動確認）","manual":True,"last_error_at":datetime.now(JST).isoformat()}
+        robots={**e,"url":u+"blocked.pdf","reason":"robots.txtで対象外"}
+        r=crawl(row,[],[],a,Fake,resume={"version":10,"errors":[e,robots]})
+        self.assertIn(e["url"],calls)
+        self.assertNotIn(robots["url"],calls)
+        self.assertTrue(r["errors"][0]["deferred"])
+
+    def test_v11_cms_main_and_registered_path_evidence(self):
+        u="https://city.example/"
+        p=decode_page(u+"saiyo/index.html",("<html><head><title>市公式サイト</title></head><body><main>補助</main><div id='contents'><h1>採用について</h1><p>採用に関する案内はこちらです。</p><a href='job.pdf'>職員募集要項</a></div></body></html>").encode(),"text/html; charset=utf-8")
+        self.assertIn("職員募集要項",p.text)
+        self.assertEqual("採用",entry_label(p,"採用","採用"))
 
 if __name__=="__main__": unittest.main()

@@ -118,7 +118,8 @@
   },
   "012238": {
     "採用": [
-      "https://www.city.nemuro.hokkaido.jp/lifeinfo/shinitsuite/shokuinsaiyou/4535.html"
+      "https://www.city.nemuro.hokkaido.jp/lifeinfo/shinitsuite/shokuinsaiyou/4535.html",
+      "https://www.city.nemuro.hokkaido.jp/lifeinfo/shinitsuite/shokuinsaiyou/index.html"
     ]
   },
   "012262": {
@@ -522,6 +523,63 @@
   "016454": {
     "採用": [
       "https://www.toyokoro.jp/life/6/28/99/"
+    ]
+  },
+  "012190": {
+    "教育": [
+      "https://mombetsu.jp/education/?category=106"
+    ],
+    "新着": [
+      "https://mombetsu.jp/news/"
+    ]
+  },
+  "012301": {
+    "採用": [
+      "https://www.city.noboribetsu.lg.jp/categories/kubun/recruit/"
+    ],
+    "教育": [
+      "https://www.city.noboribetsu.lg.jp/soshiki/kyoikuiinkai_kyoiku/shakaikyoiku/"
+    ]
+  },
+  "012319": {
+    "採用": [
+      "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/jinji_shokuin/index.html"
+    ]
+  },
+  "012351": {
+    "教育": [
+      "https://www.city.ishikari.hokkaido.jp/kosodate-kyoiku/kyoikuiinkai/index.html"
+    ]
+  },
+  "012297": {
+    "採用": [
+      "https://www.city.furano.hokkaido.jp/life/gyosei/shokuinsaiyou/"
+    ],
+    "新着": [
+      "https://www.city.furano.hokkaido.jp/life/gyosei/city_oshirase/"
+    ]
+  },
+  "013439": {
+    "採用": [
+      "https://www.town.shikabe.lg.jp/choseijoho/jinji_saiyo_shokuin/index.html"
+    ],
+    "教育": [
+      "https://www.town.shikabe.lg.jp/soshiki/shogai_gakushu/index.html"
+    ]
+  },
+  "013714": {
+    "教育": [
+      "https://www.town.setana.lg.jp/johobetsueducation/education/"
+    ]
+  },
+  "016659": {
+    "教育": [
+      "https://www.town.teshikaga.hokkaido.jp/kurashi/soshikiichiran/kyoikuiinkai_shakaikyoikuka/index.html"
+    ]
+  },
+  "016934": {
+    "採用": [
+      "https://www.shibetsutown.jp/administration/?category=54"
     ]
   }
 }

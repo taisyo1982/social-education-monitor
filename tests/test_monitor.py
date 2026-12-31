@@ -1,10 +1,10 @@
 import argparse
 import sqlite3
 import unittest
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 from monitor import (BASE, Page, age_label, candidate, crawl, decode_page,
-                     read_registry, record, select_batch, setup)
+                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST)
 
 class MonitorTests(unittest.TestCase):
     def test_registry(self):
@@ -76,5 +76,83 @@ class MonitorTests(unittest.TestCase):
         self.assertEqual(["004","001"],[r["code"] for r in batch])
         self.assertEqual(["002"],[r["code"] for r in retry])
         self.assertEqual(["003"],[r["code"] for r in pri])
+
+    def test_result_and_teacher_pages(self):
+        u="https://city.example/"
+        for title in ("令和8年度学芸員採用試験の最終合格者について", "教員採用試験"):
+            p=Page(u,title,"社会教育主事 職員募集 採用予定者数",[])
+            self.assertIsNone(candidate(p,"",1982,45))
+            self.assertEqual(0,priority(title,u,"採用"))
+        self.assertEqual(0,priority("保育士募集要領",u+"a.pdf","採用"))
+        self.assertEqual(0,priority("職務経歴書",u+"a.docx","採用"))
+        self.assertGreater(priority("社会教育主事募集要領",u+"a.pdf","採用"),priority("職員採用",u,""))
+
+    def test_akkeshi_regression(self):
+        u="https://city.example/"
+        p=Page(u+"syakaikyouikushuji.pdf","syakaikyouikushuji.pdf",
+               "年齢要件 満40歳以下 北海道厚岸町 職員募集要領〔正職員/社会教育主事〕 募集開始日 令和6年10月4日 募集締切日 合格者が採用予定者数に達するまで 社会教育主事の資格",[],True)
+        h=candidate(p,"社会教育主事募集要領",1982,45)
+        self.assertEqual("年齢要件に注意",h["tag"])
+        self.assertIn("随時",h["deadline"])
+        p=Page(u+"gakugeiin.pdf","gakugeiin.pdf",
+               "学芸員となる資格 満45歳以下 北海道厚岸町 職員募集要領〔学芸員・天文〕 募集締切日 合格者が採用予定者数に達するまで 正職員 生涯学習",[],True)
+        h=candidate(p,"学芸員募集要領",1982,45)
+        self.assertEqual("別資格要確認",h["tag"])
+
+    def test_deadline_closed_and_dates(self):
+        self.assertEqual("2026-12-14",parse_deadline("申込期間 令和8年12月1日(月)～12月14日(月)"))
+        self.assertEqual("2027-01-10",parse_deadline("受付期間 令和8年12月20日~1月10日"))
+        self.assertEqual("",parse_deadline("募集締切日 合格者が採用予定者数に達するまで 応募期限 2027年1月10日"))
+        self.assertEqual("年齢上限対象外の可能性",age_label(["昭和58年4月2日以降"],1982,45))
+        self.assertEqual("年齢条件適合の可能性",age_label(["1981年4月2日以降"],1982,45))
+        self.assertEqual("生年月日・基準日要照合",age_label(["昭和57年4月2日以降"],1982,45))
+        self.assertEqual("年齢条件適合の可能性",age_label(["41～55歳"],1982,45))
+        p=Page("https://city.example/closed","正職員 社会教育主事募集",
+               "正職員 社会教育主事募集 受付期間 令和4年12月1日～12月14日 受付は終了いたしました。",[])
+        self.assertEqual("終了日候補あり",candidate(p,"",1982,45)["tag"])
+
+    def test_mixed_and_dedup(self):
+        u="https://city.example/"
+        links=[("社会教育主事募集要領",u+"a.pdf"),("学芸員募集要領",u+"b.pdf")]
+        index=Page(u+"recruit","職員採用情報",
+                   "正職員 社会教育主事募集要領 学芸員募集要領 土木技師募集要領",links)
+        a=Page(u+"a.pdf","a.pdf","正職員 社会教育主事 募集要領 満40歳以下 募集締切日 合格者が採用予定者数に達するまで",[],True)
+        # Same content at different URL must not create another candidate.
+        alias=Page(u+"alias.pdf","alias.pdf",a.text,[],True)
+        hits=[candidate(x, "",1982,45) for x in (index,a,alias)]
+        self.assertEqual("募集一覧（詳細リンク参照）",hits[0]["tag"])
+        db=sqlite3.connect(":memory:");setup(db)
+        result={"code":"016624","name":"厚岸町","prefecture":"北海道","at":"now","status":"部分確認","hits":hits}
+        changes=record(db,result)
+        self.assertEqual(2,len(changes))
+        self.assertEqual({"募集一覧（詳細リンク参照）","年齢要件に注意"},{x["tag"] for x in changes})
+        self.assertEqual([],record(db,result))
+        # 一覧だけ取得した場合、社会教育主事募集は見逃さず要確認にする。
+        other=sqlite3.connect(":memory:");setup(other)
+        result["hits"]=[hits[0]]
+        changes=record(other,result)
+        self.assertEqual("社会教育主事等・要詳細確認",changes[0]["tag"])
+
+    def test_heading_not_contaminated(self):
+        p=decode_page("https://city.example/","<html><head><title>職員採用情報</title></head><body><main><h1>職員採用情報</h1><h2>最終合格者について</h2><p>社会教育主事募集要領を掲載します。</p></main></body></html>".encode(),"text/html; charset=utf-8")
+        self.assertNotIn("合格者",p.title)
+
+    def test_old_resume_migrates(self):
+        u="https://city.example/"
+        visited=[]
+        class Fake:
+            def __init__(self,*args): pass
+            def close(self): pass
+            def get(self,url):
+                visited.append(url)
+                return Page(url,"職員採用情報","職員採用情報のページ",[])
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=10,depth=2,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        previous={"done_urls":[u],"coverage":["採用"],"pending":[{"url":u+"old","label":"合格者発表","score":90,"depth":1}]}
+        r=crawl(row,[u+"recruit"],[],a,Fake,resume=previous)
+        self.assertIn(u,visited)
+        self.assertIn(u+"recruit",visited)
+        self.assertNotIn(u+"old",visited)
+        self.assertEqual(VERSION,r["version"])
 
 if __name__=="__main__": unittest.main()

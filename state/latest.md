@@ -1,487 +1,159 @@
-# 社会教育系採用監視 v0.5 — 2026-12-31 19:12 JST
+# 社会教育系採用監視 v0.5 — 2026-12-31 19:23 JST
 
-- 対象: 北海道 / 今回自治体巡回 24 / 本文取得 19
-- 確認範囲充足 0 / 部分・未確認 24
+- 対象: 北海道 / 今回自治体巡回 15 / 本文取得 10
+- 確認範囲充足 0 / 部分・未確認 15
 - 累積台帳: 179/179 自治体に巡回記録あり / 確認範囲充足 0 / 未巡回 0
 - 都道府県横断: 1件試行 / 本文取得 1
-- 通知対象の新規・更新候補: 1 件 / 参考・対象外: 8 件（求人の確定数ではありません）
-- リダイレクト重複: 7 件（本文・候補の二重計上を抑制）
-- 今回の入口確認: 採用 11 / 教育 13 / 新着 13
-- 基本巡回完了（今回3入口取得）: 7 / 24
-- 詳細調査未完了: 13 / 詳細対象未確定: 7
-- 本文・リンク差分: 新規 35 / 変更 0 / 変更なし 254
-- 低優先探索省略: 2265 URL（調査範囲外・求人なしとは判定しない）
-- 次回開始: 012271 北海道歌志内市
+- 通知対象の新規・更新候補: 0 件 / 参考・対象外: 0 件（求人の確定数ではありません）
+- リダイレクト重複: 5 件（本文・候補の二重計上を抑制）
+- 今回の入口確認: 採用 7 / 教育 7 / 新着 8
+- 基本巡回完了（今回3入口取得）: 5 / 15
+- 詳細調査未完了: 4 / 詳細対象未確定: 6
+- 本文・リンク差分: 新規 20 / 変更 0 / 変更なし 104
+- 低優先探索省略: 611 URL（調査範囲外・求人なしとは判定しない）
+- 次回開始: 012289 北海道深川市
 
 ## 新規・更新候補
 
-### 新規検出｜北海道 礼文町｜年齢条件相談可（要確認）
-- 公式URL: https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20251007080444.pdf
-- ページ名: 20251007080444.pdf
-- 職種語: 社会教育主事、社会教育士、社会教育事業、社会教育施設
-- 雇用形態: 雇用形態要確認（混在含む）
-- 年齢: 年齢条件は相談可能（応募可否未確定）／満40歳以下
-- 締切候補: 要確認
-- 年齢相談の根拠: 資格を取得見込の方 ・上記のいずれかを満たしている方で 満40歳以下の方(採用日現在) (年齢が該当しない場合はご相談ください) ※次のいずれかに該当する場合は、受験できません。 〇地方公務員法第16条の規定
-- 資格要件の根拠:  業務 内 容 ・社会教育事業に関する業務 ・社会教育施設の管理運営 ・社会教育関連団体の活動に関する業務 ・一般事務 4 応募 要 件 ・社会教育主事任用資格及び社会教育士資格 を有する方 ・社会教育主事任用資格を取得見込の方 ・上記のいずれかを満たしている方で 満40歳以下の方(採用日現在) ( / 育事業に関する業務 ・社会教育施設の管理運営 ・社会教育関連団体の活動に関する業務 ・一般事務 4 応募 要 件 ・社会教育主事任用資格及び社会教育士資格 を有する方 ・社会教育主事任用資格を取得見込の方 ・上記のいずれかを満たしている方で 満40歳以下の方(採用日現在) (年齢が該当しない場
-- 根拠抜粋: 礼文町職員募集のお知らせ 礼文町職員を次のとおり募集いたします。 1 採用区 分 社会教育主事、社会教育士 2 採用人 員 1名 3 業務 内 容 ・社会教育事業に関する業務 ・社会教育施設の管理運営 ・社会教育関連団体の活動に関する業務 ・一般事務 4 応募 要 件 ・社会教育主事任用資格及び社会教育士資格 を有する方 ・社会教育主事任用資格を取得見込の方 ・上記のいずれかを満たしている方で 満40歳以下の方(採用日現在) (年 / 礼文町職員募集のお知らせ 礼文町職員を次のとおり募集いたします。 1 採用区 分 社会教育主事、社会教育士 2 採用人 員 1名 3 業務 内 容 ・社会教育事業に関する業務 ・社会教育施設の管理運営 ・社会教育関連団体の活動に関する業務 ・一般事務 4 応募 要 件 ・社会教育主事任用資格及び社会教育士資格 を有する方 ・社会教育主事任用資格を取得見込の方 ・上記のいずれかを満たしている方で 満40歳以下の方(採用日現在) (年齢が該当しな
-- 給与等: まで郵送 7 送付 先 〒097-1201 礼文郡礼文町大字香深村字ワウシ958-4 礼文町教育委員会社会教育係 8 採用年月日 随時 9 給与、福利厚生等 ・給与は礼文町職員の給与に関する条例等に基づき支給 ・その他期末手当、勤勉手当、通勤手当、扶養手当等 を支給 10 勤務場 所
-- 業務等: 要確認
+通知対象の新規・更新候補は検出されませんでした。未確認範囲は求人なしとは判定しません。
 
 ## 参考・対象外（通知対象外）
 
-- 富良野市｜終了日候補あり｜学芸員｜年齢条件要確認（複数・不明）｜締切要確認｜https://www.city.furano.hokkaido.jp/life/docs/1849527.html
-- 厚岸町｜年齢要件に注意｜社会教育主事｜年齢上限対象外の可能性｜随時・充足まで（継続要確認）｜https://www.akkeshi-town.jp/file/contents/30/41780/syakaikyouikushuji.pdf
-- 厚岸町｜別資格要確認｜学芸員｜年齢条件適合の可能性｜随時・充足まで（継続要確認）｜https://www.akkeshi-town.jp/file/contents/30/47157/gakugeiin.pdf
-- 礼文町｜募集一覧（詳細リンク参照）｜社会教育主事、社会教育士｜年齢条件要確認｜締切要確認｜https://www.town.rebun.hokkaido.jp/hotnews/detail/00003141.html
-- 安平町｜除外候補｜地域学校協働｜年齢条件要確認｜締切要確認｜https://www.town.abira.lg.jp/oshirase/20/21290
-- 安平町｜終了日候補あり｜社会教育主事｜年齢条件要確認｜締切要確認｜https://www.town.abira.lg.jp/oshirase/8/20707
-- 安平町｜除外候補｜地域学校協働｜年齢条件要確認｜締切要確認｜https://www.town.abira.lg.jp/oshirase/20/21317
-- 安平町｜終了日候補あり｜社会教育主事｜年齢条件要確認｜締切要確認｜https://www.town.abira.lg.jp/oshirase/20/20707
+- なし
 
 ## 実行記録（全試行自治体・都道府県）
 
-- 012173 江別市｜部分確認｜16頁／探索残 26｜教育・新着
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 19 / 低優先探索省略 58
-  - 今回入口: 教育・新着 / 未確認入口: 採用
-  - [その他・変更なし] https://www.city.ebetsu.hokkaido.jp/
-  - [教育・変更なし] https://www.city.ebetsu.hokkaido.jp/life/5/11/
-  - [新着・変更なし] https://www.city.ebetsu.hokkaido.jp/soshiki/list1-1.html
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/site/employment/
-  - [教育・変更なし] https://www.city.ebetsu.hokkaido.jp/life/5/11/index-2.html
-  - [教育・変更なし] https://www.city.ebetsu.hokkaido.jp/site/kyouiku/
-  - [教育・変更なし] https://www.city.ebetsu.hokkaido.jp/site/kyouiku/index-2.html
-  - [教育・変更なし] https://www.city.ebetsu.hokkaido.jp/site/kyouiku/113565.html
-  - [教育・変更なし] https://www.city.ebetsu.hokkaido.jp/site/kyouiku/list154.html
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/life/4/27/118/
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/site/employment/157315.html
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/site/employment/156124.html
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/site/employment/143444.html
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/site/employment/99215.html
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/site/employment/139353.html
-  - [採用・変更なし] https://www.city.ebetsu.hokkaido.jp/site/employment/139589.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/employment/154619.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/employment/154628.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/employment/150696.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/employment/list557-1821.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/employment/139622.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/faq/faq5891.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/employment/list556.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/uploaded/attachment/81595.pdf
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/uploaded/attachment/82837.pdf
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/firedep/152230.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/uploaded/attachment/82207.pdf
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/uploaded/attachment/83019.pdf
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/uploaded/attachment/81593.pdf
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/uploaded/attachment/82947.pdf
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/uploaded/attachment/82833.pdf
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/adv/ba.php?id=21&ctg1=118
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/faq/faq5897.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/faq/faq5591.html
-  - 詳細未確認: https://www.city.ebetsu.hokkaido.jp/site/employment/list555.html
-  - 低優先探索省略の例（最大3件）: https://www.city.ebetsu.hokkaido.jp/life/4/ / https://www.city.ebetsu.hokkaido.jp/life/4/28/ / https://www.city.ebetsu.hokkaido.jp/life/5/11/147/
-- 012181 赤平市｜部分確認｜12頁／探索残 0｜採用・教育
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 0 / 低優先探索省略 20
-  - 今回入口: 採用・教育 / 未確認入口: 新着
-  - [その他・変更なし] https://www.city.akabira.hokkaido.jp/
-  - [採用・変更なし] https://www.city.akabira.hokkaido.jp/gyoseimachizukuri/jinji/
-  - [教育・変更なし] https://www.city.akabira.hokkaido.jp/kyoikubunka/shogaigakushu/
-  - [採用・変更なし] https://www.city.akabira.hokkaido.jp/docs/7881.html
-  - [採用・変更なし] https://www.city.akabira.hokkaido.jp/saiyo/
-  - [新着・変更なし] https://www.city.akabira.hokkaido.jp/docs/
-  - [教育・変更なし] https://www.city.akabira.hokkaido.jp/section/syakyo/
-  - [教育・変更なし] https://www.city.akabira.hokkaido.jp/docs/2013012300073.html
-  - [教育・変更なし] https://www.city.akabira.hokkaido.jp/docs/1983.html
-  - [探索・変更なし] https://www.city.akabira.hokkaido.jp/sitemap/
-  - [採用・変更なし] https://www.city.akabira.hokkaido.jp/docs/6514.html
-  - [採用・変更なし] https://www.city.akabira.hokkaido.jp/fs/1/1/8/5/8/1/_/R8__________________.pdf
-  - 未取得: https://www.city.akabira.hokkaido.jp/fs/4/0/2/1/8/_/_6____________.pdf — PDFが35ページ超（手動確認）
-  - 低優先探索省略の例（最大3件）: https://www.city.akabira.hokkaido.jp/bosyu/ / https://www.city.akabira.hokkaido.jp/docs/1239.html / https://www.city.akabira.hokkaido.jp/docs/2013012900082.html
-- 012190 紋別市｜部分確認｜17頁／探索残 20｜教育・新着
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 14 / 低優先探索省略 32
-  - 今回入口: 教育・新着 / 未確認入口: 採用
-  - [その他・変更なし] https://mombetsu.jp/
-  - [教育・変更なし] https://mombetsu.jp/education/?category=104
-  - [新着・変更なし] https://mombetsu.jp/news/
-  - [教育・変更なし] https://mombetsu.jp/education/?category=106
-  - [採用・変更なし] https://mombetsu.jp/news/detail.html?content=3139
-  - [新着・変更なし] https://mombetsu.jp/news/?cat=1
-  - [新着・変更なし] https://mombetsu.jp/news/?cat=2
-  - [教育・変更なし] https://mombetsu.jp/education/?content=5377
-  - [教育・変更なし] https://mombetsu.jp/education/?content=310
-  - [教育・変更なし] https://mombetsu.jp/education/?content=755
-  - [採用・変更なし] https://mombetsu.jp/administration/?category=115
-  - [採用・変更なし] https://mombetsu.jp/news/detail.html?content=3138
-  - [採用・変更なし] https://mombetsu.jp/news/detail.html?content=3140
-  - [採用・変更なし] https://mombetsu.jp/news/detail.html?content=2694
-  - [採用・変更なし] https://mombetsu.jp/news/detail.html?content=2693
-  - [採用・変更なし] https://mombetsu.jp/news/detail.html?content=2692
-  - [採用・変更なし] https://mombetsu.jp/news/detail.html?content=2462
-  - 未取得: https://mombetsu.jp/assets/images/news/news_20261216_184448.pdf — robots.txtで対象外
-  - 詳細未確認: https://mombetsu.jp/news/detail.html?content=2465
-  - 詳細未確認: https://mombetsu.jp/news/detail.html?content=2466
-  - 詳細未確認: https://mombetsu.jp/news/detail.html?content=2403
-  - 詳細未確認: https://mombetsu.jp/news/detail.html?content=2354
-  - 詳細未確認: https://mombetsu.jp/administration/?content=4573
-  - 詳細未確認: https://mombetsu.jp/administration/?category=237
-  - 詳細未確認: https://mombetsu.jp/assets/images/news/news_20261216_181851.pdf
-  - 詳細未確認: https://mombetsu.jp/assets/images/news/news_20261216_185037.pdf
-  - 詳細未確認: https://mombetsu.jp/assets/images/news/news_20260316_111313.pdf
-  - 詳細未確認: https://mombetsu.jp/assets/images/news/news_20260316_111205.pdf
-  - 詳細未確認: https://mombetsu.jp/assets/images/news/news_20260316_111019.pdf
-  - 詳細未確認: https://mombetsu.jp/assets/images/news/news_20251112_152024.pdf
-  - 詳細未確認: https://mombetsu.jp/assets/images/content/content_20230120_213742.pdf
-  - 詳細未確認: https://mombetsu.jp/assets/images/content/content_20230120_213744.pdf
-  - 低優先探索省略の例（最大3件）: https://mombetsu.jp/administration/ / https://mombetsu.jp/administration/?category=115 / https://mombetsu.jp/administration/?category=60
-- 012203 士別市｜部分確認｜2頁／探索残 0｜対象区分未把握
-  - 基本: 未完了 / 詳細対象未確定 / 詳細探索残 0 / 低優先探索省略 1
-  - 今回入口:  / 未確認入口: 採用・教育・新着
-  - [その他・変更なし] https://www.city.shibetsu.lg.jp/
-  - [探索・変更なし] https://www.city.shibetsu.lg.jp/sitemap.html
-  - 低優先探索省略の例（最大3件）: https://www.city.shibetsu.lg.jp/4477.html
-- 012211 名寄市｜未確認｜0頁／探索残 0｜対象区分未把握
-  - 基本: 未完了 / 詳細対象未確定 / 詳細探索残 0 / 低優先探索省略 0
-  - 今回入口:  / 未確認入口: 採用・教育・新着
-  - 未取得: https://www.city.nayoro.lg.jp/ — [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-- 012220 三笠市｜部分確認｜14頁／探索残 12｜新着
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 10 / 低優先探索省略 6
-  - 今回入口: 新着 / 未確認入口: 採用・教育
-  - [その他・変更なし] https://www.city.mikasa.hokkaido.jp/
-  - [新着・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/category/360.html
-  - [新着・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/backnumber/
-  - [教育・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/category/318.html
-  - [教育・変更なし] https://www.city.mikasa.hokkaido.jp/education/
-  - [教育・変更なし] https://www.city.mikasa.hokkaido.jp/education/detail/00001406.html
-  - [採用・新規] https://www.city.mikasa.hokkaido.jp/hotnews/category/6.html
-  - [採用・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/category/107.html
-  - [採用・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/category/480.html
-  - [採用・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/detail/00017795.html
-  - [採用・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/detail/00012308.html
-  - [採用・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/detail/00018157.html
-  - [採用・新規] https://www.city.mikasa.hokkaido.jp/hotnews/detail/00018156.html
-  - [採用・変更なし] https://www.city.mikasa.hokkaido.jp/hotnews/detail/00018146.html
-  - 未取得: https://www.city.mikasa.hokkaido.jp/hotnews/rss.rdf — RSS/XML・対象外文書（募集本文ではない）
-  - 未取得: https://www.city.mikasa.hokkaido.jp/education/category/233.html — Server disconnected without sending a response.
-  - 未取得: https://www.city.mikasa.hokkaido.jp/education/rss.html — RSS/XML・対象外文書（募集本文ではない）
-  - 未取得: https://www.city.mikasa.hokkaido.jp/education/backnumber.html — Server disconnected without sending a response.
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/detail/00018145.html
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/detail/00018144.html
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/detail/00018143.html
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/detail/00018142.html
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/detail/00015964.html
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/files/00018100/00018157/20261223085141.pdf
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/files/00018100/00018156/20261223084457.pdf
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/files/00018100/00018146/20261217203654.pdf
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/contents/phonenum.pdf
-  - 詳細未確認: https://www.city.mikasa.hokkaido.jp/hotnews/detail/00016728.html
-  - 低優先探索省略の例（最大3件）: https://www.city.mikasa.hokkaido.jp/education/category/235.html / https://www.city.mikasa.hokkaido.jp/hotnews/backnumber/?os=10 / https://www.city.mikasa.hokkaido.jp/hotnews/detail/00009057.html
-- 012238 根室市｜未確認｜0頁／探索残 0｜対象区分未把握
-  - 基本: 未完了 / 詳細対象未確定 / 詳細探索残 0 / 低優先探索省略 0
-  - 今回入口:  / 未確認入口: 採用・教育・新着
-  - 未取得: https://www.city.nemuro.hokkaido.jp/ — ページ本文が空または動的レンダリング依存
-- 012246 千歳市｜部分確認｜18頁／探索残 12｜採用・教育・新着
-  - 基本: 完了 / 詳細未完了 / 詳細探索残 5 / 低優先探索省略 246
-  - 今回入口: 採用・教育・新着 / 未確認入口: 
-  - [その他・変更なし] https://www.city.chitose.lg.jp/
-  - [教育・変更なし] https://www.city.chitose.lg.jp/c20/1002623/1002624/index.html
-  - [新着・変更なし] https://www.city.chitose.lg.jp/c30/1002681/index.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c70/1002865/1002866/index.html
-  - [教育・変更なし] https://www.city.chitose.lg.jp/c20/1002623/1002641/index.html
-  - [新着・変更なし] https://www.city.chitose.lg.jp/newslist.html
-  - [教育・新規] https://www.city.chitose.lg.jp/c20/1002623/1002624/1002625/1003960.html
-  - [教育・新規] https://www.city.chitose.lg.jp/c20/1002623/1002624/1002629/1004848.html
-  - [教育・新規] https://www.city.chitose.lg.jp/c20/1002623/1002624/1002629/1004849.html
-  - [教育・新規] https://www.city.chitose.lg.jp/c20/1002623/1002624/1002629/1004901.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c70/1002865/index.html
-  - [採用・新規] https://www.city.chitose.lg.jp/c20/1002623/1002624/1002629/1003237.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c70/1002865/1002866/1002867/index.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c70/1002865/1002866/1002867/1006530.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c70/1002865/1002866/1002867/1006999.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c70/1002865/1002866/1003733.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c70/1002865/1002866/1005532.html
-  - [採用・変更なし] https://www.city.chitose.lg.jp/c60/1002728/1002731/1005273.html
-  - 詳細未確認: https://www.city.chitose.lg.jp/c60/1002728/1002729/1006746.html
-  - 詳細未確認: https://www.city.chitose.lg.jp/_res/projects/default_project/_page_/001/005/273/20261215s.pdf
-  - 詳細未確認: https://www.city.chitose.lg.jp/_res/projects/default_project/_page_/001/006/999/100901.pdf
-  - 詳細未確認: https://www.city.chitose.lg.jp/c70/1002865/1002866/1003976.html
-  - 詳細未確認: https://www.city.chitose.lg.jp/c70/1002865/1002866/1005531.html
-  - 低優先探索省略の例（最大3件）: https://www.city.chitose.lg.jp/_res/projects/default_project/_page_/001/003/960/__7_____6________.pdf / https://www.city.chitose.lg.jp/_res/projects/default_project/_page_/001/003/960/r5_tenkenhyoka.pdf / https://www.city.chitose.lg.jp/_res/projects/default_project/_page_/001/003/960/r6_tenkenhyoka.pdf
-- 012254 滝川市｜部分確認｜16頁／探索残 15｜採用・教育・新着
-  - 基本: 完了 / 詳細未完了 / 詳細探索残 9 / 低優先探索省略 19
-  - 今回入口: 採用・教育・新着 / 未確認入口: 
-  - [探索・変更なし] https://www.city.takikawa.lg.jp/
-  - [教育・変更なし] https://www.city.takikawa.lg.jp/site/kyouiku-top/
-  - [新着・変更なし] https://www.city.takikawa.lg.jp/site/kyouiku-top/list105-353.html
-  - [採用・変更なし] https://www.city.takikawa.lg.jp/soshiki/list7-1.html
-  - [教育・変更なし] https://www.city.takikawa.lg.jp/site/syakaikyouiku/
-  - [教育・変更なし] https://www.city.takikawa.lg.jp/site/syakaikyouiku/list122-404.html
-  - [新着・変更なし] https://www.city.takikawa.lg.jp/soshiki/list1-1.html
-  - [教育・新規] https://www.city.takikawa.lg.jp/site/kyouiku-top/2769.html
-  - [採用・変更なし] https://www.city.takikawa.lg.jp/page/27938.html
-  - [その他・変更なし] https://www.city.takikawa.lg.jp/uploaded/attachment/21316.pdf
-  - [採用・変更なし] https://www.city.takikawa.lg.jp/page/27921.html
-  - [採用・変更なし] https://www.city.takikawa.lg.jp/page/27937.html
-  - [採用・変更なし] https://www.city.takikawa.lg.jp/page/27936.html
-  - [採用・変更なし] https://www.city.takikawa.lg.jp/page/27783.html
-  - [採用・変更なし] https://www.city.takikawa.lg.jp/page/20831.html
-  - [その他・変更なし] https://www.city.takikawa.lg.jp/uploaded/attachment/21310.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/uploaded/attachment/21313.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/uploaded/attachment/21304.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/uploaded/attachment/21314.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/uploaded/attachment/21292.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/uploaded/attachment/19581.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/uploaded/attachment/20493.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/uploaded/attachment/17772.pdf
-  - 詳細未確認: https://www.city.takikawa.lg.jp/page/1368.html
-  - 詳細未確認: https://www.city.takikawa.lg.jp/site/kyoikusoumuka/19020.html
-  - 低優先探索省略の例（最大3件）: https://www.city.takikawa.lg.jp/life/6/ / https://www.city.takikawa.lg.jp/page/1368.html / https://www.city.takikawa.lg.jp/page/14956.html
-- 012262 砂川市｜部分確認｜18頁／探索残 9｜教育・新着
-  - 基本: 未完了 / 詳細候補確認済 / 詳細探索残 0 / 低優先探索省略 610
-  - 今回入口: 教育・新着 / 未確認入口: 採用
-  - [その他・変更なし] https://www.city.sunagawa.hokkaido.jp/
-  - [教育・変更なし] https://www.city.sunagawa.hokkaido.jp/kosodate_kyouiku/syakaikyouiku/index.html
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/shisei/news/index.html
-  - [教育・変更なし] https://www.city.sunagawa.hokkaido.jp/soshiki_shigoto/kyouikuiinkai_shakaikyouiku/index.html
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/kosodate_kyouiku/news/index.html
-  - [教育・変更なし] https://www.city.sunagawa.hokkaido.jp/kosodate_kyouiku/syakaikyouiku/
-  - [教育・変更なし] https://www.city.sunagawa.hokkaido.jp/soshiki_shigoto/kyouikuiinkai_shakaikyouiku/
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/kosodate_kyouiku/news/
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/shisei/news/
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/update/index.html
-  - [採用・変更なし] https://www.city.sunagawa.hokkaido.jp/shisei/shiyakusho_shokuin/syokuinbosyu.html
-  - [採用・変更なし] https://www.city.sunagawa.hokkaido.jp/mayor/shichoudousei-/2026/3/2026-0401-1046-25.html
-  - [採用・変更なし] https://www.city.sunagawa.hokkaido.jp/mayor/shichoudousei-/2025/3/2025-0407-1335-25.html
-  - [採用・変更なし] https://www.city.sunagawa.hokkaido.jp/mayor/shichoudousei-/2024/3/2024-0403-0909-25.html
-  - [探索・変更なし] https://www.city.sunagawa.hokkaido.jp/sunagawashiyakusho_annai/cyousyaannai-furoagaido.html
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/update/
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/sangyou/nougyouiinkai/news.html
-  - [新着・変更なし] https://www.city.sunagawa.hokkaido.jp/sangyou/news/index.html
-  - 低優先探索省略の例（最大3件）: https://www.city.sunagawa.hokkaido.jp/data_sunagawa/juuminkihondaichoujinkou/2020.html / https://www.city.sunagawa.hokkaido.jp/data_sunagawa/juuminkihondaichoujinkou/2021.html / https://www.city.sunagawa.hokkaido.jp/data_sunagawa/juuminkihondaichoujinkou/2022.html
-- 012343 北広島市｜部分確認｜17頁／探索残 6｜採用・教育・新着
-  - 基本: 完了 / 詳細未完了 / 詳細探索残 0 / 低優先探索省略 59
-  - 今回入口: 採用・教育・新着 / 未確認入口: 
-  - [その他・変更なし] https://www.city.kitahiroshima.hokkaido.jp/
-  - [新着・変更なし] https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/489.html
-  - [教育・変更なし] https://www.city.kitahiroshima.hokkaido.jp/hotnews/group/15.html
-  - [教育・変更なし] https://www.city.kitahiroshima.hokkaido.jp/kyoiku/
-  - [探索・変更なし] https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/47.html
-  - [採用・新規] https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/380.html
-  - [教育・変更なし] https://www.city.kitahiroshima.hokkaido.jp/kyoiku/category/552.html
-  - [教育・変更なし] https://www.city.kitahiroshima.hokkaido.jp/hotnews/group/
-  - [教育・変更なし] https://www.city.kitahiroshima.hokkaido.jp/kyoiku/category/565.html
-  - [教育・新規] https://www.city.kitahiroshima.hokkaido.jp/hotnews/group/98.html
-  - [採用・変更なし] https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00161166.html
-  - [採用・変更なし] https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00004307.html
-  - [採用・新規] https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00135469.html
-  - [採用・新規] https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00008508.html
-  - [採用・新規] https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00149076.html
-  - [採用・新規] https://www.city.kitahiroshima.hokkaido.jp/hotnews/files/00135400/00135469/2026_pamphlet.pdf
-  - [その他・変更なし] https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html
-  - 未取得: http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html — HTTPのみのURL（要確認）: http://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00124157.html
-  - 低優先探索省略の例（最大3件）: https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/37.html / https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/47.html / https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/5.html
-- 012297 富良野市｜部分確認｜18頁／探索残 12｜採用
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 12 / 低優先探索省略 497
-  - 今回入口: 採用 / 未確認入口: 教育・新着
-  - [その他・変更なし] https://www.city.furano.hokkaido.jp/
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/life/gyosei/shokuinsaiyou/
-  - [探索・変更なし] https://www.city.furano.hokkaido.jp/life/docs/2015011900087.html
-  - [新着・変更なし] https://www.city.furano.hokkaido.jp/life/gyosei/city_oshirase/
-  - [探索・変更なし] https://www.city.furano.hokkaido.jp/life/docs/121453.html
-  - [探索・変更なし] https://www.city.furano.hokkaido.jp/life/docs/2015022300128.html
-  - [探索・変更なし] https://www.city.furano.hokkaido.jp/life/docs/1723793.html
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/life/docs/1849527.html
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/life/docs/2332342.html
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/life/docs/2158811.html
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/life/docs/686850.html
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/life/docs/1921367.html
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/fs/7/2/0/1/1/_/2026furano_saiyouyouryou.pdf
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/life/zokusei/bosyu/
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/fs/7/5/4/2/9/_/R9.4.1_____________12______.pdf
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/fs/7/4/3/4/9/_/R9.1.1____________.pdf
-  - [採用・変更なし] https://www.city.furano.hokkaido.jp/fs/7/4/0/6/6/_/R9.4.1____________.pdf
-  - [その他・変更なし] https://www.city.furano.hokkaido.jp/life/docs/2464290.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/2433619.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/2210858.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/2167296.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/784659.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/2249901.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/9296.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/2195431.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/2015011900018.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/1925346.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/533153.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/8841.html
-  - 詳細未確認: https://www.city.furano.hokkaido.jp/life/docs/1741470.html
-  - 低優先探索省略の例（最大3件）: https://www.city.furano.hokkaido.jp/life/docs/1000903.html / https://www.city.furano.hokkaido.jp/life/docs/100455.html / https://www.city.furano.hokkaido.jp/life/docs/1014063.html
-- 012271 歌志内市｜部分確認｜13頁／探索残 17｜採用・新着
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 17 / 低優先探索省略 83
+- 012271 歌志内市｜部分確認｜14頁／探索残 6｜採用・新着
+  - 基本: 未完了 / 詳細未完了 / 詳細探索残 6 / 低優先探索省略 5
   - 今回入口: 採用・新着 / 未確認入口: 教育
   - [その他・変更なし] https://www.city.utashinai.hokkaido.jp/
-  - [採用・新規] https://www.city.utashinai.hokkaido.jp/hotnews/category/230.html
-  - [新着・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/backnumber/
-  - [教育・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/category/153.html
-  - [教育・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/detail/00000290.html
-  - [探索・新規] https://www.city.utashinai.hokkaido.jp/hotnews/sitemap/
-  - [新着・新規] https://www.city.utashinai.hokkaido.jp/hotnews/category/170.html
-  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/detail/00004754.html
-  - [探索・新規] https://www.city.utashinai.hokkaido.jp/hotnews/group/
-  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/group/48.html
-  - [採用・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/detail/00004827.html
-  - [採用・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/category/233.html
-  - [採用・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/files/00004800/00004827/20261221163038.pdf
+  - [新着・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/category/170.html
+  - [採用・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/category/230.html
+  - [教育・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/03_h27katudouzyoukyou.pdf
+  - [教育・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h26_c.pdf
+  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h25_c.pdf
+  - [教育・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/24_03_dai1.pdf
+  - [教育・変更なし] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/23_03_dai1.pdf
+  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/22_03_dai1.pdf
+  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/21_03_dai1.pdf
+  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/20_03_dai1.pdf
+  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/01_h27gaiyou.pdf
+  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h26_a.pdf
+  - [教育・新規] https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h25_a.pdf
   - 未取得: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/20210202161120.pdf — PDFが35ページ超（手動確認）
   - 未取得: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/20200206085742.pdf — PDFが35ページ超（手動確認）
   - 未取得: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/20190204145636.pdf — PDFが35ページ超（手動確認）
   - 未取得: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h28_houkokusyo.pdf — PDFが35ページ超（手動確認）
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/03_h27katudouzyoukyou.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h26_c.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h25_c.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/24_03_dai1.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/23_03_dai1.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/22_03_dai1.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/21_03_dai1.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/20_03_dai1.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/01_h27gaiyou.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h26_a.pdf
-  - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/h25_a.pdf
   - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/24_01_gaiyo.pdf
   - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/23_01_gaiyo.pdf
   - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/22_01_gaiyo.pdf
   - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/21_01_gaiyo.pdf
   - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00000200/00000290/20_01_gaiyo.pdf
   - 詳細未確認: https://www.city.utashinai.hokkaido.jp/hotnews/files/00004700/00004754/20260818163559.pdf
-  - 低優先探索省略の例（最大3件）: https://www.city.utashinai.hokkaido.jp/hotnews/backnumber/?os=10 / https://www.city.utashinai.hokkaido.jp/hotnews/category/145.html / https://www.city.utashinai.hokkaido.jp/hotnews/category/147.html
-- 013323 福島町｜部分確認｜1頁／探索残 0｜対象区分未把握
+  - 低優先探索省略の例（最大3件）: https://www.city.utashinai.hokkaido.jp/hotnews/category/145.html / https://www.city.utashinai.hokkaido.jp/hotnews/category/147.html / https://www.city.utashinai.hokkaido.jp/hotnews/category/157.html
+- 013331 知内町｜部分確認｜18頁／探索残 2｜採用・教育・新着
+  - 基本: 完了 / 詳細未完了 / 詳細探索残 1 / 低優先探索省略 231
+  - 今回入口: 採用・教育・新着 / 未確認入口: 
+  - [その他・変更なし] https://www.town.shiriuchi.hokkaido.jp/
+  - [新着・変更なし] https://www.town.shiriuchi.hokkaido.jp/chosei/hasshin/oshirase/
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/chosei/jinji/saiyou/
+  - [教育・変更なし] https://www.town.shiriuchi.hokkaido.jp/kyoiku/shakai/
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/chosei/jinji/saiyou/index.html
+  - [新着・変更なし] https://www.town.shiriuchi.hokkaido.jp/whatsnew.html
+  - [その他・変更なし] https://www.town.shiriuchi.hokkaido.jp/kyoiku/
+  - [教育・変更なし] https://www.town.shiriuchi.hokkaido.jp/kyoiku/library/
+  - [探索・変更なし] https://www.town.shiriuchi.hokkaido.jp/chosei/
+  - [探索・変更なし] https://www.town.shiriuchi.hokkaido.jp/sitemap.html
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/chosei/jinji/saiyou/r9syakaijin0402.html
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/chosei/jinji/saiyou/kyujin_site.html
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/kurashi/employment/mod_recruitment.html
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/kurashi/employment/kyujin.html
+  - [採用・新規] https://www.town.shiriuchi.hokkaido.jp/kurashi/employment/kyujinjoho.html
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/files/00009000/00009036/20261210094245.pdf
+  - [採用・変更なし] https://www.town.shiriuchi.hokkaido.jp/files/00009000/00009036/20261210093740.pdf
+  - [採用・新規] https://www.town.shiriuchi.hokkaido.jp/files/00002600/00002647/20261111102152.pdf
+  - 詳細未確認: https://www.town.shiriuchi.hokkaido.jp/files/00002600/00002647/20261130181518.pdf
+  - 低優先探索省略の例（最大3件）: https://www.town.shiriuchi.hokkaido.jp/about/furusatokai.html / https://www.town.shiriuchi.hokkaido.jp/about/shisetsu/ / https://www.town.shiriuchi.hokkaido.jp/about/shisetsu/bunka/chuokominkan.html
+- 013471 長万部町｜未確認｜0頁／探索残 0｜対象区分未把握
   - 基本: 未完了 / 詳細対象未確定 / 詳細探索残 0 / 低優先探索省略 0
   - 今回入口:  / 未確認入口: 採用・教育・新着
-  - [その他・変更なし] https://www.town.fukushima.hokkaido.jp/
-- 013048 新篠津村｜部分確認｜17頁／探索残 9｜教育・新着
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 0 / 低優先探索省略 138
-  - 今回入口: 教育・新着 / 未確認入口: 採用
-  - [その他・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/61.html
-  - [新着・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/74.html
-  - [新着・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/80.html
-  - [新着・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/backnumber/
-  - [探索・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/sitemap/
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003882.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003874.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003838.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003811.html
-  - [採用・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/16.html
-  - [採用・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003201.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003764.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003753.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003729.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003719.html
-  - [教育・変更なし] https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00003713.html
-  - 未取得: https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files//00001600/00001617/20230127171138.pdf — PDFが35ページ超（手動確認）
-  - 低優先探索省略の例（最大3件）: https://www.vill.shinshinotsu.hokkaido.jp/hotnews/backnumber/?os=10 / https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/100.html / https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/101.html
-- 013315 松前町｜部分確認｜18頁／探索残 39｜採用・教育・新着
-  - 基本: 完了 / 詳細未完了 / 詳細探索残 39 / 低優先探索省略 37
-  - 今回入口: 採用・教育・新着 / 未確認入口: 
-  - [その他・変更なし] https://www.town.matsumae.hokkaido.jp/
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/category/179.html
-  - [教育・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/category/355.html
-  - [教育・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/detail/00000224.html
-  - [新着・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/backnumber/
-  - [教育・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/category/110.html
-  - [探索・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/category/5.html
-  - [探索・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/sitemap/
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/detail/00003084.html
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/detail/00002415.html
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/detail/00002310.html
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/detail/00000122.html
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/detail/00002788.html
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261028164845.pdf
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132303.pdf
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132332.pdf
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132354.pdf
-  - [採用・変更なし] https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132423.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132449.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261214161121.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261214161150.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250917133735.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250917133842.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20261118103338.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929133758.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617155709.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617154757.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132633.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132657.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260716145207.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132732.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132754.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132816.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132837.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929133444.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630093958.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094048.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094150.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630094221.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260813162803.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260519162102.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20251204092014.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20251007104242.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260319140922.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132930.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260929132959.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260917105050.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260617155431.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260826090902.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155459.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155534.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20260909155558.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630100745.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250630100822.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00000100/00000122/20250603.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00002700/00002788/20250702153524.pdf
-  - 詳細未確認: https://www.town.matsumae.hokkaido.jp/hotnews/files/00002700/00002788/20250703171051.pdf
-  - 低優先探索省略の例（最大3件）: https://www.town.matsumae.hokkaido.jp/hotnews/backnumber/?os=15 / https://www.town.matsumae.hokkaido.jp/hotnews/category/110.html / https://www.town.matsumae.hokkaido.jp/hotnews/category/5.html
-- 013340 木古内町｜部分確認｜18頁／探索残 3｜対象区分未把握
-  - 基本: 未完了 / 詳細候補確認済 / 詳細探索残 0 / 低優先探索省略 85
+  - 未取得: https://www.town.oshamambe.lg.jp/ — Client error '403 Forbidden' for url 'https://www.town.oshamambe.lg.jp/robots.txt'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+- 013439 鹿部町｜部分確認｜4頁／探索残 0｜新着
+  - 基本: 未完了 / 詳細未完了 / 詳細探索残 0 / 低優先探索省略 5
+  - 今回入口: 新着 / 未確認入口: 採用・教育
+  - [その他・変更なし] https://www.town.shikabe.lg.jp/
+  - [新着・変更なし] https://www.town.shikabe.lg.jp/choseijoho/oshirase/index.html
+  - [探索・変更なし] https://www.town.shikabe.lg.jp/choseijoho/index.html
+  - [探索・変更なし] https://www.town.shikabe.lg.jp/sitemap.html
+  - 未取得: https://www.town.shikabe.lg.jp/soshiki/shogai_gakushu/index.html — ページ本文が空または動的レンダリング依存
+  - 未取得: https://www.town.shikabe.lg.jp/choseijoho/jinji_saiyo_shokuin/index.html — ページ本文が空または動的レンダリング依存
+  - 低優先探索省略の例（最大3件）: https://www.town.shikabe.lg.jp/choseijoho/index.html / https://www.town.shikabe.lg.jp/choseijoho/jinji_saiyo_shokuin/jinjiunei/index.html / https://www.town.shikabe.lg.jp/kanko_bunka_sports/index.html
+- 013633 厚沢部町｜未確認｜0頁／探索残 0｜対象区分未把握
+  - 基本: 未完了 / 詳細対象未確定 / 詳細探索残 0 / 低優先探索省略 0
   - 今回入口:  / 未確認入口: 採用・教育・新着
-  - [その他・変更なし] https://www.town.kikonai.hokkaido.jp/
-  - [新着・変更なし] https://www.town.kikonai.hokkaido.jp/whatsnew.html
-  - [探索・変更なし] https://www.town.kikonai.hokkaido.jp/gyosei/
-  - [新着・変更なし] https://www.town.kikonai.hokkaido.jp/gyosei/whatsnew.html
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/gyosei/nyusatsu/kyoikuhppuropo.html
-  - [探索・変更なし] https://www.town.kikonai.hokkaido.jp/sitemap.html
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/kurashi/kyoiku/websiteopen.html
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/kurashi/kyoiku/hoikuengakko/gakko/kyoukasyosaitaku.html
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/group/group_26.html
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/group/group_25.html
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/files/00005300/00005368/%E5%85%AC%E5%8B%9F%E8%A6%81%E9%A0%98ver2.pdf
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/files/00005300/00005368/%E4%BB%95%E6%A7%98%E6%9B%B8ver2.pdf
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/files/00005300/00005368/%E4%BC%81%E7%94%BB%E6%9B%B8%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%98.pdf
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/files/00005300/00005368/%E7%B5%90%E6%9E%9C%E6%A6%82%E8%A6%81.pdf
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/files/00005300/00005368/%E9%81%B8%E5%AE%9A%E5%A7%94%E5%93%A1%E4%BC%9A%E8%A6%81%E9%A0%98.pdf
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/files/00005300/00005368/%E8%A9%95%E4%BE%A1%E3%82%B7%E3%83%BC%E3%83%88.pdf
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/kyoikuiinkai/
-  - [教育・変更なし] https://www.town.kikonai.hokkaido.jp/kyoikuiinkai/about/
-  - 低優先探索省略の例（最大3件）: https://www.town.kikonai.hokkaido.jp/access/kikonaiickaitsu.html / https://www.town.kikonai.hokkaido.jp/gikai/gikaidayori/1317/ / https://www.town.kikonai.hokkaido.jp/gikai/gikaidayori/1822.html
-- 013030 当別町｜部分確認｜18頁／探索残 13｜採用・教育
-  - 基本: 未完了 / 詳細候補確認済 / 詳細探索残 0 / 低優先探索省略 40
+  - 未取得: https://www.town.assabu.lg.jp/ — Client error '403 Forbidden' for url 'https://www.town.assabu.lg.jp/robots.txt'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+- 013374 七飯町｜部分確認｜15頁／探索残 5｜教育・新着
+  - 基本: 未完了 / 詳細候補確認済 / 詳細探索残 0 / 低優先探索省略 25
+  - 今回入口: 教育・新着 / 未確認入口: 採用
+  - [その他・変更なし] https://www.town.nanae.hokkaido.jp/
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/
+  - [新着・変更なし] https://www.town.nanae.hokkaido.jp/hotnews/category/392.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/category/340.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/hotnews/category/213.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00018437.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00014254.html
+  - [採用・変更なし] https://www.town.nanae.hokkaido.jp/hotnews/category/409.html
+  - [採用・変更なし] https://www.town.nanae.hokkaido.jp/hotnews/detail/00004102.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00016540.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00018554.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00018493.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00018546.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00018545.html
+  - [教育・変更なし] https://www.town.nanae.hokkaido.jp/education/detail/00018543.html
+  - 未取得: http://www.town.nanae.hokkaido.jp/education/ — HTTPのみのURL（要確認）: http://www.town.nanae.hokkaido.jp/education/
+  - 低優先探索省略の例（最大3件）: http://www.town.nanae.hokkaido.jp/education/ / https://www.town.nanae.hokkaido.jp/education/backnumber.html / https://www.town.nanae.hokkaido.jp/education/category/700.html
+- 013455 森町｜部分確認｜13頁／探索残 0｜採用・教育・新着
+  - 基本: 完了 / 詳細候補確認済 / 詳細探索残 0 / 低優先探索省略 14
+  - 今回入口: 採用・教育・新着 / 未確認入口: 
+  - [その他・変更なし] https://www.town.hokkaido-mori.lg.jp/
+  - [採用・変更なし] https://www.town.hokkaido-mori.lg.jp/gyoseijoho/jinji-saiyo-shokuin/1/index.html
+  - [教育・変更なし] https://www.town.hokkaido-mori.lg.jp/soshiki/shakaikyoiku/index.html
+  - [採用・変更なし] https://www.town.hokkaido-mori.lg.jp/saiyo.html
+  - [教育・変更なし] https://www.town.hokkaido-mori.lg.jp/soshiki/shakaikyoiku/shakaikyouiku/index.html
+  - [新着・変更なし] https://www.town.hokkaido-mori.lg.jp/news.html
+  - [その他・変更なし] https://www.town.hokkaido-mori.lg.jp/kanko-bunka-sports/index.html
+  - [探索・変更なし] https://www.town.hokkaido-mori.lg.jp/gyoseijoho/index.html
+  - [探索・変更なし] https://www.town.hokkaido-mori.lg.jp/soshiki/index.html
+  - [探索・変更なし] https://www.town.hokkaido-mori.lg.jp/sitemap.html
+  - [採用・変更なし] https://www.town.hokkaido-mori.lg.jp/gyoseijoho/jinji-saiyo-shokuin/1/3161.html
+  - [採用・変更なし] https://www.town.hokkaido-mori.lg.jp/gyoseijoho/jinji-saiyo-shokuin/index.html
+  - [採用・変更なし] https://www.town.hokkaido-mori.lg.jp/material/files/group/28/saiyousikenn.pdf
+  - 低優先探索省略の例（最大3件）: http://www.town.hokkaido-mori.lg.jp/kanko-bunka-sports/bunka-sportsgasshukuyuchisuishinhojokin/index.html / http://www.town.hokkaido-mori.lg.jp/kanko-bunka-sports/kominkan/index.html / https://www.town.hokkaido-mori.lg.jp/3275.html
+- 013706 今金町｜部分確認｜1頁／探索残 0｜対象区分未把握
+  - 基本: 未完了 / 詳細対象未確定 / 詳細探索残 0 / 低優先探索省略 0
+  - 今回入口:  / 未確認入口: 採用・教育・新着
+  - [その他・変更なし] https://www.town.imakane.lg.jp/
+- 013463 八雲町｜部分確認｜15頁／探索残 0｜採用・教育
+  - 基本: 未完了 / 詳細候補確認済 / 詳細探索残 0 / 低優先探索省略 42
   - 今回入口: 採用・教育 / 未確認入口: 新着
-  - [その他・変更なし] https://www.town.tobetsu.hokkaido.jp/
-  - [採用・変更なし] https://www.town.tobetsu.hokkaido.jp/life/4/71/106/
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/life/9/45/
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/life/9/48/
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/life/9/45/index-2.html
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/52387.html
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/soshiki/8.html
-  - [教育・新規] https://www.town.tobetsu.hokkaido.jp/soshiki/syakai/
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/life/9/45/187/
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/13600.html
-  - [探索・変更なし] https://www.town.tobetsu.hokkaido.jp/life/4/27/
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/13207.html
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/8949.html
-  - [教育・変更なし] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/38154.html
-  - [教育・新規] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/14788.html
-  - [教育・新規] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/12041.html
-  - [教育・新規] https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/list33-377.html
-  - 低優先探索省略の例（最大3件）: https://www.town.tobetsu.hokkaido.jp/life/4/27/ / https://www.town.tobetsu.hokkaido.jp/life/4/27/110/ / https://www.town.tobetsu.hokkaido.jp/life/4/27/index-2.html
+  - [その他・変更なし] https://www.town.yakumo.lg.jp/
+  - [採用・変更なし] https://www.town.yakumo.lg.jp/life/3/23/94/
+  - [教育・変更なし] https://www.town.yakumo.lg.jp/soshiki/2.html
+  - [教育・変更なし] https://www.town.yakumo.lg.jp/soshiki/syakyo/
+  - [新着・変更なし] https://www.town.yakumo.lg.jp/soshiki/list1-1.html
+  - [教育・変更なし] https://www.town.yakumo.lg.jp/site/kyoiku/
+  - [教育・変更なし] https://www.town.yakumo.lg.jp/blog/socialeducation/
+  - [教育・変更なし] https://www.town.yakumo.lg.jp/soshiki/syakyo/iindayori.html
+  - [採用・変更なし] https://www.town.yakumo.lg.jp/soshiki/soumu/syakaikyouikusyuji202401.html
+  - [採用・変更なし] https://www.town.yakumo.lg.jp/soshiki/soumu/bosyu2026122116.html
+  - [採用・変更なし] https://www.town.yakumo.lg.jp/life/3/23/
+  - [教育・変更なし] https://www.town.yakumo.lg.jp/soshiki/syakyo/content0957.html
+  - [探索・変更なし] https://www.town.yakumo.lg.jp/sitemap.html
+  - [探索・変更なし] https://www.town.yakumo.lg.jp/life/3/
+  - [探索・変更なし] https://www.town.yakumo.lg.jp/life/4/
+  - 低優先探索省略の例（最大3件）: https://town.yakumo.lg.jp/soshiki/syakyo/ykmgk.html / https://www.town.yakumo.lg.jp/blog/socialeducation/index.php/2024/11/06/968/ / https://www.town.yakumo.lg.jp/blog/socialeducation/index.php/2024/11/14/979/
 - 015121 浜頓別町｜未確認｜0頁／探索残 0｜対象区分未把握
   - 基本: 未完了 / 詳細対象未確定 / 詳細探索残 0 / 低優先探索省略 0
   - 今回入口:  / 未確認入口: 採用・教育・新着
@@ -517,58 +189,42 @@
   - 未取得: https://www.townhamanaka.jp/ — 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
   - 未取得: https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html — 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
   - 未取得: https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/ — 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-- 015172 礼文町｜部分確認｜15頁／探索残 3｜採用・教育・新着
-  - 基本: 完了 / 詳細未完了 / 詳細探索残 2 / 低優先探索省略 68
+- 015172 礼文町｜部分確認｜10頁／探索残 0｜採用・教育・新着
+  - 基本: 完了 / 詳細候補確認済 / 詳細探索残 0 / 低優先探索省略 18
   - 今回入口: 採用・教育・新着 / 未確認入口: 
   - [その他・変更なし] https://www.town.rebun.hokkaido.jp/
   - [採用・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/category/117.html
   - [教育・変更なし] https://www.town.rebun.hokkaido.jp/kyoiku/
   - [新着・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/backnumber/
+  - [教育・変更なし] https://www.town.rebun.hokkaido.jp/kyoiku/category/199.html
   - [新着・変更なし] https://www.town.rebun.hokkaido.jp/kyoiku/category/200.html
-  - [教育・新規] https://www.town.rebun.hokkaido.jp/kyoiku/category/199.html
-  - [教育・変更なし] https://www.town.rebun.hokkaido.jp/kyoiku/backnumber.html
-  - [探索・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/sitemap/
-  - [採用・新規] https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20251007080444.pdf
-  - [採用・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/detail/00003141.html
-  - [採用・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/detail/00003461.html
-  - [採用・変更なし] https://www.town.rebun.hokkaido.jp/iju/detail/00002017.html
-  - [採用・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20251023174619.pdf
-  - [採用・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/files/00003400/00003461/20261111201613.pdf
-  - [その他・新規] https://www.town.rebun.hokkaido.jp/hotnews/detail/00003089.html
+  - [採用・変更なし] https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20251007080444.pdf
+  - [採用・新規] https://www.town.rebun.hokkaido.jp/hotnews/files/00003000/00003089/20260604111826.pdf
+  - [その他・新規] https://www.town.rebun.hokkaido.jp/hotnews/detail/00003088.html
+  - [採用・新規] https://www.town.rebun.hokkaido.jp/hotnews/files/00003000/00003088/20260604111915.pdf
   - 未取得: http://www.town.rebun.hokkaido.jp/kyoiku/ — HTTPのみのURL（要確認）: http://www.town.rebun.hokkaido.jp/kyoiku/
-  - 詳細未確認: https://www.town.rebun.hokkaido.jp/hotnews/files/00003000/00003089/20260604111826.pdf
-  - 詳細未確認: https://www.town.rebun.hokkaido.jp/hotnews/detail/00003088.html
-  - 低優先探索省略の例（最大3件）: https://www.town.rebun.hokkaido.jp/banner_click.php?url=%2Fkyoiku%2Fdetail%2F00000518.html&id=12&type=5 / https://www.town.rebun.hokkaido.jp/hotnews/backnumber/?os=20 / https://www.town.rebun.hokkaido.jp/hotnews/category/197.html
-- 015857 安平町｜部分確認｜18頁／探索残 18｜採用・教育・新着
-  - 基本: 完了 / 詳細未完了 / 詳細探索残 16 / 低優先探索省略 148
+  - 低優先探索省略の例（最大3件）: https://www.town.rebun.hokkaido.jp/banner_click.php?url=%2Fkyoiku%2Fdetail%2F00000518.html&id=12&type=5 / https://www.town.rebun.hokkaido.jp/hotnews/backnumber/?os=20 / https://www.town.rebun.hokkaido.jp/hotnews/detail/00000193.html
+- 015857 安平町｜部分確認｜18頁／探索残 7｜採用・教育・新着
+  - 基本: 完了 / 詳細未完了 / 詳細探索残 7 / 低優先探索省略 155
   - 今回入口: 採用・教育・新着 / 未確認入口: 
   - [その他・変更なし] https://www.town.abira.lg.jp/
   - [採用・変更なし] https://www.town.abira.lg.jp/gyosei/saiyo
   - [教育・変更なし] https://www.town.abira.lg.jp/kosodate/kyoikuiinkai
   - [新着・変更なし] https://www.town.abira.lg.jp/oshirase
-  - [採用・新規] https://www.town.abira.lg.jp/oshirase/gyosei/saiyo
+  - [教育・変更なし] https://www.town.abira.lg.jp/kosodate/s-guide/social
   - [教育・変更なし] https://www.town.abira.lg.jp/oshirase/gyosei/ka/kyoiku
-  - [教育・変更なし] https://www.town.abira.lg.jp/kosodate/kyoiku
-  - [新着・新規] https://www.town.abira.lg.jp/oshirase/kosodate
-  - [教育・新規] https://www.town.abira.lg.jp/kosodate/s-guide
-  - [教育・新規] https://www.town.abira.lg.jp/kosodate/s-guide/social
-  - [新着・変更なし] https://www.town.abira.lg.jp/oshirase/20/21290
-  - [採用・変更なし] https://www.town.abira.lg.jp/oshirase/8/20707
-  - [新着・変更なし] https://www.town.abira.lg.jp/oshirase/20/21317
-  - [採用・新規] https://www.town.abira.lg.jp/oshirase/20/21150
-  - [採用・新規] https://www.town.abira.lg.jp/oshirase/20/20707
-  - [採用・新規] https://www.town.abira.lg.jp/oshirase/20/20429
-  - [採用・新規] https://www.town.abira.lg.jp/gyosei/saiyo/faq
-  - [採用・変更なし] https://www.town.abira.lg.jp/oshirase/8/21150
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/8/20969
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/8/20429
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/8/20751
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/8/20705
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/8/20642
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/8/20327
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/20/20751
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/20/20705
-  - 詳細未確認: https://www.town.abira.lg.jp/oshirase/20/20642
+  - [新着・変更なし] https://www.town.abira.lg.jp/oshirase/kosodate
+  - [探索・新規] https://www.town.abira.lg.jp/sitemap
+  - [探索・新規] https://www.town.abira.lg.jp/gyosei/soshiki
+  - [採用・変更なし] https://www.town.abira.lg.jp/oshirase/8/20969
+  - [採用・変更なし] https://www.town.abira.lg.jp/oshirase/8/20429
+  - [採用・変更なし] https://www.town.abira.lg.jp/oshirase/8/20751
+  - [採用・新規] https://www.town.abira.lg.jp/oshirase/8/20705
+  - [採用・新規] https://www.town.abira.lg.jp/oshirase/8/20642
+  - [採用・新規] https://www.town.abira.lg.jp/oshirase/8/20327
+  - [採用・新規] https://www.town.abira.lg.jp/oshirase/20/20751
+  - [採用・新規] https://www.town.abira.lg.jp/oshirase/20/20705
+  - [採用・新規] https://www.town.abira.lg.jp/oshirase/20/20642
   - 詳細未確認: https://www.town.abira.lg.jp/oshirase/20/20327
   - 詳細未確認: https://www.town.abira.lg.jp/oshirase/20/20168
   - 詳細未確認: https://www.town.abira.lg.jp/oshirase/20/19966
@@ -577,18 +233,11 @@
   - 詳細未確認: https://www.town.abira.lg.jp/oshirase/35/20969
   - 詳細未確認: https://www.town.abira.lg.jp//webopen/info/21290/youkou.pdf
   - 低優先探索省略の例（最大3件）: https://www.town.abira.lg.jp/gyosei/renraku / https://www.town.abira.lg.jp/gyosei/saiyo/ / https://www.town.abira.lg.jp/gyosei/saiyo/conditions
-- P01 北海道｜部分確認｜9頁／探索残 0｜採用・新着
-  - 基本: 未完了 / 詳細未完了 / 詳細探索残 0 / 低優先探索省略 26
+- P01 北海道｜部分確認｜2頁／探索残 0｜採用・新着
+  - 基本: 未完了 / 詳細未完了 / 詳細探索残 0 / 低優先探索省略 24
   - 今回入口: 採用・新着 / 未確認入口: 教育
   - [その他・変更なし] https://www.pref.hokkaido.lg.jp/
   - [採用・変更なし] https://www.pref.hokkaido.lg.jp/hj/nny/index.html
-  - [探索・変更なし] https://www.pref.hokkaido.lg.jp/sitemap/index.html
-  - [探索・変更なし] https://www.pref.hokkaido.lg.jp/soshiki.html
-  - [採用・変更なし] https://www.pref.hokkaido.lg.jp/fs/1/3/2/6/2/0/6/1/_/%E6%8E%A1%E7%94%A8%E9%81%B8%E8%80%83%E5%AE%9F%E6%96%BD%E7%8A%B6%E6%B3%81(%E9%9A%9C%E3%81%8C%E3%81%84%E9%9B%A3%E7%97%85).pdf
-  - [採用・変更なし] https://www.pref.hokkaido.lg.jp/hj/nny/a0005/
-  - [採用・変更なし] https://www.pref.hokkaido.lg.jp/hj/nny/a0005/sonotasaiyou/
-  - [採用・変更なし] https://www.pref.hokkaido.lg.jp/hj/nny/docs/
-  - [採用・変更なし] https://www.pref.hokkaido.lg.jp/hj/nny/a0005/senkoushiken/
   - 未取得: https://www.pref.hokkaido.lg.jp/news/ — ページ本文が空または動的レンダリング依存
   - 未取得: https://www.pref.hokkaido.lg.jp/category/d008/ — ページ本文が空または動的レンダリング依存
   - 未取得: https://www.pref.hokkaido.lg.jp/news/index.htm — HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html

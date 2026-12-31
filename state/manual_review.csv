@@ -1,8 +1,8 @@
 ﻿code,name,last_checked,url,reason
 012041,旭川市,2026-12-31T21:16:15+09:00,https://www.city.asahikawa.hokkaido.jp/kurashi/364/392/work0001/d085222_d/fil/2027winter.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-012050,室蘭市,2026-12-31T21:16:06+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20260302_131809.pdf,robots.txtで対象外
-012050,室蘭市,2026-12-31T21:16:06+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20260302_131817.pdf,robots.txtで対象外
-012050,室蘭市,2026-12-31T21:16:06+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20260302_131826.pdf,robots.txtで対象外
+012050,室蘭市,2026-12-31T21:34:00+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20260302_131809.pdf,robots.txtで対象外
+012050,室蘭市,2026-12-31T21:34:00+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20260302_131817.pdf,robots.txtで対象外
+012050,室蘭市,2026-12-31T21:34:00+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20260302_131826.pdf,robots.txtで対象外
 012050,室蘭市,2026-12-31T21:16:06+09:00,https://www.city.muroran.lg.jp/assets/images/news/news_20261019_165934.pdf,robots.txtで対象外
 012050,室蘭市,2026-12-31T21:16:06+09:00,https://www.city.muroran.lg.jp/assets/images/news/news_20261027_105720.pdf,robots.txtで対象外
 012050,室蘭市,2026-12-31T21:08:06+09:00,https://www.city.muroran.lg.jp/assets/images/news/news_20261019_171059.pdf,robots.txtで対象外
@@ -11,151 +11,154 @@
 012050,室蘭市,2026-12-31T21:24:52+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20261020_183955.pdf,robots.txtで対象外
 012050,室蘭市,2026-12-31T21:24:52+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20261020_183959.pdf,robots.txtで対象外
 012050,室蘭市,2026-12-31T21:24:52+09:00,https://www.city.muroran.lg.jp/assets/images/content/content_20261027_105840.pdf,robots.txtで対象外
-012084,北見市,2026-12-31T21:24:53+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20261106_082419.pdf,robots.txtで対象外
-012084,北見市,2026-12-31T21:08:21+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20261106_082422.pdf,robots.txtで対象外
-012084,北見市,2026-12-31T21:08:21+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260619_091116.pdf,robots.txtで対象外
-012084,北見市,2026-12-31T21:24:53+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260618_182138.pdf,robots.txtで対象外
-012084,北見市,2026-12-31T21:24:53+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260813_135544.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T21:34:05+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20261106_082419.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T21:34:05+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20261106_082422.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T21:34:05+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260619_091116.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T21:34:05+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260618_182138.pdf,robots.txtで対象外
+012084,北見市,2026-12-31T21:34:05+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260813_135544.pdf,robots.txtで対象外
 012084,北見市,2026-12-31T21:24:53+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260622_093409.pdf,robots.txtで対象外
 012084,北見市,2026-12-31T21:24:53+09:00,https://www.city.kitami.lg.jp/common/img/content/content_20260618_120049.pdf,robots.txtで対象外
-012157,美唄市,2026-12-31T21:25:58+09:00,https://www.city.bibai.hokkaido.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.city.bibai.hokkaido.jp/robots.txt'
+012157,美唄市,2026-12-31T21:34:15+09:00,https://www.city.bibai.hokkaido.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.city.bibai.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-012165,芦別市,2026-12-31T21:26:02+09:00,https://www.city.ashibetsu.hokkaido.jp/kosodate/manabi/,ページ本文が空または動的レンダリング依存
-012165,芦別市,2026-12-31T21:26:03+09:00,https://www.city.ashibetsu.hokkaido.jp/oshirase/,ページ本文が空または動的レンダリング依存
+012165,芦別市,2026-12-31T21:34:17+09:00,https://www.city.ashibetsu.hokkaido.jp/kosodate/manabi/,ページ本文が空または動的レンダリング依存
+012165,芦別市,2026-12-31T21:34:18+09:00,https://www.city.ashibetsu.hokkaido.jp/oshirase/,ページ本文が空または動的レンダリング依存
 012165,芦別市,2026-12-31T21:26:04+09:00,https://www.city.ashibetsu.hokkaido.jp/shisei/bukyoku/,ページ本文が空または動的レンダリング依存
 012165,芦別市,2026-12-31T21:26:06+09:00,https://www.city.ashibetsu.hokkaido.jp/shisei/bukyoku/kyouikugakushuuka/manabi/,ページ本文が空または動的レンダリング依存
-012190,紋別市,2026-12-31T21:26:19+09:00,https://mombetsu.jp/assets/images/news/news_20261216_184448.pdf,robots.txtで対象外
 012190,紋別市,2026-12-31T21:26:18+09:00,https://mombetsu.jp/assets/images/news/news_20260316_111313.pdf,robots.txtで対象外
 012190,紋別市,2026-12-31T21:26:18+09:00,https://mombetsu.jp/assets/images/news/news_20260316_111205.pdf,robots.txtで対象外
 012190,紋別市,2026-12-31T21:26:18+09:00,https://mombetsu.jp/assets/images/news/news_20260316_111019.pdf,robots.txtで対象外
 012190,紋別市,2026-12-31T21:26:19+09:00,https://mombetsu.jp/assets/images/news/news_20251112_152024.pdf,robots.txtで対象外
-012190,紋別市,2026-12-31T21:26:22+09:00,https://mombetsu.jp/assets/images/news/news_20261216_181851.pdf,robots.txtで対象外
-012190,紋別市,2026-12-31T21:26:22+09:00,https://mombetsu.jp/assets/images/news/news_20261216_185037.pdf,robots.txtで対象外
-012211,名寄市,2026-12-31T21:16:13+09:00,https://www.city.nayoro.lg.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+012190,紋別市,2026-12-31T21:25:02+09:00,https://mombetsu.jp/assets/images/news/news_20261216_184448.pdf,robots.txtで対象外
+012190,紋別市,2026-12-31T21:34:42+09:00,https://mombetsu.jp/assets/images/news/news_20261216_181851.pdf,robots.txtで対象外
+012190,紋別市,2026-12-31T21:34:42+09:00,https://mombetsu.jp/assets/images/news/news_20261216_185037.pdf,robots.txtで対象外
+012211,名寄市,2026-12-31T21:27:59+09:00,https://www.city.nayoro.lg.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
 012238,根室市,2026-12-31T21:26:14+09:00,https://www.city.nemuro.hokkaido.jp/,ページ本文が空または動的レンダリング依存
-012238,根室市,2026-12-31T21:26:22+09:00,https://www.city.nemuro.hokkaido.jp/hsp/hospitalrecruit.php,HTTPのみのURL（要確認）: http://www.city.nemuro.hokkaido.jp/cgi-bin/hsp/hospitalrecruit.php
+012238,根室市,2026-12-31T21:28:04+09:00,https://www.city.nemuro.hokkaido.jp/hsp/hospitalrecruit.php,HTTPのみのURL（要確認）: http://www.city.nemuro.hokkaido.jp/cgi-bin/hsp/hospitalrecruit.php
 012246,千歳市,2026-12-31T21:26:33+09:00,https://www.city.chitose.lg.jp/c70/1002791/1002837/1002838/index.html,ページ本文が空または動的レンダリング依存
-012360,北斗市,2026-12-31T21:26:12+09:00,https://www.city.hokuto.hokkaido.jp/,ページ本文が空または動的レンダリング依存
-013439,鹿部町,2026-12-31T20:17:22+09:00,https://www.town.shikabe.lg.jp/soshiki/shogai_gakushu/index.html,ページ本文が空または動的レンダリング依存
-013439,鹿部町,2026-12-31T20:17:22+09:00,https://www.town.shikabe.lg.jp/choseijoho/jinji_saiyo_shokuin/index.html,ページ本文が空または動的レンダリング依存
-013471,長万部町,2026-12-31T20:17:25+09:00,https://www.town.oshamambe.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.oshamambe.lg.jp/robots.txt'
+012360,北斗市,2026-12-31T21:28:29+09:00,https://www.city.hokuto.hokkaido.jp/,ページ本文が空または動的レンダリング依存
+013439,鹿部町,2026-12-31T21:28:43+09:00,https://www.town.shikabe.lg.jp/soshiki/shogai_gakushu/index.html,ページ本文が空または動的レンダリング依存
+013439,鹿部町,2026-12-31T21:28:47+09:00,https://www.town.shikabe.lg.jp/choseijoho/jinji_saiyo_shokuin/index.html,ページ本文が空または動的レンダリング依存
+013471,長万部町,2026-12-31T21:28:51+09:00,https://www.town.oshamambe.lg.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.town.oshamambe.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-013633,厚沢部町,2026-12-31T20:17:27+09:00,https://www.town.assabu.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.assabu.lg.jp/robots.txt'
+013633,厚沢部町,2026-12-31T21:28:55+09:00,https://www.town.assabu.lg.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.town.assabu.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
 013676,奥尻町,2026-12-31T20:18:02+09:00,https://www.town.okushiri.lg.jp/hotnews/files/00003000/00003015/20211208134530.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-013927,寿都町,2026-12-31T20:17:45+09:00,https://www.town.suttu.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-013935,黒松内町,2026-12-31T20:17:45+09:00,https://www.kuromatsunai.com/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+013927,寿都町,2026-12-31T21:29:01+09:00,https://www.town.suttu.lg.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+013935,黒松内町,2026-12-31T21:29:01+09:00,https://www.kuromatsunai.com/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
 013951,ニセコ町,2026-12-31T20:18:32+09:00,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/23403/1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 013951,ニセコ町,2026-12-31T20:18:32+09:00,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/29293/1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 013951,ニセコ町,2026-12-31T20:18:32+09:00,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/34718/1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 013951,ニセコ町,2026-12-31T20:18:32+09:00,https://www.town.niseko.lg.jp/resources/output/contents/file/release/721/44000/1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-013960,真狩村,2026-12-31T20:18:05+09:00,https://www.vill.makkari.lg.jp/resources/output/contents/file/release/1969/13757/R9panfuretto_doboku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-013978,留寿都村,2026-12-31T20:18:09+09:00,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-013978,留寿都村,2026-12-31T20:18:09+09:00,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-014001,倶知安町,2026-12-31T20:18:07+09:00,https://www.town.kutchan.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.town.kutchan.hokkaido.jp/robots.txt'
+013960,真狩村,2026-12-31T21:29:29+09:00,https://www.vill.makkari.lg.jp/resources/output/contents/file/release/1969/13757/R9panfuretto_doboku.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+013978,留寿都村,2026-12-31T21:29:25+09:00,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_1.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+013978,留寿都村,2026-12-31T21:29:25+09:00,https://www.vill.rusutsu.lg.jp/hotnews/files/00002500/00002543/r9saiyou_2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+014001,倶知安町,2026-12-31T21:29:28+09:00,https://www.town.kutchan.hokkaido.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.town.kutchan.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-014010,共和町,2026-12-31T20:18:17+09:00,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084909.pdf,robots.txtで対象外
-014010,共和町,2026-12-31T20:18:17+09:00,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084830.pdf,robots.txtで対象外
-014010,共和町,2026-12-31T20:18:17+09:00,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260407_092318.pdf,robots.txtで対象外
-014028,岩内町,2026-12-31T20:18:58+09:00,https://www.town.iwanai.hokkaido.jp/?page_id=31844,HTTPのみのURL（要確認）: http://www.town.iwanai.hokkaido.jp/%E8%81%B7%E5%93%A1%E5%8B%9F%E9%9B%86/
-014095,赤井川村,2026-12-31T20:18:29+09:00,https://www.akaigawa.com/,ページ本文が空または動的レンダリング依存
-014249,奈井江町,2026-12-31T20:19:01+09:00,https://www.town.naie.hokkaido.jp/oshirase/1944/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/
-014249,奈井江町,2026-12-31T20:19:01+09:00,https://www.town.naie.hokkaido.jp/oshirase/1899/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/
+014010,共和町,2026-12-31T21:29:39+09:00,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084909.pdf,robots.txtで対象外
+014010,共和町,2026-12-31T21:29:39+09:00,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260623_084830.pdf,robots.txtで対象外
+014010,共和町,2026-12-31T21:29:39+09:00,https://www.town.kyowa.hokkaido.jp/assets/images/news/news_20260407_092318.pdf,robots.txtで対象外
+014079,仁木町,2026-12-31T21:29:46+09:00,https://www.town.niki.hokkaido.jp/news.html?channel=mobile,HTTPのみのURL（要確認）: http://www.town.niki.hokkaido.jp/mobile/news.html?channel=mobile
+014095,赤井川村,2026-12-31T21:29:53+09:00,https://www.akaigawa.com/,ページ本文が空または動的レンダリング依存
+014231,南幌町,2026-12-31T21:30:04+09:00,https://www.town.nanporo.hokkaido.jp/files/2025/09/令和7年（2025年）南幌町の教育.pdf,取得サイズ上限超過
+014249,奈井江町,2026-12-31T21:30:01+09:00,https://www.town.naie.hokkaido.jp/oshirase/1944/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/
+014249,奈井江町,2026-12-31T21:30:02+09:00,https://www.town.naie.hokkaido.jp/oshirase/1899/,HTTPのみのURL（要確認）: http://www.town.naie.hokkaido.jp/err404/
 014257,上砂川町,2026-12-31T20:18:53+09:00,https://town.kamisunagawa.hokkaido.jp/soshiki/kyoiku_iinkai/shakai/shakai/index.html,ページ本文が空または動的レンダリング依存
-014290,栗山町,2026-12-31T20:18:54+09:00,https://www.town.kuriyama.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.town.kuriyama.hokkaido.jp/robots.txt'
+014290,栗山町,2026-12-31T21:30:04+09:00,https://www.town.kuriyama.hokkaido.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.town.kuriyama.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-014311,浦臼町,2026-12-31T20:18:57+09:00,https://www.town.urausu.hokkaido.jp/,ページ本文が空または動的レンダリング依存
+014311,浦臼町,2026-12-31T21:30:08+09:00,https://www.town.urausu.hokkaido.jp/,ページ本文が空または動的レンダリング依存
 014320,新十津川町,2026-12-31T20:19:10+09:00,https://www.town.shintotsukawa.lg.jp/reiki/H411920100007/H411920100007.html,ページ本文が空または動的レンダリング依存
-014541,当麻町,2026-12-31T20:19:29+09:00,https://www.town.tohma.hokkaido.jp/contact/12,ページ本文が空または動的レンダリング依存
+014541,当麻町,2026-12-31T21:30:36+09:00,https://www.town.tohma.hokkaido.jp/contact/12,ページ本文が空または動的レンダリング依存
 014567,愛別町,2026-12-31T20:19:57+09:00,https://www.town.aibetsu.hokkaido.jp/01/08/01,ページ本文が空または動的レンダリング依存
-014583,東川町,2026-12-31T20:19:46+09:00,https://higashikawa-town.jp/storage/files/files/%E3%80%90PC%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E6%9D%B1%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%E5%8B%9F%E9%9B%86%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+014575,上川町,2026-12-31T21:30:44+09:00,https://www.town.hokkaido-kamikawa.lg.jp/,robots.txt取得不能: The read operation timed out
+014583,東川町,2026-12-31T21:30:51+09:00,https://higashikawa-town.jp/storage/files/files/%E3%80%90PC%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E6%9D%B1%E5%B7%9D%E7%94%BA%E8%81%B7%E5%93%A1%E5%8B%9F%E9%9B%86%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 014591,美瑛町,2026-12-31T20:20:03+09:00,https://town.biei.hokkaido.jp/life/municipa-housing/news/,ページ本文が空または動的レンダリング依存
-014605,上富良野町,2026-12-31T20:20:10+09:00,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/saiyo/R08/R08suidogizyutusya.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-014630,占冠村,2026-12-31T20:20:10+09:00,https://www.vill.shimukappu.lg.jp/shimukappu/section/soumu/lka6ns00000010gz-att/lka6ns00000010qy.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-014702,音威子府村,2026-12-31T20:20:21+09:00,https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/,"Client error '403 Forbidden' for url 'https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/'
+014605,上富良野町,2026-12-31T21:31:17+09:00,https://www.town.kamifurano.hokkaido.jp/contents/01soumu/0110soumu/shokuin/saiyo/R08/R08suidogizyutusya.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+014630,占冠村,2026-12-31T21:31:12+09:00,https://www.vill.shimukappu.lg.jp/shimukappu/section/soumu/lka6ns00000010gz-att/lka6ns00000010qy.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+014702,音威子府村,2026-12-31T21:31:09+09:00,https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/,"Client error '403 Forbidden' for url 'https://www.vill.otoineppu.hokkaido.jp/gyousei/saiyou/'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-014834,苫前町,2026-12-31T20:20:20+09:00,https://www.town.tomamae.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-014842,羽幌町,2026-12-31T20:20:21+09:00,https://www.town.haboro.lg.jp/,HTTPのみのURL（要確認）: http://www.town.haboro.lg.jp/etc/404.html
-014851,初山別村,2026-12-31T20:20:43+09:00,https://www.vill.shosanbetsu.lg.jp/files/00000900/00000965/20260728123910.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+014834,苫前町,2026-12-31T21:31:20+09:00,https://www.town.tomamae.lg.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+014842,羽幌町,2026-12-31T21:31:21+09:00,https://www.town.haboro.lg.jp/,robots.txt取得不能: HTTPのみのURL（要確認）: http://www.town.haboro.lg.jp/etc/404.html
+014851,初山別村,2026-12-31T21:31:55+09:00,https://www.vill.shosanbetsu.lg.jp/files/00000900/00000965/20260728123910.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 014869,遠別町,2026-12-31T20:20:35+09:00,https://www.town.embetsu.hokkaido.jp/c90/c9090/,ページ本文が空または動的レンダリング依存
-015121,浜頓別町,2026-12-31T21:26:25+09:00,https://www.town.hamatonbetsu.hokkaido.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-015121,浜頓別町,2026-12-31T21:26:25+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-015121,浜頓別町,2026-12-31T21:26:25+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-015164,豊富町,2026-12-31T20:21:01+09:00,https://www.town.toyotomi.hokkaido.jp/section/soumuka/tdlqvk0000003mr6-att/tdlqvk0000003mw9.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-015172,礼文町,2026-12-31T21:26:39+09:00,https://www.town.rebun.hokkaido.jp/kyoiku/category/197.html,ページ本文が空または動的レンダリング依存
+015121,浜頓別町,2026-12-31T21:31:33+09:00,https://www.town.hamatonbetsu.hokkaido.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T21:31:33+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015121,浜頓別町,2026-12-31T21:31:33+09:00,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015164,豊富町,2026-12-31T21:31:59+09:00,https://www.town.toyotomi.hokkaido.jp/section/soumuka/tdlqvk0000003mr6-att/tdlqvk0000003mw9.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+015172,礼文町,2026-12-31T21:31:58+09:00,https://www.town.rebun.hokkaido.jp/kyoiku/category/197.html,ページ本文が空または動的レンダリング依存
 015172,礼文町,2026-12-31T21:26:41+09:00,https://www.town.rebun.hokkaido.jp/hotnews/category/197.html,ページ本文が空または動的レンダリング依存
 015172,礼文町,2026-12-31T21:27:01+09:00,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/dai6jisogokeikaku2.pdf,PDFが80ページ超（手動確認）
-015181,利尻町,2026-12-31T20:20:57+09:00,https://rishiri-town.jp/announcement-category/recruit/,ページ本文が空または動的レンダリング依存
-015199,利尻富士町,2026-12-31T20:20:51+09:00,https://www.town.rishirifuji.hokkaido.jp/,ページ本文が空または動的レンダリング依存
+015181,利尻町,2026-12-31T21:31:58+09:00,https://www.town.rishiri.hokkaido.jp/,robots.txt取得不能: The read operation timed out
+015181,利尻町,2026-12-31T21:32:00+09:00,https://rishiri-town.jp/announcement-category/recruit/,ページ本文が空または動的レンダリング依存
+015199,利尻富士町,2026-12-31T21:31:50+09:00,https://www.town.rishirifuji.hokkaido.jp/,ページ本文が空または動的レンダリング依存
 015431,美幌町,2026-12-31T20:21:20+09:00,https://www.town.bihoro.hokkaido.jp/uploaded/attachment/13216.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-015431,美幌町,2026-12-31T20:21:20+09:00,https://www.town.bihoro.hokkaido.jp/uploaded/attachment/6906.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-015458,斜里町,2026-12-31T20:21:12+09:00,https://www.town.shari.hokkaido.jp/choseijoho/shokuinsaiyo/seishokuinsaiyou/index.html,ページ本文が空または動的レンダリング依存
-015466,清里町,2026-12-31T20:21:15+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085343.pdf,robots.txtで対象外
-015466,清里町,2026-12-31T20:21:15+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090348.pdf,robots.txtで対象外
-015466,清里町,2026-12-31T20:21:15+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090435.pdf,robots.txtで対象外
-015466,清里町,2026-12-31T20:21:15+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090040.pdf,robots.txtで対象外
-015466,清里町,2026-12-31T20:21:15+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090155.pdf,robots.txtで対象外
-015466,清里町,2026-12-31T20:21:15+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085232.pdf,robots.txtで対象外
-015491,訓子府町,2026-12-31T20:21:35+09:00,https://www.town.kunneppu.hokkaido.jp/fs/1/9/2/2/9/5/_/oshi_dai.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-015491,訓子府町,2026-12-31T20:21:35+09:00,https://www.town.kunneppu.hokkaido.jp/fs/1/9/2/2/9/6/_/oshi_kou.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-015504,置戸町,2026-12-31T20:21:38+09:00,https://www.town.oketo.hokkaido.jp/chosei/saiyou/katuyamasyujibosyuu/,リダイレクト過多
+015431,美幌町,2026-12-31T21:32:01+09:00,https://www.town.bihoro.hokkaido.jp/uploaded/attachment/6906.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+015458,斜里町,2026-12-31T21:32:04+09:00,https://www.town.shari.hokkaido.jp/choseijoho/shokuinsaiyo/seishokuinsaiyou/index.html,ページ本文が空または動的レンダリング依存
+015466,清里町,2026-12-31T21:32:14+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085343.pdf,robots.txtで対象外
+015466,清里町,2026-12-31T21:32:14+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090348.pdf,robots.txtで対象外
+015466,清里町,2026-12-31T21:32:14+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090435.pdf,robots.txtで対象外
+015466,清里町,2026-12-31T21:32:14+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090040.pdf,robots.txtで対象外
+015466,清里町,2026-12-31T21:32:14+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_090155.pdf,robots.txtで対象外
+015466,清里町,2026-12-31T21:32:14+09:00,https://www.town.kiyosato.hokkaido.jp/assets/images/news/news_20260707_085232.pdf,robots.txtで対象外
+015491,訓子府町,2026-12-31T21:32:21+09:00,https://www.town.kunneppu.hokkaido.jp/fs/1/9/2/2/9/5/_/oshi_dai.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+015491,訓子府町,2026-12-31T21:32:22+09:00,https://www.town.kunneppu.hokkaido.jp/fs/1/9/2/2/9/6/_/oshi_kou.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+015504,置戸町,2026-12-31T21:32:18+09:00,https://www.town.oketo.hokkaido.jp/chosei/saiyou/katuyamasyujibosyuu/,リダイレクト過多
 015521,佐呂間町,2026-12-31T20:21:40+09:00,https://www.town.saroma.hokkaido.jp/kakuka/soumuka/oshirase/files/osirase.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 015555,遠軽町,2026-12-31T20:21:45+09:00,https://engaru.jp/common/img/content/content_20200909_100851.pdf,PDFが80ページ超（手動確認）
-015601,滝上町,2026-12-31T20:21:45+09:00,https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/about/,ページ本文が空または動的レンダリング依存
-015601,滝上町,2026-12-31T20:21:45+09:00,https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/social/,ページ本文が空または動的レンダリング依存
-015601,滝上町,2026-12-31T20:21:45+09:00,https://www.town.takinoue.hokkaido.jp/chosei/oshirase/,ページ本文が空または動的レンダリング依存
-015628,西興部村,2026-12-31T20:22:00+09:00,https://www.vill.nishiokoppe.lg.jp/recruit/feeuub0000000ixk-att/feeuub0000000iyb.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+015601,滝上町,2026-12-31T21:32:30+09:00,https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/about/,ページ本文が空または動的レンダリング依存
+015601,滝上町,2026-12-31T21:32:31+09:00,https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/social/,ページ本文が空または動的レンダリング依存
+015601,滝上町,2026-12-31T21:32:37+09:00,https://www.town.takinoue.hokkaido.jp/chosei/oshirase/,ページ本文が空または動的レンダリング依存
+015628,西興部村,2026-12-31T21:32:41+09:00,https://www.vill.nishiokoppe.lg.jp/recruit/feeuub0000000ixk-att/feeuub0000000iyb.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 015750,壮瞥町,2026-12-31T20:22:07+09:00,https://www.town.sobetsu.lg.jp/chosei/gyosei,HTTPのみのURL（要確認）: http://www.town.sobetsu.lg.jp/chosei/gyosei/
 015784,白老町,2026-12-31T20:22:09+09:00,https://www.town.shiraoi.hokkaido.jp/event/,robots.txtで対象外
-015849,洞爺湖町,2026-12-31T20:22:00+09:00,https://www.town.toyako.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+015849,洞爺湖町,2026-12-31T21:32:42+09:00,https://www.town.toyako.hokkaido.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
 016012,日高町,2026-12-31T20:22:20+09:00,https://www.town.hidaka.hokkaido.jp/search/?q=職員募集,ページ本文が空または動的レンダリング依存
-016047,新冠町,2026-12-31T20:22:27+09:00,https://www.niikappu.jp/gyose/documents/r9shakaihukusi2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-016047,新冠町,2026-12-31T20:22:27+09:00,https://www.niikappu.jp/gyose/documents/r8kentiku2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-016047,新冠町,2026-12-31T20:22:27+09:00,https://www.niikappu.jp/gyose/documents/r9hoikukyouyu.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-016047,新冠町,2026-12-31T20:22:27+09:00,https://www.niikappu.jp/gyose/documents/r9hoikujyoshu2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-016071,浦河町,2026-12-31T20:22:14+09:00,https://www.town.urakawa.hokkaido.jp/gyosei/search/?q=職員募集,ページ本文が空または動的レンダリング依存
-016080,様似町,2026-12-31T21:26:25+09:00,https://www.samani.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-016080,様似町,2026-12-31T21:26:25+09:00,https://www.samani.jp/info/index1.html,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016047,新冠町,2026-12-31T21:32:53+09:00,https://www.niikappu.jp/gyose/documents/r9shakaihukusi2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+016047,新冠町,2026-12-31T21:32:55+09:00,https://www.niikappu.jp/gyose/documents/r8kentiku2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+016047,新冠町,2026-12-31T21:32:55+09:00,https://www.niikappu.jp/gyose/documents/r9hoikukyouyu.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+016047,新冠町,2026-12-31T21:32:57+09:00,https://www.niikappu.jp/gyose/documents/r9hoikujyoshu2.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
+016071,浦河町,2026-12-31T21:32:51+09:00,https://www.town.urakawa.hokkaido.jp/gyosei/search/?q=職員募集,ページ本文が空または動的レンダリング依存
+016080,様似町,2026-12-31T21:32:48+09:00,https://www.samani.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016080,様似町,2026-12-31T21:32:48+09:00,https://www.samani.jp/info/index1.html,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
 016098,えりも町,2026-12-31T20:22:37+09:00,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000hg4e.pdf,取得サイズ上限超過
 016098,えりも町,2026-12-31T20:22:37+09:00,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000h9qu.pdf,取得サイズ上限超過
-016101,新ひだか町,2026-12-31T20:22:38+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/185.html,ページ本文が空または動的レンダリング依存
-016101,新ひだか町,2026-12-31T20:22:38+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/193.html,ページ本文が空または動的レンダリング依存
-016101,新ひだか町,2026-12-31T20:22:38+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/179.html,ページ本文が空または動的レンダリング依存
-016101,新ひだか町,2026-12-31T20:22:38+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/135.html,ページ本文が空または動的レンダリング依存
-016101,新ひだか町,2026-12-31T20:22:38+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/399.html,ページ本文が空または動的レンダリング依存
-016101,新ひだか町,2026-12-31T20:22:38+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/395.html,ページ本文が空または動的レンダリング依存
-016101,新ひだか町,2026-12-31T20:22:38+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/307.html,ページ本文が空または動的レンダリング依存
-016314,音更町,2026-12-31T20:22:38+09:00,https://www.town.otofuke.hokkaido.jp/machi/kyoikuiinkai/,ページ本文が空または動的レンダリング依存
+016101,新ひだか町,2026-12-31T21:32:55+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/185.html,ページ本文が空または動的レンダリング依存
+016101,新ひだか町,2026-12-31T21:32:59+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/193.html,ページ本文が空または動的レンダリング依存
+016101,新ひだか町,2026-12-31T21:33:00+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/179.html,ページ本文が空または動的レンダリング依存
+016101,新ひだか町,2026-12-31T21:33:01+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/135.html,ページ本文が空または動的レンダリング依存
+016101,新ひだか町,2026-12-31T21:33:03+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/399.html,ページ本文が空または動的レンダリング依存
+016101,新ひだか町,2026-12-31T21:33:04+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/395.html,ページ本文が空または動的レンダリング依存
+016101,新ひだか町,2026-12-31T21:33:05+09:00,https://www.shinhidaka-hokkaido.jp/hotnews/category/307.html,ページ本文が空または動的レンダリング依存
+016314,音更町,2026-12-31T21:32:59+09:00,https://www.town.otofuke.hokkaido.jp/machi/kyoikuiinkai/,ページ本文が空または動的レンダリング依存
 016314,音更町,2026-12-31T20:22:38+09:00,https://www.town.otofuke.hokkaido.jp/machi/shisetsu/oshirase/,ページ本文が空または動的レンダリング依存
 016322,士幌町,2026-12-31T20:22:45+09:00,https://www.shihoro.jp/recruit/job/?j_category=4,ページ本文が空または動的レンダリング依存
-016357,新得町,2026-12-31T20:22:55+09:00,https://www.shintoku-town.jp/gyousei/saiyou/tokatityousonsyokuin/,HTTPのみのURL（要確認）: http://www.shintoku-town.jp/err404/
-016357,新得町,2026-12-31T20:22:55+09:00,https://www.shintoku-town.jp/output/contents/file/release/3575/37467/annai.pdf,robots.txtで対象外
+016357,新得町,2026-12-31T21:33:14+09:00,https://www.shintoku-town.jp/gyousei/saiyou/tokatityousonsyokuin/,HTTPのみのURL（要確認）: http://www.shintoku-town.jp/err404/
+016357,新得町,2026-12-31T21:33:15+09:00,https://www.shintoku-town.jp/output/contents/file/release/3575/37467/annai.pdf,robots.txtで対象外
 016365,清水町,2026-12-31T20:23:01+09:00,https://www.town.shimizu.hokkaido.jp/living/14/files/221608ceec96a6fcb085f4e7c4203a4f.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
 016365,清水町,2026-12-31T20:23:01+09:00,https://www.town.shimizu.hokkaido.jp/living/14/files/a930dc044f1d2f0929111bc02458ee43.pdf,PDFの文字抽出不能（画像PDF等、手動確認）
-016381,中札内村,2026-12-31T20:22:39+09:00,https://www.vill.nakasatsunai.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.vill.nakasatsunai.hokkaido.jp/robots.txt'
+016381,中札内村,2026-12-31T21:33:17+09:00,https://www.vill.nakasatsunai.hokkaido.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.vill.nakasatsunai.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-016411,大樹町,2026-12-31T20:22:52+09:00,https://www.town.taiki.hokkaido.jp/choseijoho/jinji-shokuinsaiyo/index.html,ページ本文が空または動的レンダリング依存
-016420,広尾町,2026-12-31T20:22:53+09:00,https://www.town.hiroo.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.hiroo.lg.jp/robots.txt'
+016411,大樹町,2026-12-31T21:33:22+09:00,https://www.town.taiki.hokkaido.jp/choseijoho/jinji-shokuinsaiyo/index.html,ページ本文が空または動的レンダリング依存
+016420,広尾町,2026-12-31T21:33:21+09:00,https://www.town.hiroo.lg.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.town.hiroo.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-016438,幕別町,2026-12-31T20:23:13+09:00,https://www.town.makubetsu.lg.jp/chosei/saiyo/,ページ本文が空または動的レンダリング依存
-016438,幕別町,2026-12-31T20:23:13+09:00,https://www.town.makubetsu.lg.jp/news/recruit,HTTPのみのURL（要確認）: http://www.town.makubetsu.lg.jp/news/recruit/
+016438,幕別町,2026-12-31T21:33:28+09:00,https://www.town.makubetsu.lg.jp/chosei/saiyo/,ページ本文が空または動的レンダリング依存
+016438,幕別町,2026-12-31T21:33:30+09:00,https://www.town.makubetsu.lg.jp/news/recruit,HTTPのみのURL（要確認）: http://www.town.makubetsu.lg.jp/news/recruit/
 016438,幕別町,2026-12-31T20:23:13+09:00,https://www.town.makubetsu.lg.jp/kyouiku/shogaigakushu/shakaikyoikuiinkai/,ページ本文が空または動的レンダリング依存
-016471,足寄町,2026-12-31T20:23:02+09:00,https://www.town.ashoro.hokkaido.jp/,ページ本文が空または動的レンダリング依存
-016616,釧路町,2026-12-31T21:09:12+09:00,https://www.town.kushiro.lg.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-016632,浜中町,2026-12-31T21:26:28+09:00,https://www.townhamanaka.jp/,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-016632,浜中町,2026-12-31T21:26:28+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-016632,浜中町,2026-12-31T21:26:28+09:00,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-016632,浜中町,2026-12-31T21:26:28+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-016632,浜中町,2026-12-31T21:26:28+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
-016641,標茶町,2026-12-31T21:09:12+09:00,https://www.town.shibecha.hokkaido.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
-016675,鶴居村,2026-12-31T21:09:16+09:00,https://www.vill.tsurui.lg.jp/soshikikarasagasu/kyoikuiinkai/kyoikuiinkai_shakaikyoikuka/index.html,ページ本文が空または動的レンダリング依存
-016918,別海町,2026-12-31T21:09:14+09:00,https://betsukai.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://betsukai.jp/robots.txt'
+016471,足寄町,2026-12-31T21:33:29+09:00,https://www.town.ashoro.hokkaido.jp/,ページ本文が空または動的レンダリング依存
+016616,釧路町,2026-12-31T21:33:30+09:00,https://www.town.kushiro.lg.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016632,浜中町,2026-12-31T21:33:33+09:00,https://www.townhamanaka.jp/,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T21:33:33+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T21:33:34+09:00,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T21:33:34+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016632,浜中町,2026-12-31T21:33:34+09:00,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf,robots.txt取得不能: 未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html
+016641,標茶町,2026-12-31T21:33:34+09:00,https://www.town.shibecha.hokkaido.jp/,robots.txt取得不能: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)
+016675,鶴居村,2026-12-31T21:33:40+09:00,https://www.vill.tsurui.lg.jp/soshikikarasagasu/kyoikuiinkai/kyoikuiinkai_shakaikyoikuka/index.html,ページ本文が空または動的レンダリング依存
+016918,別海町,2026-12-31T21:33:42+09:00,https://betsukai.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://betsukai.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-016926,中標津町,2026-12-31T21:09:15+09:00,https://www.nakashibetsu.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.nakashibetsu.jp/robots.txt'
+016926,中標津町,2026-12-31T21:33:44+09:00,https://www.nakashibetsu.jp/,"robots.txt取得不能: Client error '403 Forbidden' for url 'https://www.nakashibetsu.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
 016934,標津町,2026-12-31T21:15:49+09:00,https://www.shibetsutown.jp/search/?q=採用情報,ページ本文が空または動的レンダリング依存
-016934,標津町,2026-12-31T21:15:58+09:00,https://www.shibetsutown.jp/assets/images/content/content_20260625_172601.pdf,robots.txtで対象外
-016934,標津町,2026-12-31T21:16:01+09:00,https://www.shibetsutown.jp/assets/images/content/content_20260831_085131.pdf,robots.txtで対象外
+016934,標津町,2026-12-31T21:33:52+09:00,https://www.shibetsutown.jp/assets/images/content/content_20260625_172601.pdf,robots.txtで対象外
+016934,標津町,2026-12-31T21:33:51+09:00,https://www.shibetsutown.jp/assets/images/content/content_20260831_085131.pdf,robots.txtで対象外
 016934,標津町,2026-12-31T21:16:01+09:00,https://www.shibetsutown.jp/assets/images/content/content_20260423_152046.pdf,robots.txtで対象外
 016934,標津町,2026-12-31T21:16:01+09:00,https://www.shibetsutown.jp/assets/images/content/content_20260423_152131.pdf,robots.txtで対象外
 016934,標津町,2026-12-31T21:09:33+09:00,https://www.shibetsutown.jp/assets/images/content/content_20261106_140422.pdf,robots.txtで対象外

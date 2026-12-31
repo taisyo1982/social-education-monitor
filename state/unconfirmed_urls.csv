@@ -640,9 +640,9 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 014869,遠別町,2026-12-31T19:39:33+09:00,未取得,http://www.town.embetsu.hokkaido.jp/docs/4189.html,HTTPのみのURL（要確認）: http://www.town.embetsu.hokkaido.jp/docs/4189.html,4.北留萌消防組合職員【遠別町消防職員】の募集について
 015113,猿払村,2026-12-31T19:39:47+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/rss.rdf,RSS/XML・対象外文書（募集本文ではない）,新着情報のRSS
 015113,猿払村,2026-12-31T19:39:47+09:00,未取得,https://www.vill.sarufutsu.hokkaido.jp/hotnews/category/4.html,Server disconnected without sending a response.,観光情報 見所や食べ物、特産品など観光に関する情報をご案内します
-015121,浜頓別町,2026-12-31T19:39:26+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-015121,浜頓別町,2026-12-31T19:39:26+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
-015121,浜頓別町,2026-12-31T19:39:26+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
+015121,浜頓別町,2026-12-31T20:03:25+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+015121,浜頓別町,2026-12-31T20:03:25+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=103,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
+015121,浜頓別町,2026-12-31T20:03:25+09:00,未取得,https://www.town.hamatonbetsu.hokkaido.jp/news/detail.php?news=88,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
 015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/38951/,探索予算・深さ等,令和8年度宗谷管内町村職員採用試験(上級)の案内について
 015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/51767/,探索予算・深さ等,中頓別町職員採用について
 015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/2611a43f38115fe43c01f629cbe53b53.pdf,探索予算・深さ等,令和9年度採用 中頓別町職員<助産師>採用試験(社会人試験)募集要領
@@ -657,7 +657,19 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/50165988814b6ef278af8d11c8e4aed0.pdf,探索予算・深さ等,令和8年度採用宗谷管内町村職員採用資格試験案内
 015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/b38008fa4834da38fde9bd45dcfc1b8d-3.pdf,探索予算・深さ等,採用試験申込方法(初級・消防)
 015130,中頓別町,2026-12-31T19:39:53+09:00,詳細未確認,https://www.town.nakatombetsu.hokkaido.jp/bunya/58931/,探索予算・深さ等,長寿園募集ページ
-015172,礼文町,2026-12-31T19:39:51+09:00,未取得,http://www.town.rebun.hokkaido.jp/kyoiku/,HTTPのみのURL（要確認）: http://www.town.rebun.hokkaido.jp/kyoiku/,教育委員会
+015172,礼文町,2026-12-31T20:04:07+09:00,未取得,https://www.town.rebun.hokkaido.jp/kyoiku/category/197.html,ページ本文が空または動的レンダリング依存,教育委員会について
+015172,礼文町,2026-12-31T20:04:07+09:00,未取得,https://www.town.rebun.hokkaido.jp/hotnews/category/197.html,ページ本文が空または動的レンダリング依存,教育委員会について
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/detail/00003088.html,探索予算・深さ等,令和9年度礼文町建設技術者就業支援金貸与者の募集について
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20240304_1.pdf,探索予算・深さ等,一般行政職
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20250131110351.pdf,探索予算・深さ等,公営企業会計
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20260409-3.pdf,探索予算・深さ等,社会福祉士
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/3.hoikusipanfu.pdf,探索予算・深さ等,保育所パンフレット
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20260827092019.pdf,探索予算・深さ等,衛生センター現業職員
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20220914114744.pdf,探索予算・深さ等,健康診断書
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20260916165707.pdf,探索予算・深さ等,こども性暴力防止法に基づく誓約書
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/dai6jisogokeikaku2.pdf,探索予算・深さ等,第6次礼文町まちづくり総合計画(R2~11)
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003100/00003141/20250314115432.pdf,探索予算・深さ等,第3期礼文町まち・ひと・しごと創生総合戦略
+015172,礼文町,2026-12-31T20:04:07+09:00,詳細未確認,https://www.town.rebun.hokkaido.jp/hotnews/files/00003400/00003461/20261111201600.pdf,探索予算・深さ等,一般行政職
 015181,利尻町,2026-12-31T19:39:54+09:00,未取得,https://www.town.rishiri.hokkaido.jp/,The read operation timed out,公式トップ
 015181,利尻町,2026-12-31T19:39:54+09:00,未取得,https://rishiri-town.jp/announcement-category/recruit/,ページ本文が空または動的レンダリング依存,採用
 015199,利尻富士町,2026-12-31T19:39:46+09:00,未取得,https://www.town.rishirifuji.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
@@ -754,20 +766,31 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 015814,厚真町,2026-12-31T19:41:03+09:00,未取得,https://www.town.atsuma.lg.jp/life/5/41/,"Client error '404 Not Found' for url 'https://www.town.atsuma.lg.jp/life/5/41/'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",町の人事・採用
 015849,洞爺湖町,2026-12-31T19:40:53+09:00,未取得,https://www.town.toyako.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20327,探索予算・深さ等,2月12日 苫小牧工業高校にて、安平町役場の職員採用説明会を行ってきました
-015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20168,探索予算・深さ等,12月18日 札幌学院大学で安平町役場の職員採用説明会を行わせていただきました!
-015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19966,探索予算・深さ等,安平町職員採用試験 ~地方で土木の力を発揮したい方募集~
-015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19894,探索予算・深さ等,UIJターン限定特別採用枠 安平町職員を募集します(終了)
-015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/19390,探索予算・深さ等,社会人経験者採用枠 安平町職員を募集します(終了)
-015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/35/20969,探索予算・深さ等,期限付教職員の募集について
-015857,安平町,2026-12-31T19:41:23+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/21290/youkou.pdf,探索予算・深さ等,【R9】安平町集落支援員募集要項
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/21290/youkou.pdf,探索予算・深さ等,【R9】安平町集落支援員募集要項
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/21150,探索予算・深さ等,経験者枠 安平町職員募集!
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20707,探索予算・深さ等,安平町職員採用試験 独自試験【終了】
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20429,探索予算・深さ等,令和9年4月1日採用 安平町職員採用試験案内
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/21150,探索予算・深さ等,経験者枠 安平町職員募集!
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20969,探索予算・深さ等,期限付教職員の募集について
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20429,探索予算・深さ等,令和9年4月1日採用 安平町職員採用試験案内
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20751,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20705,探索予算・深さ等,安平町職員採用試験 胆振管内共同試験【終了】
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20642,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/8/20327,探索予算・深さ等,2月12日 苫小牧工業高校にて、安平町役場の職員採用説明会を行ってきました
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20751,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20705,探索予算・深さ等,安平町職員採用試験 胆振管内共同試験【終了】
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp/oshirase/20/20642,探索予算・深さ等,経験者・UIJターン歓迎 安平町職員募集!【終了】
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/19966/1.pdf,探索予算・深さ等,募集要項
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/19894/1.pdf,探索予算・深さ等,募集要項
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/19390/1.pdf,探索予算・深さ等,募集要項
+015857,安平町,2026-12-31T20:04:01+09:00,詳細未確認,https://www.town.abira.lg.jp//webopen/info/19894/2.pdf,探索予算・深さ等,DX職務内容
 016012,日高町,2026-12-31T19:41:12+09:00,未取得,https://www.town.hidaka.hokkaido.jp/search/?q=職員募集,ページ本文が空または動的レンダリング依存,職員募集
 016047,新冠町,2026-12-31T19:41:29+09:00,詳細未確認,https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/R8.3kyouikuiinkaikaisaikekka.pdf,探索予算・深さ等,令和8年第3回教育委員会(73KB)
 016047,新冠町,2026-12-31T19:41:29+09:00,詳細未確認,https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/R8.2kyouikuiinkaikaisaikekka.pdf,探索予算・深さ等,令和8年第2回教育委員会(89KB)
 016047,新冠町,2026-12-31T19:41:29+09:00,詳細未確認,https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/R8.1kyouikuiinkaikaisaikekka.pdf,探索予算・深さ等,令和8年第1回教育委員会(89KB)
 016071,浦河町,2026-12-31T19:41:10+09:00,未取得,https://www.town.urakawa.hokkaido.jp/gyosei/search/?q=職員募集,ページ本文が空または動的レンダリング依存,職員募集
-016080,様似町,2026-12-31T19:41:09+09:00,未取得,https://www.samani.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-016080,様似町,2026-12-31T19:41:09+09:00,未取得,https://www.samani.jp/info/index1.html,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
+016080,様似町,2026-12-31T20:03:25+09:00,未取得,https://www.samani.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+016080,様似町,2026-12-31T20:03:25+09:00,未取得,https://www.samani.jp/info/index1.html,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),既知の公式ページ
 016098,えりも町,2026-12-31T19:41:39+09:00,未取得,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000hg4e.pdf,取得サイズ上限超過,教育委員会だより第164号 (PDF 23.1MB)
 016098,えりも町,2026-12-31T19:41:39+09:00,未取得,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000h9qu.pdf,取得サイズ上限超過,教育委員会だより第163号 (PDF 12.3MB)
 016098,えりも町,2026-12-31T19:41:39+09:00,詳細未確認,https://www.town.erimo.lg.jp/section/kyouiku/sg6h940000000pqh-att/sg6h94000000gsoo.pdf,探索予算・深さ等,教育委員会だより第160号 (PDF 1.70MB)
@@ -812,26 +835,27 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 016365,清水町,2026-12-31T19:41:57+09:00,詳細未確認,https://www.town.shimizu.hokkaido.jp/facility/index.html,探索予算・深さ等,公共施設案内
 016373,芽室町,2026-12-31T19:41:53+09:00,未取得,https://www.memuro.net/business/saiyou/index.html,"Client error '404 Not Found' for url 'https://www.memuro.net/business/saiyou/index.html'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",職員採用
-016381,中札内村,2026-12-31T19:41:37+09:00,未取得,https://www.vill.nakasatsunai.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.vill.nakasatsunai.hokkaido.jp/robots.txt'
+016381,中札内村,2026-12-31T20:02:59+09:00,未取得,https://www.vill.nakasatsunai.hokkaido.jp/,"Client error '403 Forbidden' for url 'https://www.vill.nakasatsunai.hokkaido.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-016411,大樹町,2026-12-31T19:41:50+09:00,未取得,https://www.town.taiki.hokkaido.jp/choseijoho/jinji-shokuinsaiyo/index.html,ページ本文が空または動的レンダリング依存,人事・職員採用
-016420,広尾町,2026-12-31T19:41:38+09:00,未取得,https://www.town.hiroo.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.hiroo.lg.jp/robots.txt'
+016411,大樹町,2026-12-31T20:03:09+09:00,未取得,https://www.town.taiki.hokkaido.jp/choseijoho/jinji-shokuinsaiyo/index.html,ページ本文が空または動的レンダリング依存,人事・職員採用
+016420,広尾町,2026-12-31T20:02:59+09:00,未取得,https://www.town.hiroo.lg.jp/,"Client error '403 Forbidden' for url 'https://www.town.hiroo.lg.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-016438,幕別町,2026-12-31T19:42:10+09:00,未取得,https://www.town.makubetsu.lg.jp/kyouiku/shogaigakushu/shakaikyoikuiinkai/,ページ本文が空または動的レンダリング依存,社会教育委員会
-016438,幕別町,2026-12-31T19:42:10+09:00,未取得,https://www.town.makubetsu.lg.jp/kyouiku/kyoikuiinkai/about_kyoiku/kyoikuiinkai_gijiroku/,ページ本文が空または動的レンダリング依存,幕別町教育委員会会議議事録
-016438,幕別町,2026-12-31T19:42:10+09:00,未取得,https://www.town.makubetsu.lg.jp/news/recruit,HTTPのみのURL（要確認）: http://www.town.makubetsu.lg.jp/news/recruit/,採用・募集
-016471,足寄町,2026-12-31T19:41:48+09:00,未取得,https://www.town.ashoro.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
+016438,幕別町,2026-12-31T20:03:20+09:00,未取得,https://www.town.makubetsu.lg.jp/chosei/saiyo/,ページ本文が空または動的レンダリング依存,広告募集
+016438,幕別町,2026-12-31T20:03:20+09:00,未取得,https://www.town.makubetsu.lg.jp/news/recruit,HTTPのみのURL（要確認）: http://www.town.makubetsu.lg.jp/news/recruit/,採用・募集
+016438,幕別町,2026-12-31T20:03:20+09:00,未取得,https://www.town.makubetsu.lg.jp/kyouiku/shogaigakushu/shakaikyoikuiinkai/,ページ本文が空または動的レンダリング依存,社会教育委員会
+016454,豊頃町,2026-12-31T20:03:23+09:00,未取得,https://www.toyokoro.jp/life/6/28/,Server disconnected without sending a response.,人事・採用・職員
+016471,足寄町,2026-12-31T20:03:10+09:00,未取得,https://www.town.ashoro.hokkaido.jp/,ページ本文が空または動的レンダリング依存,公式トップ
 016616,釧路町,2026-12-31T19:41:50+09:00,未取得,https://www.town.kushiro.lg.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,公式トップ
-016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
-016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
-016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
-016632,浜中町,2026-12-31T19:41:58+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式募集要領
-016641,標茶町,2026-12-31T18:58:24+09:00,未取得,https://www.town.shibecha.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
-016675,鶴居村,2026-12-31T18:58:34+09:00,未取得,https://www.vill.tsurui.lg.jp/soshikikarasagasu/kyoikuiinkai/kyoikuiinkai_shakaikyoikuka/index.html,ページ本文が空または動的レンダリング依存,教育委員会 社会教育課
-016918,別海町,2026-12-31T18:58:28+09:00,未取得,https://betsukai.jp/,"Client error '403 Forbidden' for url 'https://betsukai.jp/robots.txt'
+016632,浜中町,2026-12-31T20:03:31+09:00,未取得,https://www.townhamanaka.jp/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,公式トップ
+016632,浜中町,2026-12-31T20:03:31+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-0820-1151-32-01.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
+016632,浜中町,2026-12-31T20:03:31+09:00,未取得,https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
+016632,浜中町,2026-12-31T20:03:31+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/2026-1221-1534-32.html,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式ページ
+016632,浜中町,2026-12-31T20:03:31+09:00,未取得,https://www.townhamanaka.jp/kakuka/soumuka/syokuin/files/syakaisyuji.pdf,未登録ドメインへの遷移（要確認）: https://www.marimo.jp/404.html,既知の公式募集要領
+016641,標茶町,2026-12-31T20:03:12+09:00,未取得,https://www.town.shibecha.hokkaido.jp/,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011),公式トップ
+016675,鶴居村,2026-12-31T20:03:23+09:00,未取得,https://www.vill.tsurui.lg.jp/soshikikarasagasu/kyoikuiinkai/kyoikuiinkai_shakaikyoikuka/index.html,ページ本文が空または動的レンダリング依存,教育委員会 社会教育課
+016918,別海町,2026-12-31T20:03:13+09:00,未取得,https://betsukai.jp/,"Client error '403 Forbidden' for url 'https://betsukai.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
-016926,中標津町,2026-12-31T18:58:29+09:00,未取得,https://www.nakashibetsu.jp/,"Client error '403 Forbidden' for url 'https://www.nakashibetsu.jp/robots.txt'
+016926,中標津町,2026-12-31T20:03:13+09:00,未取得,https://www.nakashibetsu.jp/,"Client error '403 Forbidden' for url 'https://www.nakashibetsu.jp/robots.txt'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",公式トップ
 016934,標津町,2026-12-31T18:58:49+09:00,未取得,https://www.shibetsutown.jp/search/?q=採用情報,ページ本文が空または動的レンダリング依存,採用情報
 016934,標津町,2026-12-31T18:58:49+09:00,未取得,https://www.shibetsutown.jp/assets/images/content/content_20260625_172601.pdf,robots.txtで対象外,令和9年度根室管内庁職員採用資格試験案内(初級) [PDF|226KB]
@@ -846,7 +870,9 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 016934,標津町,2026-12-31T18:58:49+09:00,詳細未確認,https://www.shibetsutown.jp/administration/?content=749,探索予算・深さ等,一般職(林政・自然環境係(”正職員”自然保護専門員:野生鳥獣対策))の募集について
 016934,標津町,2026-12-31T18:58:49+09:00,詳細未確認,https://www.shibetsutown.jp/administration/?content=729,探索予算・深さ等,標津町職員(文化財担当職員)募集のお知らせ
 016934,標津町,2026-12-31T18:58:49+09:00,詳細未確認,https://www.shibetsutown.jp/administration/?content=644,探索予算・深さ等,一般職(林政・自然環境係(自然保護専門員))の募集について
-P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/,ページ本文が空または動的レンダリング依存,新着情報一覧へ
-P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d008/,ページ本文が空または動的レンダリング依存,観光・道立施設・文化・スポーツ・国際
-P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/index.htm,HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html,新着情報一覧
-P01,北海道,2026-12-31T19:42:01+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d004/,ページ本文が空または動的レンダリング依存,採用・試験・資格
+P01,北海道,2026-12-31T20:03:50+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/,ページ本文が空または動的レンダリング依存,新着情報一覧へ
+P01,北海道,2026-12-31T20:03:50+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d008/,ページ本文が空または動的レンダリング依存,観光・道立施設・文化・スポーツ・国際
+P01,北海道,2026-12-31T20:03:50+09:00,未取得,https://www.pref.hokkaido.lg.jp/news/index.htm,HTTPのみのURL（要確認）: http://www.pref.hokkaido.lg.jp/news/index.html,新着情報一覧
+P01,北海道,2026-12-31T20:03:50+09:00,未取得,https://www.pref.hokkaido.lg.jp/category/d004/,ページ本文が空または動的レンダリング依存,採用・試験・資格
+P01,北海道,2026-12-31T20:03:50+09:00,未取得,https://www.pref.hokkaido.lg.jp/fs/1/3/2/6/1/9/1/2/_/02-1_%E3%80%90%E5%88%A5%E6%B7%BB2-1%E3%80%91%E6%8E%B2%E7%A4%BA%E7%94%A8%E5%90%8D%E7%B0%BF(%E4%BA%8B%E5%8B%99%E7%B3%BBC).pdf,"Client error '404 Not Found' for url 'https://www.pref.hokkaido.lg.jp/fs/1/3/2/6/1/9/1/2/_/02-1_%E3%80%90%E5%88%A5%E6%B7%BB2-1%E3%80%91%E6%8E%B2%E7%A4%BA%E7%94%A8%E5%90%8D%E7%B0%BF(%E4%BA%8B%E5%8B%99%E7%B3%BBC).pdf'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",‧

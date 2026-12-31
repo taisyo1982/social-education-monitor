@@ -36,30 +36,34 @@ FIELD = CORE + r"|生涯学習|公民館|社会教育施設|地域学校協働|�
 RECRUIT = r"採用|職員募集|職員を募集|職員の募集|職員公募|求人|任用|募集要項|募集要領|受験案内|社会教育主事補?の?募集|社会教育士の?募集|社会教育指導員の?募集|学芸員の?募集|司書の?募集"
 EDU = r"教育委員会|社会教育|生涯学習|公民館|教育文化|文化スポーツ"
 NEWS = r"新着情報|新着一覧|お知らせ一覧|町からのお知らせ|市からのお知らせ|更新情報"
-FIXED = r"会計年度任用|臨時職員|任期付[き]?職員|地域おこし協力隊|非常勤|契約社員"
-REGULAR = r"正規職員|正職員|任期の定めなし|任期の定めのない|一般行政職|常勤職員"
+FIXED = r"会計年度(?:任用)?職員|会計年度任用|臨時職員|任期付[き]?職員|任期の定め(?:が)?ある|任期の定めあり|地域おこし協力隊|非常勤|契約社員"
+REGULAR = r"正規職員|正職員|任期の定めなし|任期の定めのない|一般行政職|(?<!非)常勤職員"
 AGE = r"(?:満\s*)?\d{2}\s*歳\s*(?:以下|未満|以上|まで)|(?:昭和|平成|令和)\s*\d{1,2}\s*年\s*(?:\d{1,2}\s*月\s*\d{1,2}\s*日\s*)?(?:以降|以後|以前|生まれ)|年齢不問|年齢制限なし|年齢の制限はありません"
 AGE += r"|(?:19|20)\d{2}\s*年\s*(?:\d{1,2}\s*月\s*\d{1,2}\s*日\s*)?(?:以降|以後|以前|生まれ)|\d{2}\s*(?:歳)?\s*[~〜～–−-]\s*\d{2}\s*歳"
 DEADLINE = r"応募締切日?|募集締切日?|申込締切日?|申込期限|応募期限|受付期間|募集期間|申込期間|応募期間|申込受付期間|受付締切日?|受付期限|締切日|申込み期間"
 DATE = r"(?:(?:令和|平成|昭和)\s*(?:元|\d{1,2})\s*年|20\d{2}\s*年)\s*\d{1,2}\s*月\s*\d{1,2}\s*日|20\d{2}[-/.]\d{1,2}[-/.]\d{1,2}"
 DATE_RE = re.compile(DATE)
-VERSION = 4
+VERSION = 5
 RESULT_PAGE = r"(?:最終|第[12一二]次|補欠)?合格者|合格発表|採用試験実施状況|選考結果|試験結果"
 TEACHER = r"教員採用|教職員採用|教諭採用|教員選考|教員候補|教職員募集"
 OTHER_JOB = r"土木技師|土木技術|建築技術|機械技術|電気技術|保育士|看護師|薬剤師|医師|保健師|栄養士|消防吏員|測量技師|水産技師|給食調理員"
 FORM = r"履歴書|申込書|申請書|職務経歴書|記載例|受験票|面接カード|活動・調査等経歴書"
-CLOSED = r"受付(?:は|を)?終了|募集(?:は|を)?終了|受付を締め切|募集を締め切|受付終了いたしました|募集終了いたしました"
+CLOSED = r"(?:受付|募集|応募|申込(?:み)?)(?:期間)?(?:は|を|が)?(?:終了(?!後|前|予定|時|まで)|締め切|締切済)|現在(?:は)?応募終了|募集終了いたしました"
+CLOSED_TITLE = CLOSED + r"|[【\[（(]\s*(?:終了|締切済|受付終了)\s*[】\]）)]|(?:募集|受付)終了$"
+AGE_EXCEPTION = r"年齢(?:条件|要件|制限)?(?:に|が|を|は|の)?(?:[^。\n]{0,45}?(?:該当しない|該当しなかった|満たさない|超える|超過|外れる|対象外|合わない|上回る|問わず)[^。\n]{0,35}?(?:ご相談|御相談|応相談|相談可|相談に応じ|相談してください|相談下さい|相談ください)|\s*(?:について(?:は)?|に関して(?:は)?)?\s*(?:ご相談|御相談|応相談|相談可|相談に応じ|相談してください|相談下さい|相談ください))|年齢(?:条件|要件|制限)?[^。\n]{0,25}?(?:例外規定|制限を緩和|弾力的)"
+FIXED_PERIOD = r"(?:雇用|任用|契約)期間\s*[:：]?\s*(?:"+DATE+r")\s*(?:\([^)]{1,4}\))?\s*[~〜～–−-]\s*(?:"+DATE+r")"
+CONSULT_TAG = "年齢条件相談可（要確認）"
 DETAIL = r"受験資格|応募資格|応募要件|受験要件|募集要領|募集要項|実施要領|募集締切|採用予定日|採用予定人数|採用予定者数|職務内容|業務内容"
 SPECIAL = r"学芸員|図書館司書"
 CATEGORIES = ("採用","教育","新着")
 INTERVIEW = r"職員インタビュー|先輩職員|働いている職員の様子|職員の声|職員に聞いて|仕事紹介|職員紹介"
 ARCHIVE = r"過去の採用|過年度|採用試験の実施状況|過去の試験|アーカイブ|バックナンバー"
 ENTRY = {
-    "採用": r"(?:市|町|村|道|県|区)?職員採用(?:試験)?(?:情報|案内)?|採用情報|職員募集(?:情報)?|正規職員(?:採用)?|人事・採用",
+    "採用": r"(?:市|町|村|道|県|区)?職員採用(?:試験)?(?:情報|案内)?|採用情報|職員(?:を|の)?募集(?:情報|案内|します)?|正規職員(?:採用)?|正職員(?:の募集|募集|採用)?|人事・採用|職員採用・人事",
     "教育": r"教育委員会(?:事務局)?(?:社会教育部|教育部)?(?:社会教育課|生涯学習課)?|(?:教育部)?(?:社会教育|生涯学習)(?:課|文化課|推進課|係|部)?",
     "新着": r"新着(?:情報|一覧|記事)?|最新情報|お知らせ(?:一覧|情報)?|更新情報|市からのお知らせ|町からのお知らせ|村からのお知らせ",
 }
-ACTION_TAGS = {"優先確認", "社会教育主事等・要詳細確認", "要確認"}
+ACTION_TAGS = {CONSULT_TAG, "優先確認", "社会教育主事等・要詳細確認", "要確認"}
 
 
 
@@ -162,6 +166,7 @@ def priority(label, url, parent):
     if not field and re.search(TEACHER, label): return 0
     if not field and re.search(FIXED, label): return 0
     if not field and re.search(OTHER_JOB, label): return 0
+    if re.search(CORE,label) and (pdf or re.search(RECRUIT,label)): return 190
     if field and re.search(RECRUIT, label): return 145
     if field and pdf: return 140
     if re.search(RECRUIT, label): return 115
@@ -304,7 +309,14 @@ class Fetcher:
             raise ValueError("robots.txtで対象外")
 
     def get(self, url):
-        return decode_page(*self.raw(url))
+        try:
+            return decode_page(*self.raw(url))
+        except (httpx.RemoteProtocolError, httpx.ReadTimeout, httpx.ReadError, httpx.ConnectTimeout):
+            # PDFの一時的な通信切断だけを1回再試行する。robots・HTTPエラー・TLSエラーは迂回しない。
+            if not urlsplit(url).path.lower().endswith(".pdf"):
+                raise
+            time.sleep(max(2, self.delay))
+            return decode_page(*self.raw(url))
 
 
 def date_value(value):
@@ -385,7 +397,7 @@ def parse_deadline(text):
     for m in re.finditer(DEADLINE, text):
         span = text[m.end():m.end()+95]
         span = re.split(r"採用試験|採用予定日|試験実施|試験日|募集開始日|応募資格|受験資格|提出書類|選考方法|"+DEADLINE, span, maxsplit=1)[0]
-        if re.match(r"^[ :：]*(?:随時|採用予定者数|合格者が|定員に|採用者が|充足)", span):
+        if re.match(r"^[ :：]*(?:随時|採用予定者数|合格者が|定員に|採用者が|採用者決定|採用決定|充足|定員に達)", span):
             rolling = True
             continue
         dates = [x for x in DATE_RE.finditer(span) if date_value(x.group())]
@@ -424,13 +436,13 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
         return None
     preview = evidence(s, FIELD, 170, 6)
     local = " ".join(preview)
-    if not (re.search(RECRUIT, head) or (re.search(RECRUIT, local) and re.search(DETAIL, local))):
+    if not (re.search(RECRUIT, head) or (re.search(FIELD,head) and re.search(r"募集|採用",head)) or (re.search(RECRUIT, local) and re.search(DETAIL, local))):
         return None
     # 求人一覧は個別募集への入口。年齢や給与の混在による誤判定を防ぐ。
-    field_links = [(label,url) for label,url in page.links
+    field_links = [(label,url) for label,url in (page.main_links if page.main_links is not None else page.links)
                    if re.search(FIELD,label) and not re.search(RESULT_PAGE+"|"+FORM,label)
-                   and (re.search(RECRUIT,label) or urlsplit(url).path.lower().endswith(".pdf"))]
-    direct = bool(re.search(FIELD, head) and (re.search(RECRUIT, head) or re.search(DETAIL, s)))
+                   and (re.search(RECRUIT,label) or urlsplit(url).path.lower().endswith(".pdf") or (re.search(RECRUIT,head) and re.search(CORE,label) and len(label)<100))]
+    direct = bool(re.search(FIELD, head) and (re.search(RECRUIT, head) or re.search(r"募集|採用",head) or re.search(DETAIL, s)))
     listing = bool(not page.pdf and not direct and field_links)
     if not direct and not listing:
         # 職種が本文中にだけ記載される募集も残す。ただし詳細の根拠が必要。
@@ -442,7 +454,8 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
     target_terms = list(dict.fromkeys(m.group() for m in re.finditer(FIELD, head))) or fields
     # 学芸員・司書の資格はユーザーが取得済みと確認されていない。
     special_only = bool(re.search(SPECIAL, " ".join(target_terms)) and not re.search(CORE, " ".join(target_terms)))
-    if re.search(FIXED, head) and not re.search(REGULAR, head) and not mixed:
+    fixed_single = not mixed and bool(re.search(FIXED, head + " " + s[:850]) or re.search(FIXED_PERIOD,s)) and not re.search(REGULAR, head + " " + s[:850])
+    if fixed_single:
         employment = "有期・会計年度等（除外候補）"
     elif re.search(REGULAR, head + " " + local) and not re.search(FIXED, head + " " + local) and not mixed:
         employment = "正規の可能性"
@@ -467,24 +480,31 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
     deadline = parse_deadline(s) if not mixed else ""
     ended = bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}",deadline) and date.fromisoformat(deadline) < datetime.now(JST).date())
     # 終了文言は関連している単独の求人のみ判定。過去求人を併載するページは要照合。
-    explicit_closed = not mixed and bool(re.search(CLOSED, head + " " + local))
+    closed_title = bool(re.search(CLOSED_TITLE,norm(page.title))) or (page.pdf and bool(re.search(CLOSED_TITLE,norm(origin))))
+    explicit_closed = closed_title or (not mixed and bool(re.search(CLOSED, head + " " + local)))
+    # 年齢の相談規定は本人の応募資格を確定しない。複数職種の条件は結びつけない。
+    exception_evidence = evidence(s, AGE_EXCEPTION, 45, 3) if not mixed else []
     age_status = age_label(age, birth_year, target_age, birth_date)
+    if exception_evidence:
+        age_status = "年齢条件は相談可能（応募可否未確定）"
     tag = "要確認"
-    if listing: tag = "募集一覧（詳細リンク参照）"
+    if ended or explicit_closed: tag = "終了日候補あり"
+    elif listing: tag = "募集一覧（詳細リンク参照）"
     elif mixed: tag = "複数職種・要照合"
     elif employment.startswith("有期"): tag = "除外候補"
-    elif ended or explicit_closed: tag = "終了日候補あり"
+    elif exception_evidence and not special_only: tag = CONSULT_TAG
     elif age_status == "年齢上限対象外の可能性": tag = "年齢要件に注意"
     elif special_only: tag = "別資格要確認"
     elif employment == "正規の可能性" and age_status == "年齢条件適合の可能性": tag = "優先確認"
     elif re.search(CORE, head + " " + local): tag = "社会教育主事等・要詳細確認"
     content = {"url":page.url, "title":page.title, "terms":target_terms, "employment":employment, "age":age,
-               "age_status":age_status,"deadline":deadline,"deadline_evidence":deadline_evidence,
+               "age_status":age_status,"age_exception_evidence":exception_evidence,"closed_title":closed_title,"deadline":deadline,
+               "qualification_evidence":evidence(s, r"応募資格|応募要件|受験資格|社会教育主事(?:任用)?資格|社会教育士(?:の)?資格|普通自動車運転免許", 70, 4) if exception_evidence else [],"deadline_evidence":deadline_evidence,
                "salary_evidence":evidence(s, r"給料月額|基本給|初任給|給与", 70, 3),
                "job_evidence":evidence(s, r"業務内容|職務内容|仕事内容|勤務場所", 90, 3),
                "evidence":preview, "tag":tag, "detail_urls":[url for _,url in field_links]}
     # 年齢判定・募集終了の変化も記録する。URLの異なる同一文書は実行内で集約。
-    stable = {k:v for k,v in content.items() if k not in ("url","detail_urls")}
+    stable = {k:v for k,v in content.items() if k not in ("url","detail_urls") and (k not in ("age_exception_evidence","closed_title","qualification_evidence") or v)}
     content["digest"] = hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     content["document_digest"] = hashlib.sha256(s.encode()).hexdigest()
     return content
@@ -497,6 +517,7 @@ def task_lane(label, url, parent="", linked=False):
     if re.search(FIELD,label) and (re.search(RECRUIT,label) or linked or
                                   parent=="採用" and (re.search(r"募集|要項|要領|受験|職種",label) or urlsplit(url).path.lower().endswith(".pdf"))):
         return "detail"
+    if urlsplit(url).path.lower().endswith(".pdf"): return "detail"
     if entry_kind(label): return "basic"
     if parent=="採用" and re.search(r"募集|採用|受験|試験|要領|要項|案内",label):
         return "detail"
@@ -525,6 +546,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
     queues={"basic":[],"detail":[]}
     seen=set(); pages=[]; hits={}; failures={}; discovered={}; queued={}
     # 旧キューの組み替えのみ。DBの履歴やカーソルは保持される。
+    migration = resume if resume and resume.get("version")==4 else None
     if resume and resume.get("version")!=VERSION: resume=None
     if resume and not resume.get("pending") and not resume.get("errors"): resume=None
     done=set((resume or {}).get("done_urls",[]))
@@ -556,6 +578,11 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
         seq+=1
         heapq.heappush(queues[lane],(-score,seq,url,label,depth))
 
+    if migration:
+        for item in migration.get("pending",[])+migration.get("errors",[]):
+            u=item.get("url",""); label=item.get("label","")
+            if item.get("lane")=="detail" and re.search(FIELD,label) and priority(label,u,"採用"):
+                put(u,label,max(priority(label,u,"採用"),165),0,"detail",True,True)
     if resume:
         for item in resume.get("pending",[]):
             lane=item.get("lane") or task_lane(item["label"],item["url"])
@@ -571,7 +598,10 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
         for i,u in enumerate(urls):
             put(u,k,175 if i==0 else 145,0,"basic",True,True)
     for u in seeds:
-        put(u,"既知の公式ページ",150,0,"basic",not resume,True)
+        if urlsplit(u).path.lower().endswith(".pdf"):
+            put(u,"既知の公式募集要領",200,0,"detail",True,True)
+        else:
+            put(u,"既知の公式ページ",150,0,"basic",not resume,True)
     for old in previous:
         put(old,"前回検出した募集",175,0,"detail",True,True)
 
@@ -641,7 +671,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                     if url!=root and (ll,lu) not in main_links and not lk and not re.search(FIELD,ll) and not is_linked:
                         omitted.add(lu); continue
                     if is_linked or next_lane=="detail" and re.search(FIELD,ll):
-                        score=max(score,160)
+                        score=max(score,190 if re.search(CORE,ll) else 160)
                     elif lk and lk not in current:
                         score=max(score,166); next_lane="basic"
                     # 講座・一般施設情報は入口の確認後は探索しない。過年度の一般採用は低優先・調査範囲外。
@@ -728,6 +758,8 @@ def record(db, result):
     seen_docs = set()
     # 個別募集まで取得した場合は、同じ求人の一覧ページを詳細通知しない。
     detailed = {h["url"]:h for h in result["hits"] if h["tag"] not in ("募集一覧（詳細リンク参照）","複数職種・要照合")}
+    closed_links = {u for h in result["hits"] if h.get("closed_title") for u in h.get("detail_urls",[])}
+    open_links = {u for h in result["hits"] if h["tag"]!="終了日候補あり" for u in h.get("detail_urls",[])}
     prior_docs = {}
     for url, data in db.execute("SELECT url,data FROM findings WHERE code=?",(result["code"],)):
         data=json.loads(data)
@@ -735,6 +767,9 @@ def record(db, result):
             prior_docs.setdefault(data["document_digest"],[]).append((url,data))
     for h in sorted(result["hits"], key=lambda x: (x["tag"] not in ACTION_TAGS, not x["url"].lower().endswith(".pdf"))):
         h=dict(h)
+        if h["tag"] in ACTION_TAGS and h["url"] in closed_links - open_links:
+            h["tag"]="終了日候補あり"
+            h["digest"]=hashlib.sha256((h["digest"]+"|リンク元募集終了").encode()).hexdigest()
         core = any(re.search(CORE,t) for t in h["terms"])
         links=h.get("detail_urls",[])
         linked_core = any(url in detailed and any(re.search(CORE,t) for t in detailed[url]["terms"]) for url in links)
@@ -775,7 +810,7 @@ def write_report(results, changes, next_code, scope, out, db):
     report_total = sum(historical[c]=="確認範囲充足" for c in recorded)
     attempted = [r for r in results if not r["code"].startswith("P")]
     # 集計上の「閲覧済み」は少なくとも本文を取得した自治体。完全網羅とは別。
-    lines = [f"# 社会教育系採用監視 v0.4 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
+    lines = [f"# 社会教育系採用監視 v0.5 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
         f"- 対象: {scope} / 今回自治体巡回 {len(attempted)} / 本文取得 {sum(bool(r['pages']) for r in attempted)}",
         f"- 確認範囲充足 {sum(r['status']=='確認範囲充足' for r in attempted)} / 部分・未確認 {sum(r['status']!='確認範囲充足' for r in attempted)}",
         f"- 累積台帳: {len(recorded)}/{len(codes)} 自治体に巡回記録あり / 確認範囲充足 {report_total} / 未巡回 {len(codes)-len(recorded)}",
@@ -788,11 +823,13 @@ def write_report(results, changes, next_code, scope, out, db):
         f"- 本文・リンク差分: 新規 {sum(r.get('diff_counts',{}).get('新規',0) for r in results)} / 変更 {sum(r.get('diff_counts',{}).get('変更',0) for r in results)} / 変更なし {sum(r.get('diff_counts',{}).get('変更なし',0) for r in results)}",
         f"- 低優先探索省略: {sum(r.get('omitted_discovery',0) for r in results)} URL（調査範囲外・求人なしとは判定しない）",
         f"- 次回開始: {next_code}", "", "## 新規・更新候補", ""]
-    for c in sorted(primary,key=lambda x: (x["tag"] not in ("優先確認","社会教育主事等・要詳細確認"),x["prefecture"],x["name"])):
+    for c in sorted(primary,key=lambda x: ({CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(x["tag"],3),x["prefecture"],x["name"])):
         lines += [f"### {c['type']}｜{c['prefecture']} {c['name']}｜{c['tag']}",
                   f"- 公式URL: {c['url']}",f"- ページ名: {c['title']}",f"- 職種語: {'、'.join(c['terms'])}",
                   f"- 雇用形態: {c['employment']}",f"- 年齢: {c['age_status']}／{'、'.join(c['age']) or '記載抽出なし'}",
                   f"- 締切候補: {c['deadline'] or '要確認'}",
+                  *([f"- 年齢相談の根拠: {c['age_exception_evidence'][0]}"] if c.get("age_exception_evidence") else []),
+                  *([f"- 資格要件の根拠: {' / '.join(c['qualification_evidence'][:2])}"] if c.get("qualification_evidence") else []),
                   f"- 根拠抜粋: {' / '.join(c['evidence'][:2]) or '本文を確認'}",
                   f"- 給与等: {' / '.join(c['salary_evidence'][:1]) or '要確認'}",
                   f"- 業務等: {' / '.join(c['job_evidence'][:1]) or '要確認'}",""]
@@ -870,7 +907,7 @@ def run(args):
     db=sqlite3.connect(args.state/"monitor.sqlite3")
     setup(db)
     try:
-        batch,retry,pri=select_batch(db,rows,args.scope,args.batch,args.retry,["015121","016080","016624","016632"])
+        batch,retry,pri=select_batch(db,rows,args.scope,args.batch,args.retry,["015121","016080","016624","016632","015172","015857"])
         selected=batch+retry+pri
         if args.prefectures: selected += pref_rows if args.scope=="all" else [r for r in pref_rows if r["prefecture"]==args.scope]
         tasks={}
@@ -916,8 +953,8 @@ def run(args):
         db.execute("INSERT OR REPLACE INTO runs VALUES (?,?,?,?)",(rid,now(),args.scope,report))
         db.execute("DELETE FROM runs WHERE id NOT IN (SELECT id FROM runs ORDER BY at DESC LIMIT 30)")
         db.execute("DELETE FROM outbox WHERE sent=1 AND id NOT IN (SELECT id FROM outbox WHERE sent=1 ORDER BY id DESC LIMIT 30)")
-        interesting=[c for c in changes if c["tag"] in ACTION_TAGS]
-        msg=f"社会教育採用監視 v0.4 {datetime.now(JST):%m/%d %H:%M}\n今回 {len(batch)}自治体＋再確認{len(retry)}＋重点{len(pri)}\n本文取得 {sum(bool(r['pages']) for r in results if not r['code'].startswith('P'))}自治体\n都道府県 {sum(r['code'].startswith('P') for r in results)}件試行\n通知対象の新規・更新候補 {len(interesting)}件（参考・対象外 {len(changes)-len(interesting)}件）\n次回 {next_code}"
+        interesting=sorted((c for c in changes if c["tag"] in ACTION_TAGS),key=lambda c:{CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(c["tag"],3))
+        msg=f"社会教育採用監視 v0.5 {datetime.now(JST):%m/%d %H:%M}\n今回 {len(batch)}自治体＋再確認{len(retry)}＋重点{len(pri)}\n本文取得 {sum(bool(r['pages']) for r in results if not r['code'].startswith('P'))}自治体\n都道府県 {sum(r['code'].startswith('P') for r in results)}件試行\n通知対象の新規・更新候補 {len(interesting)}件（参考・対象外 {len(changes)-len(interesting)}件）\n次回 {next_code}"
         for c in interesting[:8]:
             msg+=f"\n\n{c['name']}｜{c['tag']}\n{c['age_status']}\n{c['url']}"
         if os.environ.get("REPORT_URL"): msg+="\n\n詳細: "+os.environ["REPORT_URL"]

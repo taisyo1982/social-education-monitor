@@ -98,9 +98,39 @@
       "https://www.city.ashibetsu.hokkaido.jp/kosodate/manabi/"
     ]
   },
+  "012262": {
+    "教育": [
+      "https://www.city.sunagawa.hokkaido.jp/kosodate_kyouiku/syakaikyouiku/index.html"
+    ],
+    "新着": [
+      "https://www.city.sunagawa.hokkaido.jp/shisei/news/index.html"
+    ]
+  },
+  "015172": {
+    "採用": [
+      "https://www.town.rebun.hokkaido.jp/hotnews/category/117.html"
+    ],
+    "教育": [
+      "https://www.town.rebun.hokkaido.jp/kyoiku/"
+    ],
+    "新着": [
+      "https://www.town.rebun.hokkaido.jp/hotnews/backnumber/"
+    ]
+  },
   "015181": {
     "採用": [
       "https://rishiri-town.jp/announcement-category/recruit/"
+    ]
+  },
+  "015857": {
+    "採用": [
+      "https://www.town.abira.lg.jp/gyosei/saiyo"
+    ],
+    "教育": [
+      "https://www.town.abira.lg.jp/kosodate/kyoikuiinkai"
+    ],
+    "新着": [
+      "https://www.town.abira.lg.jp/oshirase"
     ]
   },
   "016624": {

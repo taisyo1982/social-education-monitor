@@ -3,10 +3,12 @@ import csv
 import tempfile
 import sqlite3
 import unittest
+from unittest.mock import patch
+import httpx
 from datetime import date, datetime
 from pathlib import Path
 from monitor import (BASE, Page, age_label, candidate, crawl, decode_page,
-                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason)
+                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind)
 
 class MonitorTests(unittest.TestCase):
     def test_registry(self):
@@ -249,7 +251,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.4",report)
+            self.assertIn("v0.5",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))
@@ -277,5 +279,83 @@ class MonitorTests(unittest.TestCase):
         self.assertEqual(1,r["detail_remaining"])
         self.assertEqual("詳細未完了",r["detail_status"])
         self.assertEqual("detail",r["pending"][0]["lane"])
+
+
+    def test_v5_rebun_age_exception(self):
+        p=Page("https://city.example/rebun.pdf","rebun.pdf",
+               "1 採用区分 社会教育主事、社会教育士 2 採用人員 1名 3 業務内容 社会教育事業 "
+               "4 応募要件 社会教育主事任用資格及び社会教育士資格を有する方 "
+               "上記いずれかを満たす方で満40歳以下の方(採用日現在) (年齢が該当しない場合はご相談ください) "
+               "8 採用年月日 随時 12 募集期間 随時(採用者決定まで)",[],True)
+        h=candidate(p,"既知の公式募集要領",1982,45)
+        self.assertEqual(CONSULT_TAG,h["tag"])
+        self.assertIn(h["tag"],ACTION_TAGS)
+        self.assertEqual(["満40歳以下"],h["age"])
+        self.assertIn("応募可否未確定",h["age_status"])
+        self.assertIn("年齢が該当しない場合",h["age_exception_evidence"][0])
+        self.assertIn("随時",h["deadline"])
+        p.text=p.text.replace("年齢が該当しない場合はご相談ください","年齢条件 満40歳以下 勤務地についてご相談ください")
+        self.assertEqual("年齢要件に注意",candidate(p,"既知の公式募集要領",1982,45)["tag"])
+
+    def test_v5_abira_closed_and_fixed(self):
+        u="https://city.example/"
+        p=Page(u+"closed","安平町職員採用試験 独自試験【終了】",
+                "募集職種 一般事務職 土木職 保健師 社会教育主事 受付期間 7月1日~8月14日 募集要項",
+                [("社会教育主事募集要項",u+"old.pdf")])
+        h=candidate(p,"職員採用",1982,45)
+        self.assertEqual("終了日候補あり",h["tag"])
+        child=Page(u+"old.pdf","old.pdf","社会教育主事 正職員 募集要項 満50歳以下",[],True)
+        db=sqlite3.connect(":memory:"); setup(db)
+        result={"code":"015857","name":"安平町","prefecture":"北海道","at":"now","status":"部分確認","hits":[h,candidate(child,"社会教育主事募集要項",1982,45)]}
+        self.assertFalse(any(c["tag"] in ACTION_TAGS for c in record(db,result)))
+        p=Page(u+"fixed","集落支援員(地域学校協働コーディネーター)募集のお知らせ",
+               "採用情報 会計年度職員 集落支援員(地域学校協働コーディネーター)を募集 雇用期間 令和9年4月1日~令和10年3月31日",[])
+        self.assertEqual("除外候補",candidate(p,"",1982,45)["tag"])
+        p.text=p.text.replace("会計年度職員 ","")
+        self.assertEqual("除外候補",candidate(p,"",1982,45)["tag"])
+
+    def test_v5_closed_and_mixed_consultation(self):
+        u="https://city.example/"
+        p=Page(u+"closed","社会教育主事募集","正職員 社会教育主事 募集期間終了 年齢要件 満40歳以下 年齢が該当しない場合はご相談ください",[])
+        self.assertEqual("終了日候補あり",candidate(p,"",1982,45)["tag"])
+        p=Page(u+"mixed","社会教育主事・保健師募集","採用 応募要件 保健師 年齢が該当しない場合はご相談ください 社会教育主事 募集要項",[])
+        self.assertEqual("複数職種・要照合",candidate(p,"",1982,45)["tag"])
+        p=Page(u+"active","社会教育主事募集","正職員 社会教育主事 応募資格 満45歳以下 受付終了後に書類を送付します",[])
+        self.assertEqual("優先確認",candidate(p,"",1982,45)["tag"])
+
+    def test_v5_priority_pdf_and_migration(self):
+        u="https://city.example/"
+        calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u:
+                    return Page(u,"公式ホーム","町の情報",[("職員採用",u+"jobs")])
+                if url.endswith("jobs"):
+                    return Page(url,"職員を募集します","正職員採用一覧",[(f"学芸員募集要領{i}",u+f"other{i}.pdf") for i in range(20)]+[("社会教育主事 及び 社会教育士 (359.1KB)",u+"core.pdf")])
+                return Page(url,"募集要領","社会教育主事 正職員 募集要項 満45歳以下",[],True)
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=4,basic_pages=2,depth=3,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"015172","name":"礼文町","prefecture":"北海道","homepage":u}
+        r=crawl(row,[u+"direct.pdf"],[],a,Fake,resume={"version":4,"pending":[{"url":u+"retry.pdf","label":"社会教育主事募集要領","lane":"detail","score":160,"depth":2}]})
+        self.assertEqual([u+"direct.pdf",u+"retry.pdf"],calls[2:4])
+        self.assertTrue(any(x["url"]==u+"core.pdf" for x in r["pending"]))
+        calls.clear()
+        r=crawl(row,[],[],a,Fake)
+        self.assertEqual(u+"core.pdf",calls[2])
+        self.assertEqual("採用",entry_kind("職員を募集します"))
+
+    def test_v5_transient_pdf_retry(self):
+        f=Fetcher({"city.example"})
+        try:
+            with patch.object(f,"raw",side_effect=[httpx.RemoteProtocolError("disconnect"),("https://city.example/a.pdf",b"ok","application/pdf")]) as raw, patch("monitor.decode_page",return_value="ok"), patch("monitor.time.sleep"):
+                self.assertEqual("ok",f.get("https://city.example/a.pdf"))
+                self.assertEqual(2,raw.call_count)
+            with patch.object(f,"raw",side_effect=ValueError("robots.txtで対象外")) as raw:
+                with self.assertRaises(ValueError): f.get("https://city.example/a.pdf")
+                self.assertEqual(1,raw.call_count)
+        finally:
+            f.close()
 
 if __name__=="__main__": unittest.main()

@@ -9,7 +9,7 @@ import httpx
 from datetime import date, datetime
 from pathlib import Path
 from monitor import (BASE, Page, age_label, candidate, crawl, decode_page,
-                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind, notify_outbox, line_test, pdf_text)
+                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind, notify_outbox, line_test, pdf_text, exclusion_reason, canonical, entry_label)
 
 class MonitorTests(unittest.TestCase):
     def test_registry(self):
@@ -252,7 +252,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.6",report)
+            self.assertIn("v0.7",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))
@@ -451,5 +451,94 @@ class MonitorTests(unittest.TestCase):
         self.assertIn(u+"detail.pdf",calls)
         r=crawl(row,[u+"index"],[],a,Fake,resume={"version":6,"pending":[{"url":u+"detail.pdf","label":"社会教育主事募集要領","lane":"detail","score":160,"depth":2}],"done_urls":[u+"index"]})
         self.assertIn(u+"index",[p["url"] for p in r["pages"]])
+
+    def test_v7_non_recruit_documents_and_generic_requirements(self):
+        u="https://city.example/"
+        for label,path in [
+            ("教育委員会会議録", "R8/R810kyouikuiinkaigi.pdf"),
+            ("平成30年度点検・評価", "h30_tenkenhyoka.pdf"),
+            ("社会教育中期推進計画", "plan.pdf"),
+            ("町内事業者の求人", "job.pdf"),
+            ("募集要領", "shite_kan/yoko/park.pdf"),
+            ("PDF", "kaigiroku/20180122kaigiroku.pdf"),
+            ("新着図書案内", "library.pdf"),
+        ]:
+            self.assertTrue(exclusion_reason(label,u+path))
+            self.assertEqual(0,priority(label,u+path,"採用"))
+        self.assertGreater(priority("募集要項",u+"20261231.pdf","採用"),0)
+        self.assertGreater(priority("PDF",u+"20261231.pdf","採用"),0)
+        self.assertGreater(priority("社会教育主事及び社会教育士 (359KB)",u+"a.pdf","採用"),150)
+        self.assertGreater(priority("PDF",u+"syakaisyuji.pdf","教育"),150)
+        self.assertTrue(exclusion_reason("PDF",u+"a.pdf","教育委員会議事録"))
+        self.assertFalse(exclusion_reason("社会教育主事募集",u+"a.pdf","教育委員会議事録"))
+
+    def test_v7_migration_preserves_recruit_and_prunes_noise(self):
+        u="https://city.example/"
+        calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u:
+                    return Page(url,"公式ホーム","町の情報",[("職員採用情報",u+"jobs"),("教育委員会",u+"edu"),("新着情報",u+"news")])
+                if url==u+"jobs": return Page(url,"職員採用情報","職員採用情報のページ",[("募集要項",u+"new.pdf"),("PDF",u+"20261231.pdf")])
+                if url==u+"edu": return Page(url,"教育委員会","教育情報",[("教育委員会会議録",u+"kaigiroku.pdf"),("社会教育計画",u+"plan.pdf")])
+                if url==u+"news": return Page(url,"新着情報","新着情報の本文",[])
+                return Page(url,"募集要項","社会教育主事 正職員 募集要項 満45歳以下",[],True)
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=12,basic_pages=4,depth=3,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"014567","name":"愛別町","prefecture":"北海道","homepage":u}
+        prior={"version":6,"done_urls":[u,u+"jobs"],"pending":[
+            {"url":u+"R810kyouikuiinkaigi.pdf","label":"PDF","lane":"detail","score":190,"depth":2},
+            {"url":u+"old.pdf","label":"社会教育主事募集要領","lane":"detail","score":190,"depth":2}]}
+        r=crawl(row,[],[],a,Fake,resume=prior)
+        self.assertTrue(r["basic_complete"])
+        self.assertGreaterEqual(r["excluded_nonrecruit"],3)
+        self.assertNotIn(u+"R810kyouikuiinkaigi.pdf",calls)
+        self.assertNotIn(u+"kaigiroku.pdf",calls)
+        self.assertIn(u+"old.pdf",calls)
+        self.assertIn(u+"new.pdf",calls)
+        self.assertIn(u+"20261231.pdf",calls)
+
+    def test_v7_refresh_and_manual_review(self):
+        u="https://city.example/"
+        calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u: return Page(url,"公式ホーム","町の情報",[("職員採用情報",u+"jobs"),("教育委員会",u+"edu"),("新着情報",u+"news")])
+                if url==u+"jobs": return Page(url,"職員採用情報","採用の案内",[("社会教育主事募集要項",u+"job.pdf")])
+                if url==u+"edu": return Page(url,"教育委員会","教育情報",[])
+                if url==u+"news": return Page(url,"新着情報","新着情報",[])
+                raise ValueError("PDFの文字抽出不能（画像PDF等、手動確認）")
+        a=argparse.Namespace(delay=1,allow_http=False,max_pages=10,basic_pages=4,depth=3,birth_year=1982,target_age=45,birth_date=None)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        prior={"version":VERSION,"done_urls":[u+"jobs",u+"job.pdf"],"pending":[{"url":u+"edu","label":"教育委員会","lane":"basic","score":132,"depth":1}]}
+        r=crawl(row,[],[],a,Fake,resume=prior)
+        self.assertIn(u+"jobs",calls)
+        self.assertIn(u+"job.pdf",calls)
+        self.assertTrue(r["errors"][0]["manual"])
+        self.assertEqual("詳細未完了",r["detail_status"])
+        self.assertTrue(blocked_reason("ページ本文が空または動的レンダリング依存"))
+        self.assertEqual("",entry_label(Page(u+"senkyo/oshirase/","お知らせ","選挙情報",[]),"お知らせ"))
+        self.assertEqual(u+"%E5%85%AC",canonical(u+"%e5%85%ac"))
+
+    def test_v7_active_candidates_report(self):
+        db=sqlite3.connect(":memory:"); setup(db)
+        u="https://city.example/"
+        h=candidate(Page(u+"active","社会教育主事募集","正職員 社会教育主事募集 応募資格 年齢不問",[]),"",1982,45)
+        r={"code":"011002","name":"札幌市","prefecture":"北海道","at":"2026-12-31T19:42:00+09:00","status":"部分確認","hits":[h],"pages":[],"errors":[],"coverage":[],"queue_remaining":0}
+        record(db,r)
+        with tempfile.TemporaryDirectory() as t:
+            out=Path(t)
+            report,_=write_report([r],[],"012025 北海道函館市","北海道",out,db)
+            self.assertIn("継続確認候補",report)
+            with (out/"active_candidates.csv").open(encoding="utf-8-sig",newline="") as f:
+                rows=list(csv.DictReader(f))
+            self.assertEqual(1,len(rows))
+            self.assertEqual(u+"active",rows[0]["url"])
+            self.assertIn("要確認",rows[0]["status"])
 
 if __name__=="__main__": unittest.main()

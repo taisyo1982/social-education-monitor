@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from datetime import date, datetime
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode, unquote
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
@@ -43,7 +43,7 @@ AGE += r"|(?:19|20)\d{2}\s*年\s*(?:\d{1,2}\s*月\s*\d{1,2}\s*日\s*)?(?:以降|
 DEADLINE = r"応募締切日?|募集締切日?|申込締切日?|申込期限|応募期限|受付期間|募集期間|申込期間|応募期間|申込受付期間|受付締切日?|受付期限|締切日|申込み期間"
 DATE = r"(?:(?:令和|平成|昭和)\s*(?:元|\d{1,2})\s*年|20\d{2}\s*年)\s*\d{1,2}\s*月\s*\d{1,2}\s*日|20\d{2}[-/.]\d{1,2}[-/.]\d{1,2}"
 DATE_RE = re.compile(DATE)
-VERSION = 6
+VERSION = 7
 RESULT_PAGE = r"(?:最終|第[12一二]次|補欠)?合格者|合格発表|採用試験実施状況|選考結果|試験結果"
 TEACHER = r"教員採用|教職員採用|教諭採用|教員選考|教員候補|教職員募集"
 OTHER_JOB = r"土木技師|土木技術|建築技術|機械技術|電気技術|保育士|看護師|薬剤師|医師|保健師|栄養士|消防吏員|測量技師|水産技師|給食調理員"
@@ -59,10 +59,16 @@ CATEGORIES = ("採用","教育","新着")
 INTERVIEW = r"職員インタビュー|先輩職員|働いている職員の様子|職員の声|職員に聞いて|仕事紹介|職員紹介"
 ARCHIVE = r"過去の(?:職員)?採用|過年度|採用試験の実施状況|過去の試験|アーカイブ|バックナンバー"
 ENTRY = {
-    "採用": r"(?:市|町|村|道|県|区)?職員採用(?:試験)?(?:情報|案内)?|採用情報|職員(?:を|の)?募集(?:情報|案内|します)?|正規職員(?:採用)?|正職員(?:の募集|募集|採用)?|人事・採用|職員採用・人事",
-    "教育": r"教育委員会(?:事務局)?(?:社会教育部|教育部)?(?:社会教育課|生涯学習課)?|(?:教育部)?(?:社会教育|生涯学習)(?:課|文化課|推進課|係|部)?",
-    "新着": r"新着(?:情報|一覧|記事)?|最新情報|お知らせ(?:一覧|情報)?|更新情報|市からのお知らせ|町からのお知らせ|村からのお知らせ",
+    "採用": r"(?:市|町|村|道|県|区)?職員採用(?:試験)?(?:情報|案内)?|採用情報|職員(?:を|の)?募集(?:情報|案内|します)?|正規職員(?:採用)?|正職員(?:の募集|募集|採用)?|人事・採用|職員採用・人事|人事(?:・|・職員)?採用(?:情報)?|職員採用情報一覧|職員募集情報一覧|職員採用・募集情報|採用・募集情報|職員採用試験のご案内|職員採用試験案内|職員採用について|職員募集について|職員採用情報について|職員採用試験情報|正規職員採用情報|正職員採用情報|採用試験情報|職員採用・人事情報|職員の採用",
+    "教育": r"教育委員会(?:事務局)?(?:社会教育部|教育部)?(?:社会教育課|生涯学習課)?|(?:教育部)?(?:社会教育|生涯学習)(?:課|文化課|推進課|係|部|について)?|教育委員会の概要|教育委員会について|教育委員会(?:事務局)?のページ|社会教育・生涯学習|生涯学習・社会教育|社会教育・文化|生涯学習・文化",
+    "新着": r"新着(?:情報|一覧|記事)?|最新情報|お知らせ(?:一覧|情報)?|更新情報|市からのお知らせ|町からのお知らせ|村からのお知らせ|新着情報一覧|お知らせ・新着情報|新着・更新情報|新着のお知らせ|最新のお知らせ",
 }
+# 採用目的と明らかに異なる文書。曖昧な添付ファイルは採用ページの文脈で扱う。
+NON_RECRUIT = r"教育委員会(?:会議|定例会|臨時会|議事録|会議録|開催結果|点検)|会議録|議事録|点検[・･と及び]?評価|社会教育(?:中期|推進|基本)*計画|生涯学習(?:推進|基本|中期)*計画|新着図書|閲覧雑誌|図書案内|利用予約|施設予約|指定管理者|入札|仕様書|企画書作成要領|選定委員会|定員適正化|人材育成(?:基本)?方針|人事異動|特定事業主行動計画|給与公表|人事行政の運営等の状況|町内事業者の求人|市内事業者の求人|民間求人|民間企業求人|町内企業求人|近隣企業求人|消防団員募集|ボランティア募集|参加者募集|講座受講者募集"
+NON_RECRUIT_PATH = r"kaigiroku|kyouikuiinkaigi|kyouikuiinkaikaisaikekka|tenken[_-]?(?:hyouka|hyoka)|hyoukahoukoku|tekiseika|tokuteijigyounushi|jinzaiikusei|/riyou/yoyaku/|/shite_kan/|/minkankyujin/|/chonaikigyo/|/kinrinkigyo/|/gikaidayori/|/gikai-dayori/"
+JOB_PATH = r"(?:^|[/_-])(?:saiyo(?:u)?|recruit(?:ment)?|shokuinsaiyo(?:u)?|syokuinsaiyo(?:u)?|seisyokuin|seikisyokuin|shokuinbosyu|syokuinbosyu|jinji[_-]saiyo(?:u)?)(?:[/_.-]|$)"
+CORE_PATH = r"syakaikyouikushuji|shakaikyoikushuji|syakaisyuji|shakaishuji"
+HIRING_CUE = r"職員(?:採用|募集|公募|を募集|の募集)|採用(?:試験|予定|資格|募集|要項|要領)|正(?:規)?職員|受験案内|募集要(?:項|領)|応募資格|採用情報"
 ACTION_TAGS = {CONSULT_TAG, "優先確認", "社会教育主事等・要詳細確認", "要確認"}
 
 
@@ -118,7 +124,8 @@ def canonical(url):
     if re.search(r"(?:^|&)(?:utm_[^=]+|fbclid|gclid)=", q, re.I):
         q = urlencode([(k,v) for k,v in parse_qsl(q,keep_blank_values=True)
                        if not re.match(r"utm_|fbclid$|gclid$",k,re.I)])
-    return urlunsplit((p.scheme, p.netloc.lower(), p.path or "/", q, ""))
+    path=re.sub(r"%[0-9a-fA-F]{2}",lambda m:m.group().upper(),p.path or "/")
+    return urlunsplit((p.scheme, p.netloc.lower(), path, q, ""))
 
 
 def hostkey(url):
@@ -149,7 +156,10 @@ def entry_label(page, label):
     if page.pdf:
         return ""
     result=entry_kind(page.title)
-    if result: return result
+    if result:
+        if result=="新着" and re.search(r"/(?:senkyo|gikai|bousai|bosai|kankou|kanko|tourism|hospital|byoin)/",urlsplit(page.url).path,re.I):
+            return ""
+        return result
     linked=entry_kind(label)
     return linked if linked and kind(page.title)==linked else ""
 
@@ -172,11 +182,27 @@ def old_link(label,url):
     return False
 
 
-def priority(label, url, parent):
+def exclusion_reason(label, url, parent_title=""):
+    """明白な非採用文書だけを除外。採用要領らしい不明PDFは見捨てない。"""
+    label=norm(label)
+    path=unquote(urlsplit(url).path).lower()
+    identity=label+" "+path
+    if re.search(CORE,label) and re.search(r"採用|募集|求人|任用",label) and not re.search(r"計画|会議録|議事録|点検|評価|参加者|指定管理",label):
+        return ""
+    if re.search(NON_RECRUIT,identity) or re.search(NON_RECRUIT_PATH,path,re.I):
+        return "採用と無関係な文書・ページ"
+    if re.search(NON_RECRUIT,parent_title) and path.endswith(".pdf") and not re.search(HIRING_CUE,label) and not re.search(CORE_PATH,path):
+        return "非採用ページの添付文書"
+    return ""
+
+
+def priority(label, url, parent, parent_title=""):
+
     label = norm(label)
     path = urlsplit(url).path.lower()
     pdf = path.endswith(".pdf")
-    if ignored_url(url): return 0
+    if ignored_url(url) or exclusion_reason(label,url,parent_title): return 0
+    if re.search(CORE_PATH,unquote(path),re.I): return 190
     if re.search(INTERVIEW,label) and not re.search(r"募集要項|募集要領",label): return 0
     if (re.search(ARCHIVE,label) or re.search(r"/(?:kako|archive)/|@archive",url,re.I)) and not re.search(CORE,label): return 0
     if old_link(label,url) and not re.search(CORE,label): return 20
@@ -189,7 +215,8 @@ def priority(label, url, parent):
     if not field and re.search(OTHER_JOB, label): return 0
     if re.search(CORE,label) and (pdf or re.search(RECRUIT,label)): return 190
     if field and re.search(RECRUIT, label): return 145
-    if field and pdf: return 140
+    if field and pdf and parent=="採用": return 140
+    if pdf and parent!="採用" and not re.search(HIRING_CUE,label): return 0
     if re.search(RECRUIT, label): return 115
     if re.search(NEWS, label): return 112
     if re.search(r"教育委員会|社会教育課|生涯学習課|生涯学習推進課|社会教育係|生涯学習係|教育文化課|公民館一覧", label) and len(label)<45:
@@ -197,8 +224,10 @@ def priority(label, url, parent):
     if field: return 95 if parent == "採用" else 60
     if re.search(EDU, label): return 75
     if re.search(r"サイトマップ|組織一覧|各課の案内|行政情報|市政情報|町政情報|村政情報", label): return 60
-    if parent == "採用" and pdf: return 70 if re.search(r"募集|要項|案内|試験|受験|詳細", label) else 0
+    if parent == "採用" and pdf:
+        return 92 if re.search(r"募集|要項|要領|案内|試験|受験|詳細", label) else 55
     if parent in ("採用", "教育", "新着") and re.search(r"募集|要項|案内|試験|受験|詳細|一覧|次へ", label): return 55
+    if re.search(JOB_PATH,path,re.I): return 125
     if re.search(r"saiyo|saiyou|recruit|bosyu|bosh[u]?u|shokuin", path, re.I): return 62
     return 0
 
@@ -447,7 +476,7 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
     title = norm(page.title + " " + origin)
     # PDFのファイル名は職種を示さないため、冒頭の募集表題も評価する。
     head = title + (" " + s[:420] if page.pdf else "")
-    if ignored_url(page.url) or re.search(INTERVIEW,title):
+    if ignored_url(page.url) or exclusion_reason(title,page.url) or re.search(INTERVIEW,title):
         return None
     if re.search(RESULT_PAGE, title) or (re.search(TEACHER, title) and not re.search(FIELD, title)):
         return None
@@ -462,7 +491,7 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
         return None
     # 求人一覧は個別募集への入口。年齢や給与の混在による誤判定を防ぐ。
     field_links = [(label,url) for label,url in (page.main_links if page.main_links is not None else page.links)
-                   if re.search(FIELD,label) and not re.search(RESULT_PAGE+"|"+FORM,label)
+                   if re.search(FIELD,label) and not exclusion_reason(label,url,page.title) and not re.search(RESULT_PAGE+"|"+FORM,label)
                    and (re.search(RECRUIT,label) or urlsplit(url).path.lower().endswith(".pdf") or (re.search(RECRUIT,head) and re.search(CORE,label) and len(label)<100))]
     direct = bool(re.search(FIELD, head) and (re.search(RECRUIT, head) or re.search(r"募集|採用",head) or re.search(DETAIL, s)))
     listing = bool(not page.pdf and not direct and field_links)
@@ -537,12 +566,14 @@ def candidate(page, origin, birth_year, target_age, birth_date=None):
 def task_lane(label, url, parent="", linked=False):
     """採用詳細と入口探索を分ける。職種不詳の募集要領も詳細候補に残す。"""
     label=norm(label)
-    if ignored_url(url): return ""
+    if ignored_url(url) or exclusion_reason(label,url): return ""
     if re.search(FIELD,label) and (re.search(RECRUIT,label) or linked or
                                   parent=="採用" and (re.search(r"募集|要項|要領|受験|職種",label) or urlsplit(url).path.lower().endswith(".pdf"))):
         return "detail"
     if urlsplit(url).path.lower().endswith(".pdf"): return "detail"
     if entry_kind(label): return "basic"
+    if re.search(JOB_PATH,urlsplit(url).path,re.I) and not re.search(HIRING_CUE+"|"+FIELD,label):
+        return "basic"
     if parent=="採用" and re.search(r"募集|採用|受験|試験|要領|要項|案内",label):
         return "detail"
     if re.search(RECRUIT,label) and not re.search(TEACHER,label):
@@ -552,12 +583,12 @@ def task_lane(label, url, parent="", linked=False):
 
 
 def blocked_reason(reason):
-    return bool(re.search(r"robots\.txt|403 Forbidden|SSL:|CERTIFICATE_VERIFY_FAILED|未登録ドメイン|公開IP以外|HTTPのみ", reason,re.I))
+    return bool(re.search(r"robots\.txt|403 Forbidden|SSL:|CERTIFICATE_VERIFY_FAILED|未登録ドメイン|公開IP以外|HTTPのみ|文字抽出不能|動的レンダリング依存|取得サイズ上限|PDFが80ページ超|リダイレクト過多", reason,re.I))
 
 
 def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entries=None, fingerprints=None):
     entries={k:list(v) for k,v in (entries or {}).items()}
-    if resume and resume.get("version")==VERSION:
+    if resume and resume.get("version") in (6,VERSION):
         for k,urls in resume.get("entrypoints",{}).items():
             bucket=entries.setdefault(k,[])
             for u in urls:
@@ -568,27 +599,30 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
     allowed={hostkey(u) for u in homes}
     f=fetcher_factory(allowed,args.delay,args.allow_http)
     queues={"basic":[],"detail":[]}
-    seen=set(); pages=[]; hits={}; failures={}; discovered={}; queued={}
+    seen=set(); pages=[]; hits={}; failures={}; discovered={}; queued={}; contexts={}
     # 旧キューの組み替えのみ。DBの履歴やカーソルは保持される。
-    migration = resume if resume and resume.get("version") in (4,5) else None
+    migration = resume if resume and resume.get("version") in (4,5,6) else None
     if resume and resume.get("version")!=VERSION: resume=None
     if resume and not resume.get("pending") and not resume.get("errors"): resume=None
     done=set((resume or {}).get("done_urls",[]))
     aliases=dict((resume or {}).get("aliases",{}))
-    coverage=set((resume or {}).get("coverage",[]))
+    coverage=set((resume or migration or {}).get("coverage",[]))
     current=set(); seq=0; fetch_count=0; duplicates=0
     lane_counts=Counter(); diff_counts=Counter()
-    omitted=set(); depth_deferred=set()
+    omitted=set(); depth_deferred=set(); excluded={}; detail_success=0
     max_basic=max(1,min(max(1,args.max_pages-1),getattr(args,"basic_pages",10)))
     # 入口探索の待ち行列は抑制する。個別求人候補は件数上限制限せず保持する。
     discovery_cap=18
     root=canonical(row["homepage"])
 
-    def put(url,label,score,depth,lane,refresh=False,essential=False):
+    def put(url,label,score,depth,lane,refresh=False,essential=False,parent_title=""):
         nonlocal seq
         try: url=canonical(url)
         except ValueError: return
         if ignored_url(url) or hostkey(url) not in allowed: return
+        # HTTPリンクは同一公式ホストのHTTPS候補として検証する。HTTPを許可する設定は変更しない。
+        if url.startswith("http://") and not args.allow_http:
+            url="https://"+url[len("http://"):]
         url=aliases.get(url,url)
         if url in seen or (url in done and not refresh): return
         if url in queued and queued[url][0]>=score: return
@@ -599,22 +633,41 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                 omitted.add(url); return
         omitted.discard(url)
         queued[url]=(score,lane)
+        contexts[url]=parent_title
         seq+=1
         heapq.heappush(queues[lane],(-score,seq,url,label,depth))
 
     if migration:
         for item in migration.get("pending",[])+migration.get("errors",[]):
             u=item.get("url",""); label=item.get("label","")
-            if item.get("lane")=="detail" and re.search(FIELD,label) and priority(label,u,"採用"):
-                put(u,label,max(priority(label,u,"採用"),165),0,"detail",True,True)
+            reason=exclusion_reason(label,u,item.get("parent_title",""))
+            if reason:
+                excluded[u]=reason; continue
+            # v6の無関係な詳細キューを引き継がず、採用根拠のある項目は消さない。
+            if item.get("lane")=="detail" and (re.search(FIELD+"|"+HIRING_CUE,label) or re.search(CORE_PATH,unquote(u),re.I)):
+                score=priority(label,u,"採用")
+                if score: put(u,label,max(score,165 if re.search(CORE,label) else 120),0,"detail",True,True)
+            elif migration.get("version")==6 and item.get("lane")=="detail" and urlsplit(u).path.lower().endswith(".pdf"):
+                # 根拠不明のPDFを消去せず、旧キュー由来の低優先再確認へ。
+                put(u,label,45,0,"detail",True,True)
+            elif migration.get("version")==6 and item.get("reason") and blocked_reason(item["reason"]):
+                put(u,label,90,0,item.get("lane","basic"),True,True)
+            elif migration.get("version")==6 and (entry_kind(label) or re.search(JOB_PATH,urlsplit(u).path,re.I)):
+                put(u,label,145,0,"basic",True,True)
     if resume:
         for item in resume.get("pending",[]):
+            reason=exclusion_reason(item["label"],item["url"],item.get("parent_title",""))
+            if reason:
+                excluded[item["url"]]=reason; continue
             lane=item.get("lane") or task_lane(item["label"],item["url"])
-            if lane: put(item["url"],item["label"],item["score"],item["depth"],lane,essential=bool(entry_kind(item["label"])))
+            if lane: put(item["url"],item["label"],item["score"],item["depth"],lane,essential=bool(entry_kind(item["label"])),parent_title=item.get("parent_title",""))
         for e in resume.get("errors",[]):
+            reason=exclusion_reason(e.get("label",""),e["url"],e.get("parent_title",""))
+            if reason:
+                excluded[e["url"]]=reason; continue
             lane=e.get("lane","basic")
             # 失敗した入口や募集は再試行。低優先の一般ページは入口の再確認を優先する。
-            put(e["url"],e.get("label","再確認"),90,0,lane,essential=True)
+            put(e["url"],e.get("label","再確認"),90,0,lane,essential=True,parent_title=e.get("parent_title",""))
     put(root,"公式トップ",180,0,"basic",True,True)
     # 登録済みの各分類の先頭を優先。2件目以降も通常枠で再確認する。
     for k, urls in entries.items():
@@ -660,11 +713,15 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                 p_kind=kind(page.title) or kind(label)
                 expected=entry_urls.get(url) or entry_urls.get(final)
                 ek=entry_label(page,label)
-                if expected and not page.pdf and (final!=root or url==final):
+                if expected and not page.pdf and not exclusion_reason(page.title,final) and not re.search(RESULT_PAGE,page.title) and (final!=root or url==final) and not (expected=="新着" and re.search(r"/(?:senkyo|gikai|bousai|bosai|kankou|kanko|tourism|hospital|byoin)/",urlsplit(final).path,re.I)):
+                    # 登録URLは入口候補。本文取得後もページ名・見出しの分野根拠を要求。
                     if expected==kind(page.title) or expected==ek:
                         ek=expected
                     elif expected=="採用" and re.search(r"試験案内|採用|職員募集",norm(page.title)) and re.search(r"職員採用|職員募集|採用試験",norm(page.text)):
                         ek=expected
+                if not ek and not page.pdf and p_kind=="採用" and re.search(JOB_PATH,urlsplit(final).path,re.I) and not re.search(RESULT_PAGE+"|"+NON_RECRUIT,page.title):
+                    if re.search(r"採用|職員募集|職員の募集|人事",page.title) and not re.search(r"募集します|募集のお知らせ|令和\s*\d+\s*年度|選考試験",page.title):
+                        ek="採用"
                 if url==root and any(re.match(r"^(?:新着情報|お知らせ|更新情報)(?:\s*[A-Z ]+)?$",h) for h in page.sections):
                     current.add("新着"); coverage.add("新着")
                 if ek in CATEGORIES:
@@ -681,21 +738,37 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                 if url!=root:
                     hit=candidate(page,label,args.birth_year,args.target_age,args.birth_date)
                     if hit: hits[hit["url"]]=hit
+                if hit or (lane=="detail" and (re.search(HIRING_CUE,page.title+" "+label) or (page.pdf and re.search(HIRING_CUE,pdf_text(page.text)[:700])))):
+                    detail_success+=1
                 linked=set(hit.get("detail_urls",[])) if hit else set()
+                parent_kind = ek or kind(page.title) or kind(label)
+                # 一般の求人・人事情報と教育ページを混同しない。
+                if exclusion_reason(page.title,final): parent_kind=""
                 main_links=set(page.main_links) if page.main_links is not None else set(page.links)
                 for ll,lu in page.links:
                     try: lu=canonical(lu)
                     except ValueError: continue
-                    if hostkey(lu) not in allowed or lu in done or lu in seen: continue
-                    score=priority(ll,lu,p_kind)
-                    if not score: continue
-                    is_linked=lu in linked
+                    if hostkey(lu) not in allowed or lu in seen: continue
+                    reason=exclusion_reason(ll,lu,page.title)
+                    if reason:
+                        excluded[lu]=reason; continue
+                    # 既知入口・明示採用リンクは毎回確認。過去に閲覧しただけで省略しない。
                     lk=entry_kind(ll)
-                    next_lane=task_lane(ll,lu,p_kind,is_linked)
+                    if lu in done and not (lk or parent_kind=="採用" or re.search(HIRING_CUE,ll) or lu in linked or re.search(JOB_PATH,urlsplit(lu).path,re.I)): continue
+                    score=priority(ll,lu,parent_kind,page.title)
+                    if not score:
+                        # 教育ページの内容不明PDFは採用資料と断定できないため、探索省略として記録。
+                        if urlsplit(lu).path.lower().endswith(".pdf") and parent_kind=="教育": omitted.add(lu)
+                        continue
+                    is_linked=lu in linked
+                    next_lane=task_lane(ll,lu,parent_kind,is_linked)
+                    if not lk and next_lane=="basic" and re.search(JOB_PATH,urlsplit(lu).path,re.I) and "採用" not in current:
+                        score=max(score,167)
+                    if is_linked: next_lane="detail"
                     if not next_lane: continue
                     # 共通ヘッダー・フッターの一般リンクは毎頁たどらない。
                     # 明示的な入口・社会教育職関連リンクは本文外でも保持。
-                    if url!=root and (ll,lu) not in main_links and not lk and not re.search(FIELD,ll) and not is_linked:
+                    if url!=root and (ll,lu) not in main_links and not lk and not re.search(FIELD,ll) and not is_linked and not ("採用" not in current and re.search(JOB_PATH,urlsplit(lu).path,re.I)):
                         omitted.add(lu); continue
                     if is_linked or next_lane=="detail" and re.search(FIELD,ll):
                         score=max(score,190 if re.search(CORE,ll) else 160)
@@ -709,33 +782,40 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                     if depth>=args.depth:
                         # 詳細候補を深さ制限で消さない。次回は新しい起点として再開する。
                         if next_lane=="detail":
-                            depth_deferred.add(lu); put(lu,ll,score,0,next_lane,essential=True)
+                            depth_deferred.add(lu); put(lu,ll,score,0,next_lane,refresh=True,essential=True,parent_title=page.title)
                         else: omitted.add(lu)
                         continue
-                    put(lu,ll,score,depth+1,next_lane,essential=bool(lk) or is_linked)
+                    put(lu,ll,score,depth+1,next_lane,refresh=bool(lk or parent_kind=="採用" or is_linked or re.search(HIRING_CUE,ll) or re.search(JOB_PATH,urlsplit(lu).path,re.I)),essential=bool(lk) or is_linked or bool(re.search(JOB_PATH,urlsplit(lu).path,re.I)),parent_title=page.title)
             except Exception as exc:
-                failures[url]={"url":url,"label":label,"lane":lane,"reason":str(exc)[:350],"manual":blocked_reason(str(exc))}
+                failures[url]={"url":url,"label":label,"lane":lane,"reason":str(exc)[:350],"manual":blocked_reason(str(exc)),"parent_title":contexts.get(url,"")}
     finally:
         f.close()
     pending=[]
     for lane,queue in queues.items():
         for score,_,u,label,depth in sorted(queue):
             if u not in seen and queued.get(u)==(-score,lane):
-                pending.append({"url":u,"label":label,"score":-score,"depth":depth,"lane":lane})
+                pending.append({"url":u,"label":label,"score":-score,"depth":depth,"lane":lane,"parent_title":contexts.get(u,"")})
+    # 今回予算内で再試行できなかった手動確認対象も台帳から消さない。
+    pending_urls={x["url"] for x in pending}
+    for e in (resume or migration or {}).get("errors",[]):
+        if e.get("url") in pending_urls and e["url"] not in failures and (e.get("manual") or blocked_reason(e.get("reason",""))):
+            failures[e["url"]]={**e,"manual":True,"deferred":True}
     errors=list(failures.values())
     basic_remaining=sum(x["lane"]=="basic" for x in pending)
     detail_remaining=sum(x["lane"]=="detail" for x in pending)
     basic_complete=set(CATEGORIES)<=current
     detail_errors=sum(e["lane"]=="detail" for e in errors)
     detail_status=("詳細未完了" if detail_remaining or detail_errors else
-                   "詳細候補確認済" if lane_counts["detail"] or hits else
+                   "詳細対象未確定" if "採用" not in current else
+                   "詳細候補確認済" if detail_success else
                    "確認範囲内に詳細候補なし" if basic_complete else "詳細対象未確定")
     # 完全なサイト網羅とは異なる。省略した探索URLがあれば従来の充足状態に数えない。
-    status="確認範囲充足" if basic_complete and not errors and not pending and not omitted else "部分確認" if pages or coverage else "未確認"
+    status="確認範囲充足" if basic_complete and not errors and not pending and not omitted else "部分確認" if pages else "未確認"
     return {"version":VERSION,"code":row["code"],"name":row["name"],"prefecture":row["prefecture"],"status":status,
             "coverage":sorted(coverage),"current_coverage":sorted(current),"entrypoints":discovered,"aliases":aliases,
             "pages":pages,"errors":errors,"queue_remaining":len(pending),"pending":pending,"done_urls":sorted(done),
             "basic_complete":basic_complete,"detail_status":detail_status,"basic_remaining":basic_remaining,"detail_remaining":detail_remaining,
+            "excluded_nonrecruit":len(excluded),"excluded_examples":[{"url":u,"reason":reason} for u,reason in sorted(excluded.items())[:30]],
             "omitted_discovery":len(omitted),"omitted_examples":sorted(omitted)[:30],
             "lane_counts":dict(lane_counts),"diff_counts":dict(diff_counts),
             "fetch_count":fetch_count,"duplicates":duplicates,"hits":list(hits.values()),"at":now()}
@@ -855,7 +935,7 @@ def write_report(results, changes, next_code, scope, out, db):
     report_total = sum(historical[c]=="確認範囲充足" for c in recorded)
     attempted = [r for r in results if not r["code"].startswith("P")]
     # 集計上の「閲覧済み」は少なくとも本文を取得した自治体。完全網羅とは別。
-    lines = [f"# 社会教育系採用監視 v0.6 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
+    lines = [f"# 社会教育系採用監視 v0.7 — {datetime.now(JST):%Y-%m-%d %H:%M JST}", "",
         f"- 対象: {scope} / 今回自治体巡回 {len(attempted)} / 本文取得 {sum(bool(r['pages']) for r in attempted)}",
         f"- 確認範囲充足 {sum(r['status']=='確認範囲充足' for r in attempted)} / 部分・未確認 {sum(r['status']!='確認範囲充足' for r in attempted)}",
         f"- 累積台帳: {len(recorded)}/{len(codes)} 自治体に巡回記録あり / 確認範囲充足 {report_total} / 未巡回 {len(codes)-len(recorded)}",
@@ -867,6 +947,8 @@ def write_report(results, changes, next_code, scope, out, db):
         f"- 詳細調査未完了: {sum(r.get('detail_status')=='詳細未完了' for r in attempted)} / 詳細対象未確定: {sum(r.get('detail_status','詳細対象未確定')=='詳細対象未確定' for r in attempted)}",
         f"- 本文・リンク差分: 新規 {sum(r.get('diff_counts',{}).get('新規',0) for r in results)} / 変更 {sum(r.get('diff_counts',{}).get('変更',0) for r in results)} / 変更なし {sum(r.get('diff_counts',{}).get('変更なし',0) for r in results)}",
         f"- 低優先探索省略: {sum(r.get('omitted_discovery',0) for r in results)} URL（調査範囲外・求人なしとは判定しない）",
+        f"- 非採用資料の除外: {sum(r.get('excluded_nonrecruit',0) for r in results)} URL（ルール判定・完全網羅の保証なし）",
+        f"- 手動確認候補: {sum(e.get('manual',False) for r in results for e in r['errors'])} URL",
         f"- 次回開始: {next_code}", "", "## 新規・更新候補", ""]
     for c in sorted(primary,key=lambda x: ({CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(x["tag"],3),x["prefecture"],x["name"])):
         lines += [f"### {c['type']}｜{c['prefecture']} {c['name']}｜{c['tag']}",
@@ -884,20 +966,43 @@ def write_report(results, changes, next_code, scope, out, db):
     for c in review:
         lines.append(f"- {c['name']}｜{c['tag']}｜{'、'.join(c['terms'])}｜{c['age_status']}｜{c['deadline'] or '締切要確認'}｜{c['url']}")
     if not review: lines.append("- なし")
+    # 前回までの候補を残す。現時点の募集継続・応募資格は保証しない。
+    names={r["code"]:r for r in registry}
+    names.update({r["code"]:r for r in read_registry(BASE/"data"/"prefectures.csv",47)})
+    active=[]
+    today=datetime.now(JST).date().isoformat()
+    for code,url,first,last,data in db.execute("SELECT code,url,first_seen,last_seen,data FROM findings ORDER BY last_seen DESC,url"):
+        row=names.get(code,{})
+        if scope!="all" and row.get("prefecture")!=scope: continue
+        h=json.loads(data)
+        deadline=h.get("deadline","")
+        if h.get("tag") not in ACTION_TAGS or (re.fullmatch(r"\d{4}-\d{2}-\d{2}",deadline) and deadline<today): continue
+        active.append((code,row.get("name",""),url,first,last,h))
+    lines += ["", "## 継続確認候補（過去検出を含む・募集継続未保証）",""]
+    for code,name,url,first,last,h in active[:30]:
+        lines.append(f"- {name}｜{h['tag']}｜{h.get('deadline') or '締切要確認'}｜最終検出 {last}｜{url}")
+    if not active: lines.append("- なし")
+    if len(active)>30: lines.append(f"- 全{len(active)}件は active_candidates.csv を参照")
     lines += ["", "## 実行記録（全試行自治体・都道府県）",""]
     for r in results:
         lines.append(f"- {r['code']} {r['name']}｜{r['status']}｜{len(r['pages'])}頁／探索残 {r['queue_remaining']}｜{'・'.join(r['coverage']) or '対象区分未把握'}")
         lines.append(f"  - 基本: {'完了' if r.get('basic_complete') else '未完了'} / {r.get('detail_status','詳細対象未確定')} / 詳細探索残 {r.get('detail_remaining',0)} / 低優先探索省略 {r.get('omitted_discovery',0)}")
-        lines.append("  - 今回入口: "+ "・".join(r.get("current_coverage",[])) + " / 未確認入口: "+"・".join(k for k in CATEGORIES if k not in r["coverage"]))
+        lines.append("  - 今回入口: "+ "・".join(r.get("current_coverage",[])) + " / 未確認入口: "+"・".join(k for k in CATEGORIES if k not in r.get("current_coverage",[])))
         lines += [f"  - [{p['kind']}・{p.get('diff','未比較')}] {p['url']}" for p in r["pages"]]
-        lines += [f"  - 未取得: {e['url']} — {e['reason']}" for e in r["errors"]]
+        lines += [f"  - {'前回未取得・今回未再試行' if e.get('deferred') else '未取得'}: {e['url']} — {e['reason']}" for e in r["errors"]]
         lines += [f"  - 詳細未確認: {x['url']}" for x in r.get("pending",[]) if x.get("lane")=="detail"]
+        if r.get("excluded_nonrecruit"):
+            lines.append(f"  - 明白な非採用資料の除外: {r['excluded_nonrecruit']} URL（例: "+ " / ".join(x["url"] for x in r.get("excluded_examples",[])[:3])+")")
         if r.get("omitted_discovery"):
             lines.append("  - 低優先探索省略の例（最大3件）: "+ " / ".join(r.get("omitted_examples",[])[:3]))
     out.mkdir(parents=True,exist_ok=True)
     report = "\n".join(lines) + "\n"
     (out/"latest.md").write_text(report,encoding="utf-8")
     (out/"latest.json").write_text(json.dumps({"at":now(),"scope":scope,"next":next_code,"results":results,"changes":changes},ensure_ascii=False,indent=2),encoding="utf-8")
+    with (out/"active_candidates.csv").open("w",encoding="utf-8-sig",newline="") as fh:
+        w=csv.writer(fh); w.writerow(["code","name","url","first_seen","last_detected","tag","terms","employment","age_status","deadline","status"])
+        for code,name,url,first,last,h in active:
+            w.writerow([code,name,url,first,last,h["tag"],"、".join(h["terms"]),h["employment"],h["age_status"],h.get("deadline",""),"募集継続・応募資格要確認"])
     with (out/"coverage.csv").open("w",encoding="utf-8-sig",newline="") as fh:
         w = csv.writer(fh); w.writerow(["code","last_checked","status","pages","errors","remaining","recruit","education","news"])
         for code, at, status, result in db.execute("SELECT code,at,status,result FROM checks ORDER BY code"):
@@ -907,15 +1012,15 @@ def write_report(results, changes, next_code, scope, out, db):
         w.writerows(db.execute("SELECT code,kind,url,at FROM entrypoints ORDER BY code,kind,url"))
     existing={code:(at,status,json.loads(data)) for code,at,status,data in db.execute("SELECT code,at,status,result FROM checks")}
     with (out/"municipality_status.csv").open("w",encoding="utf-8-sig",newline="") as fh:
-        w=csv.writer(fh); w.writerow(["code","prefecture","name","homepage","last_checked","status","basic","detail","recruit","education","news","detail_remaining","omitted_discovery","errors"])
+        w=csv.writer(fh); w.writerow(["code","prefecture","name","homepage","last_checked","status","basic","detail","recruit","education","news","detail_remaining","omitted_discovery","errors","excluded_nonrecruit"])
         for row in registry:
             if row["code"] not in codes: continue
             at,status,r=existing.get(row["code"],("","未巡回",{}))
-            verified=r.get("version") in (4,5,VERSION)
+            verified=r.get("version") in (4,5,6,VERSION)
             w.writerow([row["code"],row["prefecture"],row["name"],row["homepage"],at,status,
                         "完了" if verified and r.get("basic_complete") else "未完了" if verified else "未判定",
                         r.get("detail_status","未判定"),*(int(k in r.get("current_coverage",[])) for k in CATEGORIES),
-                        r.get("detail_remaining",""),r.get("omitted_discovery",""),len(r.get("errors",[]))])
+                        r.get("detail_remaining",""),r.get("omitted_discovery",""),len(r.get("errors",[])),r.get("excluded_nonrecruit","")])
     with (out/"manual_review.csv").open("w",encoding="utf-8-sig",newline="") as fh:
         w=csv.writer(fh); w.writerow(["code","name","last_checked","url","reason"])
         for code,(at,status,r) in existing.items():
@@ -981,7 +1086,7 @@ def line_test():
     try:
         setup(db)
         db.execute("INSERT INTO outbox(id,message) VALUES (?,?)",("test-"+str(uuid.uuid4()),
-                   "社会教育採用監視 v0.6：LINE通知の接続テストです。"))
+                   "社会教育採用監視 v0.7：LINE通知の接続テストです。"))
         db.commit()
         status=notify_outbox(db,limit=1)
         if not status["accepted"]:
@@ -1009,7 +1114,8 @@ def run(args):
             old=[]
             for url, data in db.execute("SELECT url,data FROM findings WHERE code=? ORDER BY last_seen DESC",(row["code"],)):
                 h=json.loads(data)
-                if h.get("tag") in ACTION_TAGS and not re.search(RESULT_PAGE,h.get("title","")):
+                deadline=h.get("deadline","")
+                if h.get("tag") in ACTION_TAGS and not re.search(RESULT_PAGE,h.get("title","")) and not (re.fullmatch(r"\d{4}-\d{2}-\d{2}",deadline) and deadline<datetime.now(JST).date().isoformat()):
                     if url not in old: old.append(url)
                     source=h.get("employment_source")
                     if source and source not in old: old.append(source)
@@ -1050,7 +1156,7 @@ def run(args):
         db.execute("DELETE FROM runs WHERE id NOT IN (SELECT id FROM runs ORDER BY at DESC LIMIT 30)")
         db.execute("DELETE FROM outbox WHERE sent=1 AND id NOT IN (SELECT id FROM outbox WHERE sent=1 ORDER BY id DESC LIMIT 30)")
         interesting=sorted((c for c in changes if c["tag"] in ACTION_TAGS),key=lambda c:{CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(c["tag"],3))
-        msg=f"社会教育採用監視 v0.6 {datetime.now(JST):%m/%d %H:%M}\n今回 {len(batch)}自治体＋再確認{len(retry)}＋重点{len(pri)}\n本文取得 {sum(bool(r['pages']) for r in results if not r['code'].startswith('P'))}自治体\n都道府県 {sum(r['code'].startswith('P') for r in results)}件試行\n通知対象の新規・更新候補 {len(interesting)}件（参考・対象外 {len(changes)-len(interesting)}件）\n次回 {next_code}"
+        msg=f"社会教育採用監視 v0.7 {datetime.now(JST):%m/%d %H:%M}\n今回 {len(batch)}自治体＋再確認{len(retry)}＋重点{len(pri)}\n本文取得 {sum(bool(r['pages']) for r in results if not r['code'].startswith('P'))}自治体\n都道府県 {sum(r['code'].startswith('P') for r in results)}件試行\n通知対象の新規・更新候補 {len(interesting)}件（参考・対象外 {len(changes)-len(interesting)}件）\n次回 {next_code}"
         for c in interesting[:8]:
             msg+=f"\n\n{c['name']}｜{c['tag']}\n{c['age_status']}\n{c['url']}"
         if os.environ.get("REPORT_URL"): msg+="\n\n詳細: "+os.environ["REPORT_URL"]

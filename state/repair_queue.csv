@@ -1,12 +1,13 @@
 ﻿code,prefecture,name,homepage,last_attempt,priority,reason,known_recruit_urls,manual_errors
-012050,北海道,室蘭市,https://www.city.muroran.lg.jp/,2026-12-31T21:09:45+09:00,中,手動確認URLあり,https://www.city.muroran.lg.jp/administration/?category=310,9
-012076,北海道,帯広市,https://www.city.obihiro.hokkaido.jp/,2026-12-31T21:08:31+09:00,高,採用入口未登録,,0
-012084,北海道,北見市,https://www.city.kitami.lg.jp/,2026-12-31T21:08:21+09:00,中,手動確認URLあり,https://www.city.kitami.lg.jp/administration/town/category/?category=51 / https://www.city.kitami.lg.jp/detail.php?content=11829,6
-012157,北海道,美唄市,https://www.city.bibai.hokkaido.jp/,2026-12-31T20:15:53+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
+012041,北海道,旭川市,https://www.city.asahikawa.hokkaido.jp/,2026-12-31T21:16:15+09:00,中,手動確認URLあり,https://www.city.asahikawa.hokkaido.jp/1400/saiyo/index.html / https://www.city.asahikawa.hokkaido.jp/700/762/index.html / https://www.city.asahikawa.hokkaido.jp/1400/saiyo/saiyo_update/d000000.html,1
+012050,北海道,室蘭市,https://www.city.muroran.lg.jp/,2026-12-31T21:16:11+09:00,中,手動確認URLあり,https://www.city.muroran.lg.jp/administration/?category=310,11
+012076,北海道,帯広市,https://www.city.obihiro.hokkaido.jp/,2026-12-31T21:16:29+09:00,高,採用入口未登録,,0
+012084,北海道,北見市,https://www.city.kitami.lg.jp/,2026-12-31T21:16:29+09:00,中,手動確認URLあり,https://www.city.kitami.lg.jp/detail.php?content=11829 / https://www.city.kitami.lg.jp/administration/town/category/?category=51,6
+012157,北海道,美唄市,https://www.city.bibai.hokkaido.jp/,2026-12-31T21:16:12+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
 012165,北海道,芦別市,https://www.city.ashibetsu.hokkaido.jp/,2026-12-31T20:16:18+09:00,中,手動確認URLあり,https://www.city.ashibetsu.hokkaido.jp/docs/415586.html,4
 012190,北海道,紋別市,https://mombetsu.jp/,2026-12-31T20:16:24+09:00,高,採用入口未登録 / 手動確認URLあり,,3
-012203,北海道,士別市,https://www.city.shibetsu.lg.jp/,2026-12-31T20:16:15+09:00,高,採用入口未登録,,0
-012211,北海道,名寄市,https://www.city.nayoro.lg.jp/,2026-12-31T20:16:13+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
+012203,北海道,士別市,https://www.city.shibetsu.lg.jp/,2026-12-31T21:16:15+09:00,高,採用入口未登録,,0
+012211,北海道,名寄市,https://www.city.nayoro.lg.jp/,2026-12-31T21:16:13+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
 012220,北海道,三笠市,https://www.city.mikasa.hokkaido.jp/,2026-12-31T20:16:39+09:00,高,採用入口未登録,,0
 012238,北海道,根室市,https://www.city.nemuro.hokkaido.jp/,2026-12-31T20:16:27+09:00,中,手動確認URLあり,https://www.city.nemuro.hokkaido.jp/lifeinfo/shinitsuite/shokuinsaiyou/4535.html / https://www.city.nemuro.hokkaido.jp/lifeinfo/shinitsuite/shokuinsaiyou/index.html / https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/soumubu/soumu/syokuin/7/index.html,2
 012301,北海道,登別市,https://www.city.noboribetsu.lg.jp/,2026-12-31T20:17:01+09:00,高,採用入口未登録,,0
@@ -73,9 +74,9 @@
 014851,北海道,初山別村,https://www.vill.shosanbetsu.lg.jp/,2026-12-31T20:20:43+09:00,高,採用入口未登録 / 手動確認URLあり,,1
 014869,北海道,遠別町,https://www.town.embetsu.hokkaido.jp/,2026-12-31T20:20:35+09:00,中,手動確認URLあり,https://www.town.embetsu.hokkaido.jp/c60/c6060/,1
 014877,北海道,天塩町,https://www.teshiotown.hokkaido.jp/,2026-12-31T20:20:37+09:00,高,採用入口未登録,,0
-015121,北海道,浜頓別町,https://www.town.hamatonbetsu.hokkaido.jp/,2026-12-31T21:09:42+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,3
+015121,北海道,浜頓別町,https://www.town.hamatonbetsu.hokkaido.jp/,2026-12-31T21:16:30+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,3
 015164,北海道,豊富町,https://www.town.toyotomi.hokkaido.jp/,2026-12-31T20:21:01+09:00,高,採用入口未登録 / 手動確認URLあり,,1
-015172,北海道,礼文町,https://www.town.rebun.hokkaido.jp/,2026-12-31T21:10:27+09:00,中,手動確認URLあり,https://www.town.rebun.hokkaido.jp/hotnews/category/117.html,2
+015172,北海道,礼文町,https://www.town.rebun.hokkaido.jp/,2026-12-31T21:17:05+09:00,中,手動確認URLあり,https://www.town.rebun.hokkaido.jp/hotnews/category/117.html,2
 015181,北海道,利尻町,https://www.town.rishiri.hokkaido.jp/,2026-12-31T20:20:57+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
 015199,北海道,利尻富士町,https://www.town.rishirifuji.hokkaido.jp/,2026-12-31T20:20:51+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
 015202,北海道,幌延町,https://www.town.horonobe.lg.jp/,2026-12-31T20:21:05+09:00,高,採用入口未登録,,0
@@ -97,7 +98,7 @@
 016012,北海道,日高町,https://www.town.hidaka.hokkaido.jp/,2026-12-31T20:22:20+09:00,中,手動確認URLあり,https://www.town.hidaka.hokkaido.jp/administration/?category=264 / https://www.town.hidaka.hokkaido.jp/administration/?content=3907 / https://www.town.hidaka.hokkaido.jp/administration/?category=266,1
 016047,北海道,新冠町,https://www.niikappu.jp/,2026-12-31T20:22:27+09:00,中,手動確認URLあり,https://www.niikappu.jp/gyose/saiyo.html,4
 016071,北海道,浦河町,https://www.town.urakawa.hokkaido.jp/,2026-12-31T20:22:14+09:00,高,採用入口未登録 / 手動確認URLあり,,1
-016080,北海道,様似町,https://www.samani.jp/,2026-12-31T21:09:42+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,2
+016080,北海道,様似町,https://www.samani.jp/,2026-12-31T21:16:30+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,2
 016098,北海道,えりも町,https://www.town.erimo.lg.jp/,2026-12-31T20:22:37+09:00,高,採用入口未登録 / 手動確認URLあり,,2
 016101,北海道,新ひだか町,https://www.shinhidaka-hokkaido.jp/,2026-12-31T20:22:38+09:00,高,採用入口未登録 / 手動確認URLあり,,7
 016314,北海道,音更町,https://www.town.otofuke.hokkaido.jp/,2026-12-31T20:22:38+09:00,中,手動確認URLあり,https://www.town.otofuke.hokkaido.jp/machi/saiyo/,2
@@ -114,10 +115,10 @@
 016471,北海道,足寄町,https://www.town.ashoro.hokkaido.jp/,2026-12-31T20:23:02+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
 016497,北海道,浦幌町,https://www.urahoro.jp/,2026-12-31T21:09:34+09:00,高,採用入口未登録,,0
 016616,北海道,釧路町,https://www.town.kushiro.lg.jp/,2026-12-31T21:09:12+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
-016632,北海道,浜中町,https://www.townhamanaka.jp/,2026-12-31T21:09:12+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,5
+016632,北海道,浜中町,https://www.townhamanaka.jp/,2026-12-31T21:16:36+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,5
 016641,北海道,標茶町,https://www.town.shibecha.hokkaido.jp/,2026-12-31T21:09:12+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
 016659,北海道,弟子屈町,https://www.town.teshikaga.hokkaido.jp/,2026-12-31T21:09:19+09:00,高,採用入口未登録,,0
 016675,北海道,鶴居村,https://www.vill.tsurui.lg.jp/,2026-12-31T21:09:16+09:00,高,採用入口未登録 / 手動確認URLあり,,1
 016918,北海道,別海町,https://betsukai.jp/,2026-12-31T21:09:14+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
 016926,北海道,中標津町,https://www.nakashibetsu.jp/,2026-12-31T21:09:15+09:00,高,本文未取得・未巡回 / 採用入口未登録 / 手動確認URLあり,,1
-016934,北海道,標津町,https://www.shibetsutown.jp/,2026-12-31T21:09:33+09:00,中,手動確認URLあり,https://www.shibetsutown.jp/administration/?category=54 / https://www.shibetsutown.jp/administration/?content=960,6
+016934,北海道,標津町,https://www.shibetsutown.jp/,2026-12-31T21:16:01+09:00,中,手動確認URLあり,https://www.shibetsutown.jp/administration/?category=54 / https://www.shibetsutown.jp/administration/?content=960,7

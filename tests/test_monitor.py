@@ -1,5 +1,6 @@
 import argparse
 import csv
+import json
 import os
 import tempfile
 import sqlite3
@@ -9,7 +10,7 @@ import httpx
 from datetime import date, datetime
 from pathlib import Path
 from monitor import (BASE, Page, age_label, candidate, crawl, decode_page,
-                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind, notify_outbox, line_test, pdf_text, exclusion_reason, canonical, entry_label)
+                     read_registry, record, select_batch, setup, priority, parse_deadline, VERSION, JST, write_report, blocked_reason, Fetcher, ACTION_TAGS, CONSULT_TAG, entry_kind, notify_outbox, line_test, pdf_text, exclusion_reason, canonical, entry_label, reclassify_findings, NONJOB_TAG)
 
 class MonitorTests(unittest.TestCase):
     def test_registry(self):
@@ -252,7 +253,7 @@ class MonitorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             report,_=write_report([second],[],"012262 北海道砂川市","北海道",out,db)
-            self.assertIn("v0.8",report)
+            self.assertIn("v0.9",report)
             self.assertIn("基本巡回完了",report)
             with (out/"municipality_status.csv").open(encoding="utf-8-sig",newline="") as f:
                 rows=list(csv.DictReader(f))
@@ -637,5 +638,69 @@ class MonitorTests(unittest.TestCase):
         changes=record(db,{**retry,"errors":[],"pages":[{"url":u}]})
         self.assertEqual(1,len(changes))
         self.assertEqual("再確認時に候補根拠なし（要手動確認）",changes[0]["tag"])
+
+    def test_v9_hakodate_naming_rights_pdf(self):
+        u="https://www.city.hakodate.hokkaido.jp/docs/2025072300016/file_contents/file_202699315738_1.pdf"
+        p=Page(u,"file_202699315738_1.pdf","(提案募集型)函館市公民館ネーミングライツパートナー募集要領 募集期間 提案は随時受け付ける。応募資格を有する者は法人または法人により構成されたグループとします。",[],True)
+        self.assertIsNone(candidate(p,"既知の公式募集要領",1982,45))
+        self.assertTrue(exclusion_reason("募集要領",u,"函館市公民館ネーミングライツパートナー募集"))
+
+    def test_v9_hakodate_leader_bank(self):
+        u="https://www.city.hakodate.hokkaido.jp/docs/2014031300549/"
+        p=Page(u,"生涯学習リーダーバンク登録者および体験講座指導講師募集について | 函館市","生涯学習リーダーバンクは、個人やグループに登録していただく指導者登録制度です。交通費程度の謝礼。",[])
+        self.assertIsNone(candidate(p,"生涯学習",1982,45))
+        self.assertEqual(0,priority(p.title,u,"教育"))
+
+    def test_v9_job_not_confused_with_program(self):
+        p=Page("https://city.example/jobs/1","公民館正規職員募集","公民館正規職員募集 応募資格 年齢不問 業務内容 リーダーバンクの運営 給料月額 250000円",[])
+        self.assertIn(candidate(p,"",1982,45)["tag"],ACTION_TAGS)
+        p=Page("https://city.example/jobs/2","公民館募集","公民館募集 応募資格 申込期間 交通費程度の謝礼",[])
+        self.assertEqual("雇用根拠要確認（参考）",candidate(p,"",1982,45)["tag"])
+
+    def test_v9_hospital_and_fire_entries(self):
+        for path in ("hospital/saiyo/","byoin/bosyu/","shobohonbu/saiyo/"):
+            u="https://city.example/"+path
+            self.assertTrue(exclusion_reason("職員採用",u))
+            self.assertEqual("",entry_label(Page(u,"職員採用","職員採用",[]),"職員採用"))
+        self.assertEqual("",exclusion_reason("社会教育主事募集","https://city.example/hospital/job"))
+        self.assertEqual("",entry_label(Page("https://city.example/museum/oshirase/","お知らせ","博物館のお知らせ",[]),"お知らせ"))
+        self.assertEqual("採用",entry_label(Page("https://city.example/shisei/shokuin/saiyo/index.html","職員採用について","職員採用について",[]),"採用"))
+
+    def test_v9_v8_queue_and_poisoned_entries(self):
+        u="https://city.example/"
+        calls=[]
+        class Fake:
+            def __init__(self,*a): pass
+            def close(self): pass
+            def get(self,url):
+                calls.append(url)
+                if url==u: return Page(url,"公式トップ","市の情報",[])
+                if url.endswith("recruit/"): return Page(url,"職員採用","職員採用",[])
+                return Page(url,"社会教育主事募集","正職員 社会教育主事募集",[])
+        a=argparse.Namespace(delay=0,allow_http=False,max_pages=6,basic_pages=3,depth=3,birth_year=1982,target_age=45,birth_date=None,mode="monitor",monitor_pages=6)
+        row={"code":"011002","name":"札幌市","prefecture":"北海道","homepage":u}
+        resume={"version":8,"pending":[{"url":u+"job.pdf","label":"社会教育主事募集","lane":"detail","score":160,"depth":1},{"url":u+"hospital/job","label":"採用情報","lane":"detail","score":200,"depth":1}]}
+        r=crawl(row,[],[],a,Fake,resume=resume,entries={"採用":[u+"hospital/saiyo/",u+"recruit/"]},verified_recruit=True)
+        self.assertEqual("direct",r["strategy"])
+        self.assertEqual(u+"recruit/",calls[0])
+        self.assertIn(u+"job.pdf",calls)
+        self.assertFalse(any("/hospital/" in x for x in calls))
+
+    def test_v9_old_candidates_reclassified_without_losing_history(self):
+        db=sqlite3.connect(":memory:");setup(db)
+        u="https://city.example/"
+        base=candidate(Page(u+"good","公民館正規職員募集","公民館正規職員募集 年齢不問",[]),"",1982,45)
+        bad={**base,"url":u+"bad","title":"file.pdf","terms":["公民館"],"tag":"要確認","evidence":["函館市公民館ネーミングライツパートナー募集要領 応募資格を有する者は法人"],"digest":"bad"}
+        row={"code":"012025","name":"函館市","prefecture":"北海道"}
+        for h in (base,bad):
+            db.execute("INSERT INTO findings VALUES (?,?,?,?,?,?)",(row["code"],h["url"],h["digest"],"first","last",json.dumps(h,ensure_ascii=False)))
+        db.execute("INSERT INTO entrypoints VALUES (?,?,?,?)",(row["code"],"採用",u+"hospital/saiyo/","now"))
+        changes=reclassify_findings(db,[row])
+        self.assertEqual(1,len(changes))
+        self.assertEqual(NONJOB_TAG,changes[0]["tag"])
+        self.assertEqual(("first","last"),db.execute("SELECT first_seen,last_seen FROM findings WHERE url=?",(bad["url"],)).fetchone())
+        self.assertIn(json.loads(db.execute("SELECT data FROM findings WHERE url=?",(base["url"],)).fetchone()[0])["tag"],ACTION_TAGS)
+        self.assertEqual(0,db.execute("SELECT count(*) FROM entrypoints").fetchone()[0])
+        self.assertEqual([],reclassify_findings(db,[row]))
 
 if __name__=="__main__": unittest.main()

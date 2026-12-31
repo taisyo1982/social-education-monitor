@@ -1,7 +1,8 @@
 {
   "011002": {
     "採用": [
-      "https://www.city.sapporo.jp/shisei/jinji/saiyo/index.html"
+      "https://www.city.sapporo.jp/shisei/jinji/saiyo/index.html",
+      "https://www.city.sapporo.jp/shisei/jinji/saiyo/saiyoujyouhou/index.html"
     ],
     "教育": [
       "https://www.city.sapporo.jp/s331/27645.html"
@@ -9,11 +10,15 @@
   },
   "012025": {
     "採用": [
-      "https://www.city.hakodate.hokkaido.jp/docs/2014052200033/",
-      "https://www.city.hakodate.hokkaido.jp/docs/2024062100049/"
+      "https://www.city.hakodate.hokkaido.jp/category/zokusei/saiyo/",
+      "https://www.city.hakodate.hokkaido.jp/category/bunya/gyoseimachizukuri/jinji/",
+      "https://www.city.hakodate.hokkaido.jp/docs/2014052200033/"
     ],
     "教育": [
       "https://www.city.hakodate.hokkaido.jp/soshiki/kyouiku_dept/syougaibunka/"
+    ],
+    "新着": [
+      "https://www.city.hakodate.hokkaido.jp/docs/"
     ]
   },
   "012033": {
@@ -42,7 +47,10 @@
   },
   "012076": {
     "採用": [
-      "https://www.city.obihiro.hokkaido.jp/shisei/shokuin/saiyo/1004437.html"
+      "https://www.city.obihiro.hokkaido.jp/shisei/shokuin/saiyo/index.html"
+    ],
+    "教育": [
+      "https://www.city.obihiro.hokkaido.jp/bunka/shakaikyoiku/index.html"
     ]
   },
   "012084": {
@@ -76,10 +84,15 @@
   },
   "012131": {
     "採用": [
-      "https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/"
+      "https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/",
+      "https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shokuinninyo/shokuinsaiyo/kyoikuiinkai/"
     ],
     "教育": [
+      "https://www.city.tomakomai.hokkaido.jp/kyoiku/shogaigakushu/",
       "https://www.city.tomakomai.hokkaido.jp/group/group_169.html"
+    ],
+    "新着": [
+      "https://www.city.tomakomai.hokkaido.jp/whatsnew.html"
     ]
   },
   "012149": {

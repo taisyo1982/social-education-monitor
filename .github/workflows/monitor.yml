@@ -4,7 +4,7 @@ on:
     inputs:
       scope:
         description: all または都道府県名
-        default: 北海道
+        default: all
       mode:
         description: 通常監視 monitor / 詳細探索 discover
         type: choice
@@ -14,7 +14,7 @@ on:
         default: monitor
       batch:
         description: 個別巡回自治体数
-        default: '10'
+        default: '2000'
   schedule:
     - cron: '18 21 * * 6' # 日曜06:18 JST 詳細探索
     - cron: '18 23 * * *' # 日本時間 08:18 ごろ（混雑により遅延あり）
@@ -26,7 +26,7 @@ concurrency:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 105
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,21 +36,27 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 自動テスト
         run: python -m unittest discover -s tests -v
-      - name: 日本語OCRの準備（詳細探索のみ）
-        if: inputs.mode == 'discover' || github.event.schedule == '18 21 * * 6'
+      - name: 日本語OCRの準備（明示求人・詳細資料）
         continue-on-error: true
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-jpn
       - name: 公式ページ巡回・通知
+        timeout-minutes: 165
         env:
           SCOPE: ${{ inputs.scope || 'all' }}
-          BATCH: ${{ inputs.batch || (github.event.schedule == '18 21 * * 6' && '179' || '100') }}
+          BATCH: ${{ inputs.batch || (github.event.schedule == '18 21 * * 6' && '250' || '2000') }}
           MODE: ${{ inputs.mode || (github.event.schedule == '18 21 * * 6' && 'discover' || 'monitor') }}
+          APPLICANT_BIRTH_DATE: ${{ secrets.APPLICANT_BIRTH_DATE }}
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
           REPORT_URL: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.event.repository.default_branch }}/state/latest.md
-        run: python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --prefectures --notify --ocr
+        run: |
+          if [ "$MODE" = "monitor" ]; then
+            python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --workers 12 --max-pages 9 --monitor-pages 9 --basic-pages 5 --prefectures --notify --ocr
+          else
+            python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --workers 8 --prefectures --notify --ocr
+          fi
       - name: 巡回記録を保存
         if: always()
         run: |

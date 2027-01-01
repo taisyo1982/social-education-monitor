@@ -28,12 +28,13 @@ from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
 import httpx
+import job_alerts
 from lxml import html
 from pypdf import PdfReader
 
 BASE = Path(__file__).resolve().parent
 JST = ZoneInfo("Asia/Tokyo")
-UA = "SocialEducationRecruitMonitor/1.0 (public recruitment information; low-rate)"
+UA = "SocialEducationRecruitMonitor/1.1 (public recruitment information; low-rate)"
 MAX_BYTES = 12 * 1024 * 1024
 CORE = r"社会教育主事補?|社会教育士|社会教育職|社会教育専門|社会教育指導員"
 FIELD = CORE + r"|生涯学習|公民館|社会教育施設|地域学校協働|青少年教育|青少年活動|社会教育事業|学芸員|図書館司書|文化振興|スポーツ振興|文化・スポーツ"
@@ -47,8 +48,8 @@ AGE += r"|(?:19|20)\d{2}\s*年\s*(?:\d{1,2}\s*月\s*\d{1,2}\s*日\s*)?(?:以降|
 DEADLINE = r"応募締切日?|募集締切日?|申込締切日?|申込期限|応募期限|受付期間|募集期間|申込期間|応募期間|申込受付期間|受付締切日?|受付期限|締切日|申込み期間"
 DATE = r"(?:(?:令和|平成|昭和)\s*(?:元|\d{1,2})\s*年|20\d{2}\s*年)\s*\d{1,2}\s*月\s*\d{1,2}\s*日|20\d{2}[-/.]\d{1,2}[-/.]\d{1,2}"
 DATE_RE = re.compile(DATE)
-VERSION = 13
-RELEASE = "v1.0"
+VERSION = 14
+RELEASE = "v1.1"
 RESULT_PAGE = r"(?:最終|第[12一二]次|補欠)?合格者|合格発表|採用試験実施状況|選考結果|試験結果"
 TEACHER = r"教員採用|教職員採用|教諭採用|教員選考|教員候補|教職員募集"
 OTHER_JOB = r"土木技師|土木技術|建築技術|機械技術|電気技術|保育士|看護師|薬剤師|医師|保健師|栄養士|消防吏員|測量技師|水産技師|給食調理員"
@@ -872,7 +873,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
         args.basic_pages=min(getattr(args,"basic_pages",10),5)
     entries={k:list(v) for k,v in (entries or {}).items()}
     checked_at=checked_at or {}
-    if resume and resume.get("version") in (6,7,8,9,10,11,12,VERSION):
+    if resume and resume.get("version") in (6,7,8,9,10,11,12,13,VERSION):
         for k,urls in resume.get("entrypoints",{}).items():
             bucket=entries.setdefault(k,[])
             for u in urls:
@@ -888,10 +889,11 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
     watch_evidence=set()
     f=fetcher_factory(allowed,args.delay,args.allow_http)
     queues={"basic":[],"detail":[]}
-    seen=set(); pages=[]; hits={}; failures={}; discovered={}; queued={}; contexts={}
+    seen=set(); pages=[]; hits={}; assessments=[]; closed_job_urls=set(); failures={}; discovered={}; queued={}; contexts={}
+    applicant=getattr(args,"applicant_profile",None)
     # 旧キューの組み替えのみ。DBの履歴やカーソルは保持される。
     migration = resume if resume and resume.get("version") in (4,5,6) else None
-    if resume and resume.get("version") in (7,8,9,10,11,12):
+    if resume and resume.get("version") in (7,8,9,10,11,12,13):
         # v7・v8からはキューを失わず通常の再開として扱う。
         resume={**resume,"version":VERSION}
     if resume and resume.get("version")!=VERSION: resume=None
@@ -989,11 +991,11 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
             # 恒常的障害は短期間に連続して取得しない。入口と継続候補は別枠で再確認する。
             try: age=(datetime.now(JST).date()-date.fromisoformat(e.get("last_error_at","")[:10])).days
             except ValueError: age=999
-            eligible=(mode=="discover" and getattr(args,"ocr",False) and
+            eligible=(getattr(args,"ocr",False) and (mode=="discover" or e["url"] in active_urls or explicit_target_link(e.get("label",""),e["url"],"採用")) and
                       "文字抽出不能" in e.get("reason","") and "OCR" not in e.get("reason","") and
                       ocr_eligible(e["url"],e.get("label",""),e.get("parent_title","")))
             if eligible: ocr_retry.add(e["url"])
-            if not eligible and blocked_reason(e.get("reason","")) and 0<=age<7 and e["url"] not in entry_urls and e["url"] not in active_urls and e["url"]!=root:
+            if not eligible and blocked_reason(e.get("reason","")) and 0<=age<(1 if explicit_target_link(e.get("label",""),e["url"],"採用") else 7) and e["url"] not in entry_urls and e["url"] not in active_urls and e["url"]!=root:
                 deferred_errors[e["url"]]={**e,"manual":True,"deferred":True}
                 queued.pop(e["url"],None)
                 continue
@@ -1080,7 +1082,8 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
             if url in active_urls: active_attempted.add(url)
             try:
                 # OCRは詳細探索時、職員募集と根拠のあるPDFのみ。1自治体1件、4ページ以下。
-                may_ocr=(mode=="discover" and getattr(args,"ocr",False) and ocr_attempts==0
+                may_ocr=(getattr(args,"ocr",False) and ocr_attempts==0
+                         and (mode=="discover" or url in active_urls or explicit_target_link(label,url,"採用"))
                          and isinstance(f,Fetcher) and ocr_eligible(url,label,contexts.get(url,"")))
                 # ネイティブ抽出に成功したPDFではOCR枠を消費しない。
                 try:
@@ -1132,6 +1135,13 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                               "lane":lane,"digest":digest,"diff":diff,"expected_entry":expected or "", "text_source":page.text_source})
                 if rejected and final!=root: continue
                 hit=None
+                if not page.pdf and re.search(job_alerts.ROLE,page.title) and re.search(CLOSED_TITLE,norm(page.title)):
+                    # Specific vacancy explicitly marked closed: don't push its still-accessible PDF.
+                    for ll,lu in (page.main_links if page.main_links is not None else page.links):
+                        if urlsplit(lu).path.lower().endswith(".pdf") or re.search(job_alerts.ROLE,ll):
+                            closed_job_urls.add(canonical(lu))
+                if applicant is not None and url!=root and re.search(job_alerts.ROLE,pdf_text(page.text) if page.pdf else page.text):
+                    assessments.extend(job_alerts.evaluate(page,label,applicant,datetime.now(JST),pdf_text(page.text) if page.pdf else page.text))
                 if url!=root:
                     hit=candidate(page,label,args.birth_year,args.target_age,args.birth_date)
                     if hit:
@@ -1254,7 +1264,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
             "excluded_nonrecruit":len(excluded),"excluded_examples":[{"url":u,"reason":reason} for u,reason in sorted(excluded.items())[:30]],
             "omitted_discovery":len(omitted),"omitted_examples":sorted(omitted)[:30],
             "lane_counts":dict(lane_counts),"diff_counts":dict(diff_counts),
-            "fetch_count":fetch_count,"duplicates":duplicates,"hits":list(hits.values()),"at":now(),
+            "fetch_count":fetch_count,"duplicates":duplicates,"hits":list(hits.values()),"job_assessments":[j for j in assessments if j["url"] not in {aliases.get(u,u) for u in closed_job_urls}],"at":now(),
             "entry_ambiguous":learned_ambiguous,"active_checks":[{"url":u,"status":
                 "本文取得" if aliases.get(u,u) in {p["url"] for p in pages} else
                 "取得失敗" if aliases.get(u,u) in active_attempted else
@@ -1427,7 +1437,7 @@ def reclassify_findings(db, rows):
     return changes
 
 
-def write_report(results, changes, next_code, scope, out, db, mode="discover", batch_counts=None):
+def write_report(results, changes, next_code, scope, out, db, mode="discover", batch_counts=None, application=None):
     totals = Counter(r["status"] for r in results)
     primary = [c for c in changes if c["tag"] in ACTION_TAGS]
     review = [c for c in changes if c["tag"] not in ACTION_TAGS]
@@ -1472,6 +1482,12 @@ def write_report(results, changes, next_code, scope, out, db, mode="discover", b
         f"- 手動確認候補: {sum(e.get('manual',False) for r in results for e in r['errors'])} URL",
         *([f"- 基本巡回 {batch_counts[0]} / 再確認 {batch_counts[1]} / 重点 {batch_counts[2]} 自治体"] if batch_counts is not None else []),
         f"- 次回基本巡回開始: {next_code}", "", "## 新規・更新候補", ""]
+    if application is not None:
+        summary=job_alerts.report_lines(*application)
+        lines[2:2]=summary
+        # The legacy extraction is retained for audit, never a LINE candidate count.
+        lines=[x.replace("通知対象の新規・更新候補:", "従来の広域抽出候補（LINE判定とは別）:") if x.startswith("- 通知対象の新規・更新候補:") else x for x in lines]
+        lines=[x.replace("## 新規・更新候補","## 広域抽出（参考・LINE判定とは別）") for x in lines]
     for c in sorted(primary,key=lambda x: ({CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(x["tag"],3),x["prefecture"],x["name"])):
         lines += [f"### {c['type']}｜{c['prefecture']} {c['name']}｜{c['tag']}",
                   f"- 公式URL: {c['url']}",f"- ページ名: {c['title']}", * (["- 本文抽出: OCR（年齢・締切等は原本で確認）"] if c.get("text_source")=="ocr" else []),f"- 職種語: {'、'.join(c['terms'])}",
@@ -1483,7 +1499,7 @@ def write_report(results, changes, next_code, scope, out, db, mode="discover", b
                   f"- 根拠抜粋: {' / '.join(c['evidence'][:2]) or '本文を確認'}",
                   f"- 給与等: {' / '.join(c['salary_evidence'][:1]) or '要確認'}",
                   f"- 業務等: {' / '.join(c['job_evidence'][:1]) or '要確認'}",""]
-    if not primary: lines += ["通知対象の新規・更新候補は検出されませんでした。未確認範囲は求人なしとは判定しません。", ""]
+    if not primary: lines += ["広域抽出候補は検出されませんでした。未確認範囲は求人なしとは判定しません。", ""]
     lines += ["## 外部照合で判明した求人（自動取得・新規検出数とは別）",""]
     for c in external:
         lines += [f"- {c['name']}｜{c['role']}｜応募期限 {c['deadline']}｜照合日 {c['as_of']}｜{c['url']}",
@@ -1536,7 +1552,7 @@ def write_report(results, changes, next_code, scope, out, db, mode="discover", b
     out.mkdir(parents=True,exist_ok=True)
     report = "\n".join(lines) + "\n"
     (out/"latest.md").write_text(report,encoding="utf-8")
-    (out/"latest.json").write_text(json.dumps({"at":now(),"scope":scope,"mode":mode,"next":next_code,"batch_counts":batch_counts,"results":results,"changes":changes,"external_candidates":external},ensure_ascii=False,indent=2),encoding="utf-8")
+    (out/"latest.json").write_text(json.dumps({"at":now(),"scope":scope,"mode":mode,"next":next_code,"batch_counts":batch_counts,"results":results,"changes":changes,"external_candidates":external,"application_candidates":application[0] if application else [],"application_queued":application[1] if application else []},ensure_ascii=False,indent=2),encoding="utf-8")
     with (out/"active_candidates.csv").open("w",encoding="utf-8-sig",newline="") as fh:
         w=csv.writer(fh); w.writerow(["code","name","url","first_seen","last_detected","tag","terms","employment","age_status","deadline","status"])
         for code,name,url,first,last,h in active:
@@ -1554,7 +1570,7 @@ def write_report(results, changes, next_code, scope, out, db, mode="discover", b
         for row in registry:
             if row["code"] not in codes: continue
             at,status,r=existing.get(row["code"],("","未巡回",{}))
-            verified=r.get("version") in (4,5,6,7,8,9,10,11,12,VERSION)
+            verified=r.get("version") in (4,5,6,7,8,9,10,11,12,13,VERSION)
             w.writerow([row["code"],row["prefecture"],row["name"],row["homepage"],at,status,
                         "完了" if verified and r.get("basic_complete") else "未完了" if verified else "未判定",
                         r.get("detail_status","未判定"),*(int(k in r.get("current_coverage",[])) for k in CATEGORIES),
@@ -1634,19 +1650,30 @@ def write_report(results, changes, next_code, scope, out, db, mode="discover", b
     return report, totals
 
 
-def notify_outbox(db, limit=5):
+def notify_outbox(db, limit=5, application_mode=False):
     """API受理と端末到達は別。認証情報・本文・レスポンス本文をログに出さない。"""
     token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN","").strip()
     uid = os.environ.get("LINE_USER_ID","").strip()
     status={"at":now(),"token_configured":bool(token),"user_id_configured":bool(uid),
             "accepted":0,"failed":0,"http_status":None,"result":"未実行"}
+    if application_mode:
+        job_alerts.expire_pending(db,datetime.now(JST))
+        db.commit()
     pending=lambda: db.execute("SELECT COUNT(*) FROM outbox WHERE sent=0").fetchone()[0]
     if not token or not uid:
         status["result"]="認証情報未設定"
         print("LINE未設定：結果はレポートに保存（通知未送信）")
     else:
         import uuid
-        for rid,msg in db.execute("SELECT id,message FROM outbox WHERE sent=0 ORDER BY id DESC LIMIT ?",(limit,)).fetchall():
+        query="SELECT id,message FROM outbox WHERE sent=0 ORDER BY id DESC LIMIT ?"
+        if application_mode:
+            query="""SELECT o.id,o.message FROM outbox o LEFT JOIN job_delivery j ON j.id=o.id WHERE o.sent=0
+                     ORDER BY CASE WHEN j.id IS NULL THEN 2 WHEN json_extract(j.data,'$.status')='応募条件適合候補' THEN 0 ELSE 1 END,
+                     COALESCE(NULLIF(json_extract(j.data,'$.expires'),''),'9999'),o.id LIMIT ?"""
+        for rid,msg in db.execute(query,(limit,)).fetchall():
+            if application_mode:
+                job_alerts.expire_pending(db,datetime.now(JST))
+                if not db.execute("SELECT 1 FROM outbox WHERE id=? AND sent=0",(rid,)).fetchone(): continue
             headers={"Authorization":f"Bearer {token}","X-Line-Retry-Key":str(uuid.uuid5(uuid.NAMESPACE_URL,rid))}
             try:
                 with httpx.Client(timeout=20) as client:
@@ -1659,7 +1686,9 @@ def notify_outbox(db, limit=5):
                     status["failed"]+=1
                     status["result"]="API送信失敗"
                     break
-                db.execute("UPDATE outbox SET sent=1 WHERE id=?", (rid,)); db.commit()
+                db.execute("UPDATE outbox SET sent=1 WHERE id=?", (rid,))
+                if application_mode: db.execute("UPDATE job_delivery SET accepted=1 WHERE id=?",(rid,))
+                db.commit()
                 status["accepted"]+=1
             except httpx.HTTPError:
                 status["failed"]+=1
@@ -1704,17 +1733,28 @@ def run(args):
     args.state.mkdir(parents=True,exist_ok=True)
     db=sqlite3.connect(args.state/"monitor.sqlite3")
     setup(db)
+    job_alerts.setup(db)
+    args.applicant_profile=job_alerts.profile_from(args,BASE/"data"/"applicant_profile.json")
     try:
         mode=getattr(args,"mode","discover")
         changes=reclassify_findings(db, rows+[r for r in pref_rows if args.scope=="all" or r["prefecture"]==args.scope])
-        priorities=["015121","016080","016624","016632","015172","015857"]
+        cycle_start=datetime.now(JST)
+        externals=external_candidates(args.scope)
+        job_alerts.prepare(db,[],[],args.applicant_profile,cycle_start,args.notify)
+        db.commit()
+        priorities=["016632","015121","016080","016624","015172","015857"]
         if mode in ("monitor","discover"):
             # 両モードで既知の有効候補がある自治体を優先枠に追加（最大20自治体）。
             scoped={r["code"] for r in rows}
             active_codes=[]
+            for code,raw in db.execute("SELECT code,data FROM job_assessments ORDER BY at DESC"):
+                j=json.loads(raw)
+                if code in scoped and code not in active_codes and (not j.get("expires") or datetime.fromisoformat(j["expires"])>cycle_start):
+                    active_codes.append(code)
+                if len(active_codes)>=20: break
             for code,data in db.execute("SELECT code,data FROM findings ORDER BY last_seen DESC"):
                 h=json.loads(data); deadline=h.get("deadline","")
-                if code not in scoped or code in active_codes or h.get("tag") not in ACTION_TAGS: continue
+                if code not in scoped or code in active_codes or h.get("tag") not in ACTION_TAGS or not any(re.search(CORE,t) for t in h.get("terms",[])): continue
                 if re.fullmatch(r"\d{4}-\d{2}-\d{2}",deadline) and deadline<datetime.now(JST).date().isoformat(): continue
                 active_codes.append(code)
                 if len(active_codes)>=20: break
@@ -1725,10 +1765,19 @@ def run(args):
         tasks={}
         for row in selected:
             old=[]; sources=[]
+            for u,raw in db.execute("SELECT url,data FROM job_assessments WHERE code=? ORDER BY at DESC",(row["code"],)):
+                j=json.loads(raw)
+                if j.get("expires") and datetime.fromisoformat(j["expires"])<=datetime.now(JST): continue
+                if u not in old: old.append(u)
+                if len(old)>=3: break
+            for j in externals:
+                if j["code"]==row["code"]:
+                    for u in (j["detail_url"],j["url"]):
+                        if u not in old: old.append(u)
             for url, data in db.execute("SELECT url,data FROM findings WHERE code=? ORDER BY last_seen DESC",(row["code"],)):
                 h=json.loads(data)
                 deadline=h.get("deadline","")
-                if h.get("tag") in ACTION_TAGS and not (re.fullmatch(r"\d{4}-\d{2}-\d{2}",deadline) and deadline<datetime.now(JST).date().isoformat()):
+                if h.get("tag") in ACTION_TAGS and any(re.search(CORE,t) for t in h.get("terms",[])) and not (re.fullmatch(r"\d{4}-\d{2}-\d{2}",deadline) and deadline<datetime.now(JST).date().isoformat()):
                     if url not in old: old.append(url)
                     source=h.get("employment_source")
                     if source and source not in sources: sources.append(source)
@@ -1785,8 +1834,20 @@ def run(args):
                 if "採用" not in last_monitor.get("current_coverage",[]): verified=False
             tasks[row["code"]]=(row,list(dict.fromkeys(seeds.get(row["code"],[])+fallbacks.get(row["code"],[]))),old,resume,entries,fingerprints,verified,checked_at,reviewed_titles,plan.get(row["code"],{}).get("routes",[]))
         results_by={}
+        def save_progress(complete=False):
+            data={"started":cycle_start.isoformat(),"updated":now(),"scope":args.scope,"mode":mode,"planned":len(tasks),"completed":len(results_by),"complete":complete}
+            tmp=args.state/"progress.json.tmp"
+            tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+            tmp.replace(args.state/"progress.json")
+        save_progress()
+        application=([],[])
+        early_accepted=0
+        early_failed=False
+        # 既知の有力候補自治体と都道府県を先に実行する。結果レポートは従来順。
+        rank={c:i for i,c in enumerate(priorities)}
+        order=sorted(tasks,key=lambda c:(0 if c in rank else 1 if c.startswith("P") else 2,rank.get(c,999)))
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
-            future={pool.submit(crawl,task[0],task[1],task[2],args,resume=task[3],entries=task[4],fingerprints=task[5],verified_recruit=task[6],checked_at=task[7],reviewed_entries=task[8],watch_routes=task[9]):code for code,task in tasks.items()}
+            future={pool.submit(crawl,task[0],task[1],task[2],args,resume=task[3],entries=task[4],fingerprints=task[5],verified_recruit=task[6],checked_at=task[7],reviewed_entries=task[8],watch_routes=task[9]):code for code in order for task in [tasks[code]]}
             for fut in as_completed(future):
                 code=future[fut]
                 try: result=fut.result()
@@ -1794,34 +1855,54 @@ def run(args):
                     row=tasks[code][0]
                     result={"version":VERSION,"mode":mode,"strategy":"bootstrap" if mode=="monitor" else "discover","basic_complete":False,"detail_status":"詳細対象未確定","code":code,"name":row["name"],"prefecture":row["prefecture"],"status":"未確認","coverage":[],"pages":[],"errors":[{"url":row["homepage"],"reason":str(exc)[:350]}],"queue_remaining":0,"hits":[],"at":now()}
                 results_by[code]=result
+                result.update(route_assessment(result))
+                changes.extend(record(db,result))
+                checked=datetime.now(JST)
+                recs,queued=job_alerts.prepare(db,[result],[c for c in externals if c["code"]==code],args.applicant_profile,checked,args.notify,reset=False)
+                application[0].extend(recs); application[1].extend(queued)
+                if queued or len(results_by)%25==0:
+                    db.commit()  # 全国巡回途中でもDM用台帳・取得履歴を保存
+                    save_progress()
+                # 本物の候補を検出した時点で個別通知。API障害時は終盤に再試行。
+                if queued and args.notify and not early_failed:
+                    interim=notify_outbox(db,limit=500,application_mode=True)
+                    early_accepted+=interim["accepted"]
+                    early_failed=bool(interim["failed"] or not interim["token_configured"] or not interim["user_id_configured"])
                 print(code,result["name"],result["status"],len(result["pages"]),flush=True)
         results=[results_by[r["code"]] for r in selected]
-        for result in results:
-            result.update(route_assessment(result))
-            changes.extend(record(db,result))
         last=batch[-1]["code"]
         db.execute("INSERT OR REPLACE INTO cursor VALUES (?,?)",(args.scope if mode=="discover" else "monitor:"+args.scope,last))
         nxt=next((r for r in rows if r["code"]>last),rows[0])
         next_code=f"{nxt['code']} {nxt['prefecture']}{nxt['name']}"
-        report,_=write_report(results,changes,next_code,args.scope,args.state,db,mode=mode,batch_counts=(len(batch),len(retry),len(pri)))
+        clock=datetime.now(JST)
+        # 手動小バッチの対象外だった外部照合求人も期限内に提示。
+        recs,queued=job_alerts.prepare(db,[],[c for c in externals if c["code"] not in results_by],args.applicant_profile,clock,args.notify,reset=False)
+        application[0].extend(recs); application[1].extend(queued)
+        # 巡回中に期限が過ぎたものを現行適合候補の表示から外す（早期通知はその時点での判定）。
+        application[0][:]=[c for c in application[0] if not c.get("expires") or datetime.fromisoformat(c["expires"])>clock]
+        job_alerts.write_csv(db,args.state,args.scope,clock,cycle_start)
+        report,_=write_report(results,changes,next_code,args.scope,args.state,db,mode=mode,batch_counts=(len(batch),len(retry),len(pri)),application=application)
         rid=now()+"-"+args.scope+"-"+mode
         db.execute("INSERT OR REPLACE INTO runs VALUES (?,?,?,?)",(rid,now(),args.scope,report))
         db.execute("DELETE FROM runs WHERE id NOT IN (SELECT id FROM runs ORDER BY at DESC LIMIT 30)")
         db.execute("DELETE FROM outbox WHERE sent=1 AND id NOT IN (SELECT id FROM outbox WHERE sent=1 ORDER BY id DESC LIMIT 30)")
-        interesting=sorted((c for c in changes if c["tag"] in ACTION_TAGS),key=lambda c:{CONSULT_TAG:0,"優先確認":1,"社会教育主事等・要詳細確認":2}.get(c["tag"],3))
-        msg=f"社会教育採用監視 {RELEASE} {datetime.now(JST):%m/%d %H:%M}\n{'通常監視' if mode=='monitor' else '詳細探索'}\n今回 {len(batch)}自治体＋再確認{len(retry)}＋重点{len(pri)}\n本文取得 {sum(bool(r['pages']) for r in results if not r['code'].startswith('P'))}自治体\n都道府県 {sum(r['code'].startswith('P') for r in results)}件試行\n通知対象の新規・更新候補 {len(interesting)}件（参考・対象外 {len(changes)-len(interesting)}件）\n次回 {next_code}"
+        eligible=sum(c["status"]==job_alerts.ALERT[0] for c in application[0])
+        review_count=sum(c["status"]==job_alerts.ALERT[1] for c in application[0])
         routes=Counter(r.get("route_state","本文未取得") for r in results if not r["code"].startswith("P"))
-        msg+=f"\n監視経路未確認・本文未取得 {routes['本文取得・監視経路未確認']+routes['本文未取得']}自治体（求人なしとは判定不可）"
-        for c in external_candidates(args.scope)[:3]:
-            msg+=f"\n\n外部照合・原本確認｜{c['name']} {c['role']}｜期限 {c['deadline']}\n{c['url']}"
-        for c in interesting[:8]:
-            msg+=f"\n\n{c['name']}｜{c['tag']}\n{c['age_status']}\n{c['url']}"
-        if os.environ.get("REPORT_URL"): msg+="\n\n詳細: "+os.environ["REPORT_URL"]
+        msg=(f"社会教育採用監視 {RELEASE} {datetime.now(JST):%m/%d %H:%M}\n"
+             f"{'通常監視' if mode=='monitor' else '詳細探索'}｜自治体 {len(batch)+len(retry)+len(pri)}試行\n"
+             f"応募条件適合候補 {eligible}件 / 重要・本人確認 {review_count}件（今回確認分）\n"
+             f"新規・再送キュー {len(application[1])}件（個別LINE）\n"
+             f"採用入口取得 {routes['採用入口取得']}自治体 / 重要資料未確認 {sum(r.get('critical_open',False) for r in results if not r['code'].startswith('P'))}自治体\n"
+             "未確認範囲は求人なしとは判定しません。")
+        if os.environ.get("REPORT_URL"): msg+="\n詳細: "+os.environ["REPORT_URL"]
         if args.notify:
             db.execute("INSERT OR IGNORE INTO outbox(id,message) VALUES (?,?)",(rid,msg))
         db.commit()
         if args.notify:
-            line_status=notify_outbox(db)
+            line_status=notify_outbox(db,limit=500,application_mode=True)
+            line_status["accepted"]+=early_accepted
+            line_status["early_accepted"]=early_accepted
             (args.state/"line_status.json").write_text(json.dumps(line_status,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
             with (args.state/"latest.md").open("a",encoding="utf-8") as fh:
                 fh.write(f"\n## LINE通知結果\n\n- {line_status['result']} / API受理 {line_status['accepted']}件 / 未送信 {line_status['pending']}件 / HTTP {line_status['http_status'] or '-'}\n")
@@ -1833,6 +1914,7 @@ def run(args):
             db.commit()
         for ext in ("md","json"):
             (args.state/f"latest_{mode}.{ext}").write_bytes((args.state/f"latest.{ext}").read_bytes())
+        save_progress(complete=True)
         print(msg)
     finally: db.close()
 
@@ -1852,6 +1934,7 @@ def main():
     p.add_argument("--birth-year",type=int,default=1982)
     p.add_argument("--target-age",type=int,default=45)
     p.add_argument("--birth-date",type=date.fromisoformat,default=None)
+    # 公開リポジトリへ誕生日の値を保存しない。Secretsの環境変数のみ。
     p.add_argument("--state",type=Path,default=BASE/"state")
     p.add_argument("--prefectures",action="store_true")
     p.add_argument("--allow-http",action="store_true")
@@ -1863,6 +1946,9 @@ def main():
         line_test(); return
     if a.batch<1 or a.retry<0 or not 1<=a.workers<=12 or not 1<=a.max_pages<=60 or a.delay<1 or a.depth<0 or not 1<=a.basic_pages<=60 or not 1<=a.monitor_pages<=60:
         p.error("batch>=1, retry>=0, workers=1..12, max-pages=1..60, basic-pages=1..60, delay>=1, depth>=0")
+    if not a.birth_date and os.environ.get("APPLICANT_BIRTH_DATE","").strip():
+        try: a.birth_date=date.fromisoformat(os.environ["APPLICANT_BIRTH_DATE"].strip())
+        except ValueError: p.error("APPLICANT_BIRTH_DATE は YYYY-MM-DD 形式")
     if a.birth_date and a.birth_date.year!=a.birth_year: p.error("生年月日の年が不一致")
     run(a)
 

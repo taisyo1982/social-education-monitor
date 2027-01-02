@@ -18,7 +18,7 @@ import tempfile
 import time
 import unicodedata
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
 from dataclasses import dataclass
 from copy import copy
 from datetime import date, datetime
@@ -34,7 +34,7 @@ from pypdf import PdfReader
 
 BASE = Path(__file__).resolve().parent
 JST = ZoneInfo("Asia/Tokyo")
-UA = "SocialEducationRecruitMonitor/1.1 (public recruitment information; low-rate)"
+UA = "SocialEducationRecruitMonitor/1.2 (public recruitment information; low-rate)"
 MAX_BYTES = 12 * 1024 * 1024
 CORE = r"社会教育主事補?|社会教育士|社会教育職|社会教育専門|社会教育指導員"
 FIELD = CORE + r"|生涯学習|公民館|社会教育施設|地域学校協働|青少年教育|青少年活動|社会教育事業|学芸員|図書館司書|文化振興|スポーツ振興|文化・スポーツ"
@@ -48,8 +48,8 @@ AGE += r"|(?:19|20)\d{2}\s*年\s*(?:\d{1,2}\s*月\s*\d{1,2}\s*日\s*)?(?:以降|
 DEADLINE = r"応募締切日?|募集締切日?|申込締切日?|申込期限|応募期限|受付期間|募集期間|申込期間|応募期間|申込受付期間|受付締切日?|受付期限|締切日|申込み期間"
 DATE = r"(?:(?:令和|平成|昭和)\s*(?:元|\d{1,2})\s*年|20\d{2}\s*年)\s*\d{1,2}\s*月\s*\d{1,2}\s*日|20\d{2}[-/.]\d{1,2}[-/.]\d{1,2}"
 DATE_RE = re.compile(DATE)
-VERSION = 14
-RELEASE = "v1.1"
+VERSION = 15
+RELEASE = "v1.2"
 RESULT_PAGE = r"(?:最終|第[12一二]次|補欠)?合格者|合格発表|採用試験実施状況|選考結果|試験結果"
 TEACHER = r"教員採用|教職員採用|教諭採用|教員選考|教員候補|教職員募集"
 OTHER_JOB = r"土木技師|土木技術|建築技術|機械技術|電気技術|保育士|看護師|薬剤師|医師|保健師|栄養士|消防吏員|測量技師|水産技師|給食調理員"
@@ -110,6 +110,8 @@ def pdf_text(text):
     text=norm(text)
     for pattern,word in PDF_JOIN:
         text=pattern.sub(word,text)
+    text=re.sub(r"(昭|平|令)\s*(和|成)",r"\1\2",text)
+    text=re.sub(r"(?<=\d)\s+(?=\d\s*[年月日])","",text)
     return text
 
 
@@ -333,6 +335,8 @@ def exclusion_reason(label, url, parent_title=""):
     if not explicit_target and (re.search(OFFTOPIC_PATH,path) or re.search(OFFTOPIC_TITLE,label) or
             (path.endswith(".pdf") and re.search(OFFTOPIC_TITLE,parent_title) and not re.search(FIELD,parent_title))):
         return "対象職種外の採用・施設ページ"
+    if not explicit_target and re.search(r"(?:会計年度任用職員|非常勤職員|任期付(?:き)?職員|臨時職員).{0,18}(?:募集|採用|任用選考)",label) and not re.search(r"正規|正職員|任期の定めのない",label) and not re.search(r"一覧|関係|全般",label):
+        return "明示された有期・会計年度任用職員募集"
     if re.search(RESULT_FILE,Path(path).name):
         return "合格発表・対象外資料"
     if path.endswith(".pdf") and not re.search(CORE+"|募集要項|募集要領|実施要領|試験案内|受験案内",label):
@@ -366,6 +370,7 @@ def priority(label, url, parent, parent_title=""):
     path = urlsplit(url).path.lower()
     pdf = path.endswith(".pdf")
     if ignored_url(url) or exclusion_reason(label,url,parent_title): return 0
+    if re.search(FIXED,label) and re.search(r"募集|採用|任用選考",label) and not re.search(r"正規|正職員|任期の定めのない|一覧",label): return 0
     if re.search(CORE_PATH,unquote(path),re.I): return 190
     if re.search(INTERVIEW,label) and not re.search(r"募集要項|募集要領",label): return 0
     if (re.search(ARCHIVE,label) or re.search(r"/(?:kako|archive)/|@archive",url,re.I)) and not re.search(CORE,label): return 0
@@ -411,6 +416,7 @@ class Page:
     sections: tuple = ()
     main_links: list | None = None
     text_source: str = "native"
+    layout_text: str = ""
 
 
 def ocr_pdf(content, pages):
@@ -446,7 +452,12 @@ def decode_page(url, content, content_type="", ocr=False):
                 text=ocr_pdf(content,len(reader.pages))
                 return Page(url, Path(urlsplit(url).path).name,text,[],True,text_source="ocr")
             raise ValueError("PDFの文字抽出不能（画像PDF等、手動確認）")
-        return Page(url, Path(urlsplit(url).path).name, text, [], True)
+        layout=""
+        # 高価な座標レイアウト抽出は対象職種が見えるPDFに限定。通常抽出の失敗を隠さない。
+        if re.search(job_alerts.ROLE,pdf_text(text)) and len(reader.pages)<=20:
+            try: layout="\n".join(p.extract_text(extraction_mode="layout") or "" for p in reader.pages)
+            except Exception: layout=""
+        return Page(url, Path(urlsplit(url).path).name, text, [], True, layout_text=layout)
     if ignored_url(url) or "xml" in content_type.lower():
         raise ValueError("RSS/XML・対象外文書（募集本文ではない）")
     if "html" not in content_type and not content.lstrip().startswith(b"<"):
@@ -497,7 +508,11 @@ def decode_page(url, content, content_type="", ocr=False):
         # ヘッダーのみ・JS依存の空ページは引き続き未取得。
         if not (text and any(entry_kind(l) or re.search(HIRING_CUE,l) for l,_ in main_links)):
             raise ValueError("ページ本文が空または動的レンダリング依存")
-    return Page(url, title, text, list(dict.fromkeys(links)), sections=sections, main_links=list(dict.fromkeys(main_links)))
+    rows=[]
+    for tr in body.xpath(".//tr"):
+        cells=[norm(c.text_content()) for c in tr.xpath("./th|./td")]
+        if cells: rows.append(" | ".join(cells))
+    return Page(url, title, text, list(dict.fromkeys(links)), sections=sections, main_links=list(dict.fromkeys(main_links)),layout_text="\n".join(rows))
 
 
 class Fetcher:
@@ -873,7 +888,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
         args.basic_pages=min(getattr(args,"basic_pages",10),5)
     entries={k:list(v) for k,v in (entries or {}).items()}
     checked_at=checked_at or {}
-    if resume and resume.get("version") in (6,7,8,9,10,11,12,13,VERSION):
+    if resume and resume.get("version") in (6,7,8,9,10,11,12,13,14,VERSION):
         for k,urls in resume.get("entrypoints",{}).items():
             bucket=entries.setdefault(k,[])
             for u in urls:
@@ -889,11 +904,11 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
     watch_evidence=set()
     f=fetcher_factory(allowed,args.delay,args.allow_http)
     queues={"basic":[],"detail":[]}
-    seen=set(); pages=[]; hits={}; assessments=[]; closed_job_urls=set(); failures={}; discovered={}; queued={}; contexts={}
+    seen=set(); pages=[]; hits={}; documents=[]; closed_job_urls=set(); failures={}; discovered={}; queued={}; contexts={}
     applicant=getattr(args,"applicant_profile",None)
     # 旧キューの組み替えのみ。DBの履歴やカーソルは保持される。
     migration = resume if resume and resume.get("version") in (4,5,6) else None
-    if resume and resume.get("version") in (7,8,9,10,11,12,13):
+    if resume and resume.get("version") in (7,8,9,10,11,12,13,14):
         # v7・v8からはキューを失わず通常の再開として扱う。
         resume={**resume,"version":VERSION}
     if resume and resume.get("version")!=VERSION: resume=None
@@ -908,7 +923,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
     active_requested=list(dict.fromkeys(canonical(u) for u in previous))
     active_urls={aliases.get(u,u) for u in active_requested}
     active_attempted=set(); active_rejected={}
-    learned_ambiguous=[]; ocr_retry=set()
+    learned_ambiguous=[]; ocr_retry=set(); attached=set()
     def ocr_eligible(url,label,context):
         return ocr_candidate(url,label,context,url in active_urls)
     max_basic=max(1,min(max(1,args.max_pages-1),getattr(args,"basic_pages",10)))
@@ -932,6 +947,8 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
             excluded[url]=reason
             if url in active_urls: active_rejected[url]=reason
             return
+        if url not in active_urls and re.search(FIXED,label) and re.search(r"募集|採用|任用選考",label) and not re.search(r"正規|正職員|任期の定めのない|一覧",label):
+            excluded[url]="明示された有期・会計年度任用職員募集"; return
         if url in seen or (url in done and not refresh): return
         if lane=="basic" and archive_variant(url) and not re.search(HIRING_CUE+"|"+CORE,label) and url not in entry_urls:
             # 月別・ページ送りを入口の代替とはしない。代表一覧は別途探索する。
@@ -1067,7 +1084,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
     try:
         while fetch_count<args.max_pages:
             # 最初に基本巡回を行い、残りの予算は募集の詳細へ。詳細がなければ入口探索に戻る。
-            active_pending=any(u not in seen and queued.get(u,(0,""))[1]=="detail" for u in active_urls)
+            active_pending=any(u not in seen and queued.get(u,(0,""))[1]=="detail" for u in active_urls|attached)
             # 入口を全部揃えることより、明示された社会教育職の詳細を優先する。
             urgent_detail=bool("採用" in current or watch_evidence) and any(u not in seen and queued.get(u)==(-score,"detail") and explicit_target_link(label,u,"採用")
                               for score,_,u,label,_ in queues["detail"])
@@ -1083,7 +1100,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
             try:
                 # OCRは詳細探索時、職員募集と根拠のあるPDFのみ。1自治体1件、4ページ以下。
                 may_ocr=(getattr(args,"ocr",False) and ocr_attempts==0
-                         and (mode=="discover" or url in active_urls or explicit_target_link(label,url,"採用"))
+                         and (mode=="discover" or url in active_urls or url in attached or explicit_target_link(label,url,"採用"))
                          and isinstance(f,Fetcher) and ocr_eligible(url,label,contexts.get(url,"")))
                 # ネイティブ抽出に成功したPDFではOCR枠を消費しない。
                 try:
@@ -1140,8 +1157,15 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                     for ll,lu in (page.main_links if page.main_links is not None else page.links):
                         if urlsplit(lu).path.lower().endswith(".pdf") or re.search(job_alerts.ROLE,ll):
                             closed_job_urls.add(canonical(lu))
-                if applicant is not None and url!=root and re.search(job_alerts.ROLE,pdf_text(page.text) if page.pdf else page.text):
-                    assessments.extend(job_alerts.evaluate(page,label,applicant,datetime.now(JST),pdf_text(page.text) if page.pdf else page.text))
+                if applicant is not None and url!=root and (page.pdf or re.search(job_alerts.ROLE,page.title+" "+page.text)):
+                    documents.append((page,label))
+                # 職種特定済みの募集案内→直リンク別紙は、採用入口より先に再確認する。
+                dedicated=not page.pdf and re.search(job_alerts.ROLE,page.title) and re.search(r"採用|募集|任用",page.title) and not re.search(job_alerts.OTHER,page.title)
+                if dedicated:
+                    for ll,lu in page.main_links if page.main_links is not None else page.links:
+                        if urlsplit(lu).path.lower().endswith(".pdf") and re.search(r"募集要(?:項|領)|試験案内|受験案内|採用案内|選考案内|別紙|"+job_alerts.ROLE,ll) and not exclusion_reason(ll,lu,page.title):
+                            attached.add(canonical(lu))
+                            put(lu,ll,275,depth+1,"detail",True,True,parent_title=page.title)
                 if url!=root:
                     hit=candidate(page,label,args.birth_year,args.target_age,args.birth_date)
                     if hit:
@@ -1229,6 +1253,17 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
                     put(root,"入口再探索",195,0,"basic",True,True)
     finally:
         f.close()
+    assessments=[]
+    if applicant is not None:
+        # リダイレクト別名を原本のURLに統一してから、同一募集の親子資料を照合。
+        docs=[]
+        for page,label in documents:
+            page=copy(page)
+            page.links=[(l,aliases.get(canonical(u),canonical(u))) for l,u in page.links]
+            if page.main_links is not None: page.main_links=[(l,aliases.get(canonical(u),canonical(u))) for l,u in page.main_links]
+            docs.append((page,label))
+        assessments,blocked=job_alerts.evaluate_documents(docs,applicant,datetime.now(JST),pdf_text)
+        closed_job_urls.update(blocked)
     pending=[]
     for lane,queue in queues.items():
         for score,_,u,label,depth in sorted(queue):
@@ -1264,7 +1299,7 @@ def crawl(row, seeds, previous, args, fetcher_factory=Fetcher, resume=None, entr
             "excluded_nonrecruit":len(excluded),"excluded_examples":[{"url":u,"reason":reason} for u,reason in sorted(excluded.items())[:30]],
             "omitted_discovery":len(omitted),"omitted_examples":sorted(omitted)[:30],
             "lane_counts":dict(lane_counts),"diff_counts":dict(diff_counts),
-            "fetch_count":fetch_count,"duplicates":duplicates,"hits":list(hits.values()),"job_assessments":[j for j in assessments if j["url"] not in {aliases.get(u,u) for u in closed_job_urls}],"at":now(),
+            "fetch_count":fetch_count,"duplicates":duplicates,"hits":list(hits.values()),"closed_job_urls":sorted(closed_job_urls),"job_assessments":[j for j in assessments if j["url"] not in {aliases.get(u,u) for u in closed_job_urls}],"at":now(),
             "entry_ambiguous":learned_ambiguous,"active_checks":[{"url":u,"status":
                 "本文取得" if aliases.get(u,u) in {p["url"] for p in pages} else
                 "取得失敗" if aliases.get(u,u) in active_attempted else
@@ -1317,6 +1352,38 @@ def select_batch(db, rows, scope, count, retry_count, priorities, mode="discover
                 if len(retry) >= retry_count: break
     priority_rows = [rowmap[c] for c in dict.fromkeys(priorities) if c in rowmap and c not in used]
     return batch, retry, priority_rows
+
+
+def repair_targets(db, rows, quota):
+    """前回全国ログと最新DBの未確認先を照合。直近成功は過去の未取得で上書きしない。
+    最新試行日時の古いものから、本文未取得と重要資料待ちを交互に再調査。
+    """
+    if quota<=0: return []
+    baseline={}
+    path=BASE/"data"/"national_monitor_baseline_20270102.csv"
+    if path.exists():
+        with path.open(encoding="utf-8-sig",newline="") as f:
+            baseline={r["code"]:r for r in csv.DictReader(f)}
+    latest={}
+    for table in ("checks","monitor_checks"):
+        for code,at,raw in db.execute(f"SELECT code,at,result FROM {table}"):
+            if code not in latest or at>latest[code][0]:
+                latest[code]=(at,json.loads(raw))
+    missing=[]; important=[]
+    for row in rows:
+        code=row["code"]
+        if code in latest and (code not in baseline or latest[code][0]>=baseline[code]["as_of"]):
+            at,r=latest[code]; a=route_assessment(r)
+            if not r.get("pages"): missing.append((at,code,row))
+            elif a["critical_open"] or "採用" not in r.get("current_coverage",[]): important.append((at,code,row))
+        elif code in baseline:
+            b=baseline[code]
+            if b["route_state"]=="本文未取得": missing.append((b["as_of"],code,row))
+            elif any(int(b[k]) for k in ("important_pending","important_errors","active_gaps")) or b["route_state"] not in ("採用入口取得","採用補助経路取得（範囲限定）"):
+                important.append((b["as_of"],code,row))
+    missing.sort(key=lambda x:x[:2]); important.sort(key=lambda x:x[:2])
+    from itertools import zip_longest
+    return [x[2] for pair in zip_longest(missing,important) for x in pair if x is not None][:quota]
 
 
 def record(db, result):
@@ -1570,7 +1637,7 @@ def write_report(results, changes, next_code, scope, out, db, mode="discover", b
         for row in registry:
             if row["code"] not in codes: continue
             at,status,r=existing.get(row["code"],("","未巡回",{}))
-            verified=r.get("version") in (4,5,6,7,8,9,10,11,12,13,VERSION)
+            verified=r.get("version") in (4,5,6,7,8,9,10,11,12,13,14,VERSION)
             w.writerow([row["code"],row["prefecture"],row["name"],row["homepage"],at,status,
                         "完了" if verified and r.get("basic_complete") else "未完了" if verified else "未判定",
                         r.get("detail_status","未判定"),*(int(k in r.get("current_coverage",[])) for k in CATEGORIES),
@@ -1749,7 +1816,7 @@ def run(args):
             active_codes=[]
             for code,raw in db.execute("SELECT code,data FROM job_assessments ORDER BY at DESC"):
                 j=json.loads(raw)
-                if code in scoped and code not in active_codes and (not j.get("expires") or datetime.fromisoformat(j["expires"])>cycle_start):
+                if j.get("status") in job_alerts.ALERT and code in scoped and code not in active_codes and (not j.get("expires") or datetime.fromisoformat(j["expires"])>cycle_start):
                     active_codes.append(code)
                 if len(active_codes)>=20: break
             for code,data in db.execute("SELECT code,data FROM findings ORDER BY last_seen DESC"):
@@ -1760,15 +1827,19 @@ def run(args):
                 if len(active_codes)>=20: break
             priorities+=active_codes
         batch,retry,pri=select_batch(db,rows,args.scope,args.batch,args.retry,priorities,mode=mode)
-        selected=batch+retry+pri
+        repair=repair_targets(db,rows,getattr(args,"repair_quota",0))
+        repair_codes={r["code"] for r in repair}
+        selected=list({r["code"]:r for r in batch+retry+pri+repair}.values())
         if args.prefectures: selected += pref_rows if args.scope=="all" else [r for r in pref_rows if r["prefecture"]==args.scope]
         tasks={}
         for row in selected:
             old=[]; sources=[]
             for u,raw in db.execute("SELECT url,data FROM job_assessments WHERE code=? ORDER BY at DESC",(row["code"],)):
                 j=json.loads(raw)
-                if j.get("expires") and datetime.fromisoformat(j["expires"])<=datetime.now(JST): continue
+                if j.get("status") not in job_alerts.ALERT or j.get("expires") and datetime.fromisoformat(j["expires"])<=datetime.now(JST): continue
                 if u not in old: old.append(u)
+                for related in j.get("related_urls",[]):
+                    if related not in old: old.append(related)
                 if len(old)>=3: break
             for j in externals:
                 if j["code"]==row["code"]:
@@ -1800,6 +1871,11 @@ def run(args):
                     resume=resume or {"version":VERSION,"pending":[],"errors":[]}
                     have={x["url"] for x in resume.get("pending",[])}
                     resume={**resume,"pending":[*resume.get("pending",[]),*(x for x in backlog if x["url"] not in have)]}
+                err_backlog=[x for x in prior_other.get("errors",[]) if critical_task(x) and not db.execute("SELECT 1 FROM fingerprints WHERE code=? AND url=? AND at>=?",(row["code"],x["url"],older[1])).fetchone()]
+                if err_backlog:
+                    resume=resume or {"version":VERSION,"pending":[],"errors":[]}
+                    have={x["url"] for x in resume.get("errors",[])}
+                    resume={**resume,"errors":[*resume.get("errors",[]),*(x for x in err_backlog if x["url"] not in have)]}
             learned={}
             for k,url in sorted(db.execute("SELECT kind,url FROM entrypoints WHERE code=? ORDER BY at DESC,url",(row["code"],)),key=lambda x:bool(archive_variant(x[1]))):
                 if not entry_scope_ok(k,url) or exclusion_reason("",url): continue
@@ -1834,6 +1910,13 @@ def run(args):
                 if "採用" not in last_monitor.get("current_coverage",[]): verified=False
             tasks[row["code"]]=(row,list(dict.fromkeys(seeds.get(row["code"],[])+fallbacks.get(row["code"],[]))),old,resume,entries,fingerprints,verified,checked_at,reviewed_titles,plan.get(row["code"],{}).get("routes",[]))
         results_by={}
+        cursor_scope=args.scope if mode=="discover" else "monitor:"+args.scope
+        cursor_index=0
+        def advance_cursor():
+            nonlocal cursor_index
+            while cursor_index<len(batch) and batch[cursor_index]["code"] in results_by: cursor_index+=1
+            if cursor_index:
+                db.execute("INSERT OR REPLACE INTO cursor VALUES (?,?)",(cursor_scope,batch[cursor_index-1]["code"]))
         def save_progress(complete=False):
             data={"started":cycle_start.isoformat(),"updated":now(),"scope":args.scope,"mode":mode,"planned":len(tasks),"completed":len(results_by),"complete":complete}
             tmp=args.state/"progress.json.tmp"
@@ -1845,35 +1928,64 @@ def run(args):
         early_failed=False
         # 既知の有力候補自治体と都道府県を先に実行する。結果レポートは従来順。
         rank={c:i for i,c in enumerate(priorities)}
-        order=sorted(tasks,key=lambda c:(0 if c in rank else 1 if c.startswith("P") else 2,rank.get(c,999)))
+        order=sorted(tasks,key=lambda c:(0 if c in rank else 1 if c in repair_codes else 2 if c.startswith("P") else 3,rank.get(c,999)))
+        budget=getattr(args,"budget_minutes",0)
+        stop_at=time.monotonic()+budget*60 if budget else float("inf")
+        work=iter(order)
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
-            future={pool.submit(crawl,task[0],task[1],task[2],args,resume=task[3],entries=task[4],fingerprints=task[5],verified_recruit=task[6],checked_at=task[7],reviewed_entries=task[8],watch_routes=task[9]):code for code in order for task in [tasks[code]]}
-            for fut in as_completed(future):
-                code=future[fut]
-                try: result=fut.result()
-                except Exception as exc:
-                    row=tasks[code][0]
-                    result={"version":VERSION,"mode":mode,"strategy":"bootstrap" if mode=="monitor" else "discover","basic_complete":False,"detail_status":"詳細対象未確定","code":code,"name":row["name"],"prefecture":row["prefecture"],"status":"未確認","coverage":[],"pages":[],"errors":[{"url":row["homepage"],"reason":str(exc)[:350]}],"queue_remaining":0,"hits":[],"at":now()}
-                results_by[code]=result
-                result.update(route_assessment(result))
-                changes.extend(record(db,result))
-                checked=datetime.now(JST)
-                recs,queued=job_alerts.prepare(db,[result],[c for c in externals if c["code"]==code],args.applicant_profile,checked,args.notify,reset=False)
-                application[0].extend(recs); application[1].extend(queued)
-                if queued or len(results_by)%25==0:
-                    db.commit()  # 全国巡回途中でもDM用台帳・取得履歴を保存
-                    save_progress()
-                # 本物の候補を検出した時点で個別通知。API障害時は終盤に再試行。
-                if queued and args.notify and not early_failed:
-                    interim=notify_outbox(db,limit=500,application_mode=True)
-                    early_accepted+=interim["accepted"]
-                    early_failed=bool(interim["failed"] or not interim["token_configured"] or not interim["user_id_configured"])
-                print(code,result["name"],result["status"],len(result["pages"]),flush=True)
-        results=[results_by[r["code"]] for r in selected]
-        last=batch[-1]["code"]
-        db.execute("INSERT OR REPLACE INTO cursor VALUES (?,?)",(args.scope if mode=="discover" else "monitor:"+args.scope,last))
-        nxt=next((r for r in rows if r["code"]>last),rows[0])
+            future={}
+            def replenish():
+                while len(future)<args.workers and time.monotonic()<stop_at:
+                    code=next(work,None)
+                    if code is None: break
+                    task=tasks[code]; task_args=args
+                    if code in repair_codes:
+                        task_args=copy(args)
+                        if hasattr(task_args,"max_pages"):
+                            task_args.max_pages=min(60,max(task_args.max_pages,12))
+                            task_args.monitor_pages=min(task_args.max_pages,max(getattr(task_args,"monitor_pages",9),12))
+                    fut=pool.submit(crawl,task[0],task[1],task[2],task_args,resume=task[3],entries=task[4],fingerprints=task[5],verified_recruit=task[6],checked_at=task[7],reviewed_entries=task[8],watch_routes=task[9])
+                    future[fut]=code
+            replenish()
+            while future:
+                done,_=wait(future,return_when=FIRST_COMPLETED)
+                for fut in done:
+                    code=future.pop(fut)
+                    try: result=fut.result()
+                    except Exception as exc:
+                        row=tasks[code][0]
+                        result={"version":VERSION,"mode":mode,"strategy":"bootstrap" if mode=="monitor" else "discover","basic_complete":False,"detail_status":"詳細対象未確定","code":code,"name":row["name"],"prefecture":row["prefecture"],"status":"未確認","coverage":[],"pages":[],"errors":[{"url":row["homepage"],"reason":str(exc)[:350]}],"queue_remaining":0,"hits":[],"at":now()}
+                    results_by[code]=result
+                    result.update(route_assessment(result))
+                    changes.extend(record(db,result))
+                    checked=datetime.now(JST)
+                    recs,queued=job_alerts.prepare(db,[result],[c for c in externals if c["code"]==code],args.applicant_profile,checked,args.notify,reset=False)
+                    application[0].extend(recs); application[1].extend(queued)
+                    if queued or len(results_by)%25==0:
+                        advance_cursor()
+                        db.commit()  # 全国巡回途中でもDM用台帳・取得履歴を保存
+                        save_progress()
+                    # 本物の候補を検出した時点で個別通知。API障害時は終盤に再試行。
+                    if queued and args.notify and not early_failed:
+                        interim=notify_outbox(db,limit=500,application_mode=True)
+                        early_accepted+=interim["accepted"]
+                        early_failed=bool(interim["failed"] or not interim["token_configured"] or not interim["user_id_configured"])
+                    print(code,result["name"],result["status"],len(result["pages"]),flush=True)
+                replenish()
+        results=[results_by[r["code"]] for r in selected if r["code"] in results_by]
+        completed_batch=[]
+        for row in batch:
+            if row["code"] not in results_by: break
+            completed_batch.append(row)
+        cursor_scope=args.scope if mode=="discover" else "monitor:"+args.scope
+        if completed_batch:
+            last=completed_batch[-1]["code"]
+            db.execute("INSERT OR REPLACE INTO cursor VALUES (?,?)",(cursor_scope,last))
+            nxt=next((r for r in rows if r["code"]>last),rows[0])
+        else:
+            nxt=batch[0]
         next_code=f"{nxt['code']} {nxt['prefecture']}{nxt['name']}"
+        complete=len(results)==len(tasks)
         clock=datetime.now(JST)
         # 手動小バッチの対象外だった外部照合求人も期限内に提示。
         recs,queued=job_alerts.prepare(db,[],[c for c in externals if c["code"] not in results_by],args.applicant_profile,clock,args.notify,reset=False)
@@ -1881,7 +1993,14 @@ def run(args):
         # 巡回中に期限が過ぎたものを現行適合候補の表示から外す（早期通知はその時点での判定）。
         application[0][:]=[c for c in application[0] if not c.get("expires") or datetime.fromisoformat(c["expires"])>clock]
         job_alerts.write_csv(db,args.state,args.scope,clock,cycle_start)
-        report,_=write_report(results,changes,next_code,args.scope,args.state,db,mode=mode,batch_counts=(len(batch),len(retry),len(pri)),application=application)
+        report,_=write_report(results,changes,next_code,args.scope,args.state,db,mode=mode,batch_counts=(sum(r["code"] in results_by for r in batch),sum(r["code"] in results_by for r in retry),sum(r["code"] in results_by for r in pri)),application=application)
+        coverage_note=f"\n## 実行予算・再調査\n\n- 今回の予定 {len(tasks)} / 実行済み {len(results)} / 未試行 {len(tasks)-len(results)}（都道府県含む）\n- 重点再調査 {sum(c in results_by for c in repair_codes)} / {len(repair_codes)} 自治体。\n- {'予定分完了' if complete else '実行予算により中断。未試行は求人なしとせず、次回カーソルから継続。'}\n"
+        report=report.replace("\n\n","\n\n"+coverage_note.lstrip()+"\n",1)
+        (args.state/"latest.md").write_text(report,encoding="utf-8")
+        report_json=args.state/"latest.json"
+        data=json.loads(report_json.read_text(encoding="utf-8"))
+        data["cycle"]={"planned":len(tasks),"completed":len(results),"complete":complete,"next_code":next_code,"repair_planned":len(repair_codes),"repair_completed":sum(c in results_by for c in repair_codes)}
+        report_json.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
         rid=now()+"-"+args.scope+"-"+mode
         db.execute("INSERT OR REPLACE INTO runs VALUES (?,?,?,?)",(rid,now(),args.scope,report))
         db.execute("DELETE FROM runs WHERE id NOT IN (SELECT id FROM runs ORDER BY at DESC LIMIT 30)")
@@ -1890,10 +2009,11 @@ def run(args):
         review_count=sum(c["status"]==job_alerts.ALERT[1] for c in application[0])
         routes=Counter(r.get("route_state","本文未取得") for r in results if not r["code"].startswith("P"))
         msg=(f"社会教育採用監視 {RELEASE} {datetime.now(JST):%m/%d %H:%M}\n"
-             f"{'通常監視' if mode=='monitor' else '詳細探索'}｜自治体 {len(batch)+len(retry)+len(pri)}試行\n"
+             f"{'通常監視' if mode=='monitor' else '詳細探索'}｜自治体 {sum(not r['code'].startswith('P') for r in results)}試行\n"
              f"応募条件適合候補 {eligible}件 / 重要・本人確認 {review_count}件（今回確認分）\n"
              f"新規・再送キュー {len(application[1])}件（個別LINE）\n"
              f"採用入口取得 {routes['採用入口取得']}自治体 / 重要資料未確認 {sum(r.get('critical_open',False) for r in results if not r['code'].startswith('P'))}自治体\n"
+             f"重点再調査 {sum(c in results_by for c in repair_codes)} / {len(repair_codes)}｜未試行 {len(tasks)-len(results)}（県含む）\n"
              "未確認範囲は求人なしとは判定しません。")
         if os.environ.get("REPORT_URL"): msg+="\n詳細: "+os.environ["REPORT_URL"]
         if args.notify:
@@ -1914,7 +2034,7 @@ def run(args):
             db.commit()
         for ext in ("md","json"):
             (args.state/f"latest_{mode}.{ext}").write_bytes((args.state/f"latest.{ext}").read_bytes())
-        save_progress(complete=True)
+        save_progress(complete=complete)
         print(msg)
     finally: db.close()
 
@@ -1926,6 +2046,8 @@ def main():
     p.add_argument("--monitor-pages",type=int,default=10,help="確認済み採用入口の通常監視時の最大ページ数")
     p.add_argument("--batch",type=int,default=100)
     p.add_argument("--retry",type=int,default=8)
+    p.add_argument("--repair-quota",type=int,default=0,help="前回未取得・重要資料未確認の重点再調査枠")
+    p.add_argument("--budget-minutes",type=float,default=0,help="巡回の新規開始停止までの分数（0=無制限、実行中は完了待ち）")
     p.add_argument("--workers",type=int,default=6)
     p.add_argument("--max-pages",type=int,default=18)
     p.add_argument("--basic-pages",type=int,default=10,help="詳細確認を始める前の基本巡回の取得上限（詳細候補がない場合は残りも使用）")
@@ -1944,7 +2066,7 @@ def main():
     a=p.parse_args()
     if a.line_test:
         line_test(); return
-    if a.batch<1 or a.retry<0 or not 1<=a.workers<=12 or not 1<=a.max_pages<=60 or a.delay<1 or a.depth<0 or not 1<=a.basic_pages<=60 or not 1<=a.monitor_pages<=60:
+    if a.repair_quota<0 or a.budget_minutes<0 or a.batch<1 or a.retry<0 or not 1<=a.workers<=12 or not 1<=a.max_pages<=60 or a.delay<1 or a.depth<0 or not 1<=a.basic_pages<=60 or not 1<=a.monitor_pages<=60:
         p.error("batch>=1, retry>=0, workers=1..12, max-pages=1..60, basic-pages=1..60, delay>=1, depth>=0")
     if not a.birth_date and os.environ.get("APPLICANT_BIRTH_DATE","").strip():
         try: a.birth_date=date.fromisoformat(os.environ["APPLICANT_BIRTH_DATE"].strip())

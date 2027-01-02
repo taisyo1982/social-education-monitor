@@ -15,6 +15,12 @@ on:
       batch:
         description: 個別巡回自治体数
         default: '2000'
+      budget_minutes:
+        description: 巡回の新規開始停止までの分数（0=制限なし）
+        default: '45'
+      repair_quota:
+        description: 本文未取得・重要資料未確認の重点再調査枠
+        default: '60'
   schedule:
     - cron: '18 21 * * 6' # 日曜06:18 JST 詳細探索
     - cron: '18 23 * * *' # 日本時間 08:18 ごろ（混雑により遅延あり）
@@ -47,15 +53,17 @@ jobs:
           SCOPE: ${{ inputs.scope || 'all' }}
           BATCH: ${{ inputs.batch || (github.event.schedule == '18 21 * * 6' && '250' || '2000') }}
           MODE: ${{ inputs.mode || (github.event.schedule == '18 21 * * 6' && 'discover' || 'monitor') }}
+          BUDGET_MINUTES: ${{ inputs.budget_minutes || (github.event.schedule == '18 21 * * 6' && '25' || '45') }}
+          REPAIR_QUOTA: ${{ inputs.repair_quota || (github.event.schedule == '18 21 * * 6' && '80' || '60') }}
           APPLICANT_BIRTH_DATE: ${{ secrets.APPLICANT_BIRTH_DATE }}
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
           REPORT_URL: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.event.repository.default_branch }}/state/latest.md
         run: |
           if [ "$MODE" = "monitor" ]; then
-            python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --workers 12 --max-pages 9 --monitor-pages 9 --basic-pages 5 --prefectures --notify --ocr
+            python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --workers 12 --max-pages 9 --monitor-pages 9 --basic-pages 5 --prefectures --notify --ocr --budget-minutes "$BUDGET_MINUTES" --repair-quota "$REPAIR_QUOTA"
           else
-            python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --workers 8 --prefectures --notify --ocr
+            python monitor.py --mode "$MODE" --scope "$SCOPE" --batch "$BATCH" --workers 8 --prefectures --notify --ocr --budget-minutes "$BUDGET_MINUTES" --repair-quota "$REPAIR_QUOTA"
           fi
       - name: 巡回記録を保存
         if: always()
@@ -71,7 +79,7 @@ jobs:
         if: always()
         run: |
           if test -f state/latest.md; then
-            head -n 22 state/latest.md >> "$GITHUB_STEP_SUMMARY"
+            head -n 30 state/latest.md >> "$GITHUB_STEP_SUMMARY"
           else
             echo "今回のレポート生成に失敗しました。実行ログを確認してください。" >> "$GITHUB_STEP_SUMMARY"
           fi
